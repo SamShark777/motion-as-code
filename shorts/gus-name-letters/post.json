@@ -1,0 +1,17 @@
+{
+ "no": 225,
+ "slug": "gus-name-letters",
+ "date": "2026-11-30",
+ "slot": "14:00",
+ "due": "2026-11-30T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-11-30/gus-name-letters.mp4",
+ "buffer": {
+  "youtube": "6b0cac1f29c771e720e4c507",
+  "instagram": "6b0cac203e3c740122f336ad",
+  "tiktok": "6b0cac207409e3e862bbdb31"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 44.3
+}

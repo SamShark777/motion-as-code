@@ -1,0 +1,17 @@
+{
+ "no": 227,
+ "slug": "finn-wrong-list",
+ "date": "2026-11-30",
+ "slot": "19:00",
+ "due": "2026-12-01T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-11-30/finn-wrong-list.mp4",
+ "buffer": {
+  "youtube": "6b0cac23fdca5b48940dddc6",
+  "instagram": "6b0cac247409e3e862bbdcab",
+  "tiktok": "6b0cac2429c771e720e4c928"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 43.8
+}
