@@ -1,0 +1,18 @@
+{
+ "no": 267,
+ "slug": "wlfi-ostrich-effect",
+ "date": "2026-11-29",
+ "slot": "09:00",
+ "due": "2026-11-29T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-11-29/wlfi-ostrich-effect.mp4",
+ "buffer": {
+  "instagram": "6b0c2aa03e3c740122b4a0af",
+  "tiktok": "6b0c2aa0f3fb620256359ca5"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 54.7
+}
