@@ -1,0 +1,31 @@
+{
+ "slug": "wlfi-ostrich-effect",
+ "no": 267,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "question": "When your money drops, do you check, or hide?",
+ "note": "Daily news Short 2026-11-29. Confirmed by CoinDesk (Nov 28, 2026) and TipRanks (Nov 28-29, 2026): WLFI (World Liberty Financial, Trump-family-backed crypto venture) fell more than 50% in 24 hours to record lows, ~94-95% below its 2025 peak; USD1 stablecoin briefly hit $0.94 then recovered near $1. Justin Sun ALLEGES insiders used lending deals to cash out and called for WLFI/USD1 delistings (allegation only, nothing proven; he and WLF are in litigation). WLF statement (TipRanks): sold some treasury tokens and consolidated collateral to reduce risk; USD1 redeemable 1:1. Kept politically neutral (no verdict on the Trumps). Ostrich effect: Karlsson, Loewenstein & Seppi 2009, Journal of Risk and Uncertainty - investors looked up their portfolio values less when markets were down.",
+ "post": {
+  "title": "A Trump-Linked Crypto Token Lost Half Its Value in a Day. Why We Look Away. #shorts",
+  "description": "When your money drops, do you check, or hide? WLFI, the token of the Trump family-backed World Liberty Financial, fell more than 50% in 24 hours on Nov 28, about 95% below its 2025 peak, and its USD1 stablecoin briefly slipped to $0.94 before recovering. Investor Justin Sun alleges insiders cashed out through lending deals; World Liberty says it sold treasury tokens to reduce risk. Nothing is proven. Gus and Nell talk about the ostrich effect: Karlsson, Loewenstein and Seppi (2009) found investors checked their accounts less when markets fell. Check, hide, or panic? Comment below. Sources: CoinDesk (Nov 28, 2026); TipRanks (Nov 28, 2026). Music: \"Fantastic Dim Bar\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #crypto #news #ostricheffect #money #shorts",
+  "tags": [
+   "WLFI",
+   "World Liberty Financial",
+   "crypto crash",
+   "ostrich effect",
+   "psychology",
+   "news",
+   "investing"
+  ]
+ }
+}

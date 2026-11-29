@@ -1,0 +1,171 @@
+{
+ "slug": "wlfi-ostrich-effect",
+ "masthead": "SUN · NOV 29",
+ "music": "820dfc573e.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "A Trump-linked crypto token just lost half its value in a day.",
+   "board": {
+    "headline": "TOKEN LOSES\nHALF IN A DAY"
+   }
+  },
+  {
+   "who": "nell",
+   "text": "World Liberty's WLFI. Down over 50% in 24 hours, and about 95% below its peak.",
+   "say": "World Liberty's W.L.F.I. Down over fifty percent in twenty-four hours, and about ninety-five percent below its peak.",
+   "board": {
+    "headline": "TOKEN LOSES\nHALF IN A DAY",
+    "chips": [
+     {
+      "text": "WLFI ▼ 50%+",
+      "color": "red",
+      "at": 1.4
+     },
+     {
+      "text": "IN 24 HOURS",
+      "color": "paper",
+      "at": 2.6
+     },
+     {
+      "text": "~95% BELOW PEAK",
+      "color": "mus",
+      "at": 4.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Its stablecoin, USD1, briefly slipped to 94 cents.",
+   "say": "Its stablecoin, U.S.D. one, briefly slipped to ninety-four cents.",
+   "board": {
+    "card": {
+     "title": "USD1 STABLECOIN",
+     "body": "briefly hit $0.94, then recovered to about $1."
+    }
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Investor Justin Sun alleges insiders cashed out. World Liberty says it sold tokens to cut risk. Nothing is proven.",
+   "board": {
+    "card": {
+     "title": "JUSTIN SUN ALLEGES",
+     "body": "insiders used lending deals to cash out."
+    },
+    "chips": [
+     {
+      "text": "WLF: SOLD TOKENS TO CUT RISK",
+      "color": "paper",
+      "at": 3.4
+     }
+    ],
+    "stamp": {
+     "text": "NOTHING PROVEN",
+     "at": 6.0
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Okay, if I owned some, I just wouldn't open the app. Problem solved.",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "DON'T LOOK",
+     "color": "ink"
+    },
+    "chips": [
+     {
+      "text": "APP: UNOPENED",
+      "color": "paper",
+      "at": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's the ostrich effect.",
+   "brow": "up",
+   "board": {
+    "big": {
+     "text": "THE OSTRICH EFFECT",
+     "color": "mus"
+    }
+   }
+  },
+  {
+   "who": "nell",
+   "text": "In 2009, Karlsson, Loewenstein and Seppi found investors checked their accounts less when markets fell.",
+   "say": "In two thousand nine, Karlsson, Loewenstein and Seppi found investors checked their accounts less when markets fell.",
+   "board": {
+    "bar": {
+     "label": "MARKETS DOWN",
+     "sub": "account checks: DOWN TOO",
+     "fill": 0.3
+    },
+    "chips": [
+     {
+      "text": "KARLSSON · LOEWENSTEIN · SEPPI",
+      "color": "paper",
+      "at": 0.8
+     },
+     {
+      "text": "2009",
+      "color": "mus",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So hiding from bad news is normal?",
+   "board": {
+    "big": {
+     "text": "NORMAL?",
+     "color": "teal"
+    }
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Normal. Not helpful. A loss doesn't shrink because you look away.",
+   "board": {
+    "headline": "EYES SHUT.\nLOSS STAYS."
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Look once, calmly, then decide. Don't hide, and don't panic.",
+   "board": {
+    "headline": "LOOK ONCE.\nTHEN DECIDE.",
+    "chips": [
+     {
+      "text": "DON'T HIDE",
+      "color": "paper",
+      "at": 2.2
+     },
+     {
+      "text": "DON'T PANIC",
+      "color": "red",
+      "at": 2.9
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Be honest. When your money drops, do you check, or hide? Tell us in the comments.",
+   "board": {
+    "vote": [
+     "I CHECK",
+     "I HIDE",
+     "I PANIC"
+    ]
+   }
+  }
+ ]
+}
