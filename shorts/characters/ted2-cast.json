@@ -13,7 +13,8 @@
     "ep 4 (sam-see-through, with Grace): shaking hands before a speech, sure everyone can see; illusion of transparency (Savitsky & Gilovich 2003: audiences saw less nerves; speakers told about it gave better-rated talks); walks on calmer",
     "ep 5 (sam-waiting-reply, with Priya): staring at \"Read 9:14\", would rather get a no; uncertainty is the stress (de Berker et al. 2016: 45 volunteers, a 50% shock chance was more stressful than 0% or 100%); Priya flips his phone: \"you're not needy\"",
     "ep 6 (priya-urgent-emails): sticks a \"BIG THING FIRST\" note on Priya's laptop",
-    "ep 7 (sam-shower-mind, with Priya): in the shower, mind already at tomorrow's meeting; mind wandering (Killingsworth & Gilbert 2010: minds wandered ~47% of the time, less happy when wandering); ends just feeling the water"
+    "ep 7 (sam-shower-mind, with Priya): in the shower, mind already at tomorrow's meeting; mind wandering (Killingsworth & Gilbert 2010: minds wandered ~47% of the time, less happy when wandering); ends just feeling the water",
+    "ep 8 (sam-reach-out, with Grace + Omar): almost doesn't text an old friend (Omar) because it feels random, types 'hey' and deletes it; reaching out is appreciated more than we think (Liu, Rim, Min & Min 2022: the more surprising, the bigger the gap); hits send, Omar replies 'NO WAY!! HI!!'"
    ]
   },
   "priya": {
@@ -63,7 +64,8 @@
     "ep 6 (leo-ten-minutes): shows Leo his last essay took 2 hours: \"use last time, not hope\"",
     "ep 7 (omar-need-help, with Omar): hears Omar say 'I need help' over coffee and smiles",
     "ep 8 (omar-open-book, with Omar): holds up a mirror to Omar: 'they read you too'",
-    "ep 9 (omar-wreck-months, with Omar): 'sooner than you think' — the psychological immune system"
+    "ep 9 (omar-wreck-months, with Omar): 'sooner than you think' — the psychological immune system",
+    "ep 10 (sam-reach-out): 'random IS the gift'"
    ]
   },
   "omar": {
@@ -76,7 +78,8 @@
     "ep 3 (omar-knew-it, with Priya): yells \"I knew it!\" after the match, but last week texted \"no chance\"; hindsight bias (Fischhoff & Beyth 1975: after Nixon's 1972 trips, people remembered giving higher odds to what happened); starts writing his guesses down",
     "ep 4 (omar-need-help, with Grace): almost doesn't tell Grace 'I need help' because it would look weak; beautiful mess effect (Bruk, Scholl & Bless 2018); says it, and Grace just smiles",
     "ep 5 (omar-open-book, with Grace): reads his friends like a book, sure they can't read him; illusion of asymmetric insight (Pronin, Kruger, Savitsky & Ross 2001); Grace holds up a mirror: they read you too",
-    "ep 6 (omar-wreck-months, with Grace): loses the final, sure he'll be miserable for months; impact/durability bias (Gilbert et al. 1998, tenure study)"
+    "ep 6 (omar-wreck-months, with Grace): loses the final, sure he'll be miserable for months; impact/durability bias (Gilbert et al. 1998, tenure study)",
+    "ep 7 (sam-reach-out): the old friend on the other end of Sam's 'random' text; thrilled to hear from him"
    ]
   }
  }

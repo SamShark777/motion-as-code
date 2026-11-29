@@ -1,0 +1,376 @@
+{
+ "slug": "lila-froze-pitch",
+ "no": 235,
+ "format": "retro",
+ "look": "retro",
+ "series": "Lila",
+ "episode": 15,
+ "cast": [
+  "lila",
+  "mae",
+  "doubt"
+ ],
+ "title": [
+  "5 Signs",
+  "You Over-Judge"
+ ],
+ "credit": "Savitsky, Epley & Gilovich · 2001",
+ "handle": "@aroundthestrangeai",
+ "post": {
+  "title": "5 Signs You Think People Judge You Harder Than They Do #shorts",
+  "description": "How many did you check? Tell me in the comments. Send this to the friend who checks all five. Lila froze mid-presentation and replayed it all week. In 'Do others judge us as harshly as we think? Overestimating the impact of our failures, shortcomings, and mishaps' (Journal of Personality and Social Psychology, 2001), Kenneth Savitsky, Nicholas Epley and Thomas Gilovich found that people who suffered a public mishap expected observers to judge them more harshly than the observers actually did. You see the slip in close-up; they see the whole person. #psychology #shorts #overthinking #embarrassment #socialanxiety",
+  "tags": [
+   "embarrassment",
+   "public mistakes",
+   "Savitsky Epley Gilovich",
+   "overthinking",
+   "psychology",
+   "social anxiety"
+  ]
+ },
+ "thumb_text": "5 Signs You Over-Judge Yourself",
+ "thumb_emph": "Over-Judge",
+ "thumb_mood": "worried",
+ "music_vibe": "playful",
+ "pattern": "signs-list",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Lila froze mid-presentation and replayed it all week",
+  "lean": "pain",
+  "snapback": "But the room judged her LESS than she thinks."
+ },
+ "relate": "barnum",
+ "question": "How many did you check?",
+ "share": "Send this to the friend who checks all five.",
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "RFFreeze",
+   "chunks": [
+    [
+     "Lila froze"
+    ],
+    [
+     "mid-PRESENTATION.",
+     {
+      "emph": "PRESENTATION"
+     }
+    ],
+    [
+     "She's replayed it"
+    ],
+    [
+     "all week."
+    ]
+   ],
+   "text": "Lila froze mid-PRESENTATION. She's replayed it all week.",
+   "tone": "dry, amused",
+   "cam": [
+    540,
+    800,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Lean",
+   "art": "RFFive",
+   "chunks": [
+    [
+     "Five signs"
+    ],
+    [
+     "you do"
+    ],
+    [
+     "it TOO.",
+     {
+      "emph": "TOO"
+     }
+    ]
+   ],
+   "text": "Five signs you do it TOO.",
+   "tone": "knowingly, teasing"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "RFKinder",
+   "chunks": [
+    [
+     "But the room"
+    ],
+    [
+     "judged her"
+    ],
+    [
+     "LESS than",
+     {
+      "emph": "LESS"
+     }
+    ],
+    [
+     "she thinks."
+    ]
+   ],
+   "text": "But the room judged her LESS than she thinks.",
+   "tone": "whispers, surprised",
+   "cam": [
+    540,
+    760,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Sign1",
+   "art": "RFSign1",
+   "chunks": [
+    [
+     "One: you"
+    ],
+    [
+     "replay a stumble"
+    ],
+    [
+     "from MONTHS ago.",
+     {
+      "emph": "MONTHS"
+     }
+    ]
+   ],
+   "text": "One: you replay a stumble from MONTHS ago.",
+   "tone": "teasing"
+  },
+  {
+   "sec": "cd",
+   "scene": "Sign2",
+   "art": "RFSign2",
+   "chunks": [
+    [
+     "Two: you"
+    ],
+    [
+     "apologise for"
+    ],
+    [
+     "a typo"
+    ],
+    [
+     "three TIMES.",
+     {
+      "emph": "TIMES"
+     }
+    ]
+   ],
+   "text": "Two: you apologise for a typo three TIMES.",
+   "tone": "playful",
+   "say": "Two: you apologize for a typo three times."
+  },
+  {
+   "sec": "cd",
+   "scene": "Sign3",
+   "art": "RFSign3",
+   "chunks": [
+    [
+     "Three: one"
+    ],
+    [
+     "bad moment,"
+    ],
+    [
+     "and they've"
+    ],
+    [
+     "written you OFF.",
+     {
+      "emph": "OFF"
+     }
+    ]
+   ],
+   "text": "Three: one bad moment, and they've written you OFF.",
+   "tone": "dramatic, quick"
+  },
+  {
+   "sec": "cd",
+   "scene": "Sign4",
+   "art": "RFSign4",
+   "chunks": [
+    [
+     "Four: you"
+    ],
+    [
+     "rehearse a 'sorry'"
+    ],
+    [
+     "nobody ASKED for.",
+     {
+      "emph": "ASKED"
+     }
+    ]
+   ],
+   "text": "Four: you rehearse a 'sorry' nobody ASKED for.",
+   "tone": "sheepish"
+  },
+  {
+   "sec": "cd",
+   "scene": "Sign5",
+   "art": "RFSign5",
+   "chunks": [
+    [
+     "Five: you"
+    ],
+    [
+     "think they'll"
+    ],
+    [
+     "remember it"
+    ],
+    [
+     "FOREVER.",
+     {
+      "emph": "FOREVER"
+     }
+    ]
+   ],
+   "text": "Five: you think they'll remember it FOREVER.",
+   "tone": "slower, a little guilty"
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "RFStudy",
+   "chunks": [
+    [
+     "In 2001,"
+    ],
+    [
+     "psychologists tested"
+    ],
+    [
+     "embarrassing public"
+    ],
+    [
+     "SLIP-UPS.",
+     {
+      "emph": "SLIP-UPS"
+     }
+    ]
+   ],
+   "text": "In 2001, psychologists tested embarrassing public SLIP-UPS.",
+   "tone": "curious",
+   "say": "In two thousand one, psychologists tested embarrassing public slip-ups."
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "RFScale",
+   "chunks": [
+    [
+     "People expected"
+    ],
+    [
+     "harsh judgments."
+    ],
+    [
+     "Observers were"
+    ],
+    [
+     "KINDER",
+     {
+      "emph": "KINDER"
+     }
+    ],
+    [
+     "than they feared."
+    ]
+   ],
+   "text": "People expected harsh judgments. Observers were KINDER than they feared.",
+   "tone": "surprised"
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "RFCloseUp",
+   "chunks": [
+    [
+     "You see"
+    ],
+    [
+     "the slip"
+    ],
+    [
+     "in CLOSE-UP.",
+     {
+      "emph": "CLOSE-UP"
+     }
+    ],
+    [
+     "They see"
+    ],
+    [
+     "the whole person."
+    ]
+   ],
+   "text": "You see the slip in CLOSE-UP. They see the whole person.",
+   "tone": "thoughtfully, reassuring"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "RFWhatFreeze",
+   "chunks": [
+    [
+     "Mae shrugs:"
+    ],
+    [
+     "'What freeze?"
+    ],
+    [
+     "Your pitch"
+    ],
+    [
+     "was GOOD.'",
+     {
+      "emph": "GOOD"
+     }
+    ]
+   ],
+   "text": "Mae shrugs: 'What freeze? Your pitch was GOOD.'",
+   "tone": "warmly, amused"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "RFEndSigns",
+   "chunks": [
+    [
+     "How many"
+    ],
+    [
+     "did you CHECK?",
+     {
+      "emph": "CHECK"
+     }
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who checks"
+    ],
+    [
+     "all five."
+    ]
+   ],
+   "text": "How many did you CHECK? Send this to the friend who checks all five.",
+   "tone": "warmly, playful"
+  }
+ ]
+}

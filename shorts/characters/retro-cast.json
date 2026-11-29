@@ -66,7 +66,8 @@
     "ep 11 (arthur-rainy-trip): waves a camping brochure at Arthur; he says 'obviously'",
     "ep 12 (mae-five-safe-signs, with The Doubt; signs-list): skips the audition ('there'll be other chances'); '5 signs you play it safe'; regret of inaction (Gilovich & Medvec 1995); books the next audition",
     "ep 13 cameo (lila-next-desk): Lila's next-desk best friend; walks over with two coffees after Lila moves desks",
-    "ep 14 (mae-said-no, with The Doubt + Otto): says no to Otto's barbecue, lies awake sure he's furious; invitation declines (Givi & Kirk 2023: five experiments, 2,000+ people; decliners overestimate the inviter's upset); Monday Otto shrugs 'next month, then'"
+    "ep 14 (mae-said-no, with The Doubt + Otto): says no to Otto's barbecue, lies awake sure he's furious; invitation declines (Givi & Kirk 2023: five experiments, 2,000+ people; decliners overestimate the inviter's upset); Monday Otto shrugs 'next month, then'",
+    "ep 15 (lila-froze-pitch): her mentee Lila is sure the room wrote her off; Mae shrugs 'What freeze?'"
    ]
   },
   "otto": {
@@ -120,7 +121,8 @@
     "ep 11 (otto-swapped-logo, with Otto): swaps Otto's logo cards; guards her own 'pick' like a trophy",
     "ep 12 (lila-payday-coffee, with Otto): payday headphones buzz lasts an hour; prosocial spending (Dunn, Aknin & Norton 2008); buys Otto a coffee, best five bucks all week",
     "ep 13 (lila-next-desk, with Mae): new work best friend is Mae from the next desk; proximity effect (Festinger, Schachter & Back 1950, MIT Westgate: next-door neighbours, stairway flats made friends upstairs); Lila moves desks, Mae walks over anyway",
-    "ep 14 (otto-lunch-talker): buried under Otto's monologue at lunch; stays for dessert once he asks a follow-up"
+    "ep 14 (otto-lunch-talker): buried under Otto's monologue at lunch; stays for dessert once he asks a follow-up",
+    "ep 15 (lila-froze-pitch, with Mae + The Doubt; signs-list): froze mid-presentation and replayed it all week; '5 signs you think people judge you harder than they do'; harsh-judgment illusion (Savitsky, Epley & Gilovich 2001: observers judged mishaps less harshly than people expected); Mae: 'What freeze? Your pitch was good.'"
    ]
   },
   "doubt": {
@@ -137,7 +139,8 @@
     "ep 3 (mae-too-many-shows, with Mae): whispers 'what if the other one's better?' over a long menu (choice overload)",
     "ep 4 (lila-train-stranger, with Lila): hisses 'it'll be awkward' on the train; shrinks to a pea when Lila says hi",
     "ep 5 (mae-five-safe-signs, with Mae): rides Mae's shoulder past the audition door, shouts 'WHAT IF?'; shrinks to a pea when she signs up",
-    "ep 6 (mae-said-no): whispers 'he's furious, he'll never invite you again' from Mae's shoulder; shrinks to a pea when Otto shrugs"
+    "ep 6 (mae-said-no): whispers 'he's furious, he'll never invite you again' from Mae's shoulder; shrinks to a pea when Otto shrugs",
+    "ep 7 (lila-froze-pitch): grins over the '5 signs', sits on Lila's shoulder and shrinks to a pea when Mae shrugs"
    ]
   }
  }
