@@ -1,0 +1,24 @@
+{
+ "slug": "asch-conformity-cinema",
+ "no": 268,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "note": "Shivam 2026-11-30: code-drawn cinematic sample (fast cuts, whip pans, focus pulls) modelled on his reference recording. Asch 1951: ~75% of participants went along with the wrong majority at least once.",
+ "post": {
+  "title": "Everyone Said the Wrong Answer. Would You? #shorts",
+  "description": "1951: Solomon Asch asked students a simple question: which line matches? One by one, everyone else in the room gave the same wrong answer. About three out of four real participants went along with the group at least once. Would you have said C? Comment below. Source: Asch, S. E. (1951/1956), conformity experiments. Music: \"Satiate - only percussion\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #conformity #aschexperiment #shorts",
+  "tags": [
+   "Asch experiment",
+   "conformity",
+   "peer pressure",
+   "psychology",
+   "social psychology"
+  ]
+ }
+}
