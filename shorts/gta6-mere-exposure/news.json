@@ -1,0 +1,154 @@
+{
+ "slug": "gta6-mere-exposure",
+ "masthead": "MON · NOV 30",
+ "music": "6f3ffb1625.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You've been driving around GTA 6 since launch. Now its songs live in your head.",
+   "say": "You've been driving around G.T.A. six since launch. Now its songs live in your head.",
+   "board": {
+    "headline": "GTA 6\nON REPEAT",
+    "chips": [
+     {
+      "text": "IN-GAME RADIO",
+      "color": "mus",
+      "at": 1.0
+     },
+     {
+      "text": "\"STUCK IN MY HEAD\"",
+      "color": "red",
+      "at": 3.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "The GTA 6 album just debuted at number one on the Billboard 200. A first for a game.",
+   "say": "The G.T.A. six album just debuted at number one on the Billboard two hundred. A first for a game.",
+   "board": {
+    "headline": "NO. 1 ON\nBILLBOARD",
+    "chips": [
+     {
+      "text": "~165K UNITS · WEEK 1",
+      "color": "paper",
+      "at": 2.3
+     },
+     {
+      "text": "OLD RECORD: NO. 26",
+      "color": "mus",
+      "at": 3.6
+     },
+     {
+      "text": "FIRST GAME SOUNDTRACK EVER",
+      "color": "red",
+      "at": 4.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Because they're bangers. I'd love them anyway.",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "BANGERS!",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "GUS'S PREDICTION",
+      "color": "mus",
+      "at": 0.3
+     },
+     {
+      "text": "\"OBJECTIVELY\"",
+      "color": "red",
+      "at": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's the mere exposure effect. Zajonc, 1968: the more people saw a strange word, the more they liked it.",
+   "say": "That's the mere exposure effect. Zy-ence, nineteen sixty-eight: the more people saw a strange word, the more they liked it.",
+   "brow": "up",
+   "board": {
+    "big": {
+     "text": "MERE EXPOSURE",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "ZAJONC · 1968",
+      "color": "paper",
+      "at": 1.9
+     },
+     {
+      "text": "SEEN 1×: MEH",
+      "color": "mus",
+      "at": 3.8
+     },
+     {
+      "text": "SEEN 25×: LIKED",
+      "color": "teal",
+      "at": 5.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "You didn't choose those songs. You heard them every car ride.",
+   "board": {
+    "bar": {
+     "label": "TIMES HEARD",
+     "sub": "how much you like it: UP",
+     "fill": 0.85
+    },
+    "chips": [
+     {
+      "text": "EVERY CAR RIDE",
+      "color": "mus",
+      "at": 1.7
+     }
+    ],
+    "stamp": {
+     "text": "NOT TASTE",
+     "at": 2.7
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So my taste is just... reps?",
+   "board": {
+    "big": {
+     "text": "JUST REPS?",
+     "color": "mus"
+    },
+    "chips": [
+     {
+      "text": "MY TASTE?!",
+      "color": "red",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Real bangers, or just familiar? Vote in the comments.",
+   "board": {
+    "vote": [
+     "BANGERS",
+     "FAMILIAR",
+     "BOTH"
+    ]
+   }
+  }
+ ]
+}

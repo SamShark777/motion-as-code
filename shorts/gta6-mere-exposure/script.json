@@ -1,0 +1,31 @@
+{
+ "slug": "gta6-mere-exposure",
+ "no": 269,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "question": "Real bangers, or just familiar?",
+ "note": "Daily news Short 2026-11-30. Confirmed (Billboard chart-beat headline + Game Rant Nov 30 2026 citing Billboard/Luminate + Wccftech): 'Grand Theft Auto VI: The Album' debuted at No. 1 on the Billboard 200, first video game soundtrack ever to do so; ~165,000 first-week equivalent units; previous best game-soundtrack peak No. 26 (BTS World, 2019). Nothing alleged. Gus's 'bangers' line is opinion. Psychology: mere exposure effect, Zajonc 1968, J. Personality & Social Psychology Monograph 9(2) — nonsense words / Chinese-like characters shown more often (0-25 times) were rated more positively.",
+ "post": {
+  "title": "GTA 6's Album Just Hit No. 1. Your Brain Was Trained to Love It. #shorts",
+  "description": "'Grand Theft Auto VI: The Album' just debuted at No. 1 on the Billboard 200, the first video game soundtrack ever to top the chart, with about 165,000 first-week units. Gus says the songs are just bangers; Nell names the mere exposure effect: in 1968 Robert Zajonc found that the more often people saw a strange word, the more they liked it. Hours of in-game radio do the same to your ears. Real bangers, or just familiar? Comment below. Sources: Billboard (Nov 2026); Game Rant (Nov 30, 2026); Zajonc, Journal of Personality and Social Psychology (1968). Music: \"Club Seamus\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #gta6 #billboard #mereexposure #shorts",
+  "tags": [
+   "GTA 6",
+   "GTA VI soundtrack",
+   "Billboard 200",
+   "mere exposure effect",
+   "Zajonc",
+   "psychology",
+   "news"
+  ]
+ }
+}
