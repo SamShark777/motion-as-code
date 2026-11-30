@@ -1,0 +1,18 @@
+{
+ "no": 269,
+ "slug": "gta6-mere-exposure",
+ "date": "2026-11-30",
+ "slot": "09:00",
+ "due": "2026-11-30T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-11-30/gta6-mere-exposure.mp4",
+ "buffer": {
+  "instagram": "6b0d7d7aba6676ee0fd42d46",
+  "tiktok": "6b0d7d7a3c659e6be2ab1608"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 33.5
+}
