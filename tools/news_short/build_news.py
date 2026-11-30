@@ -34,6 +34,7 @@ W = f'/tmp/news/{SLUG}'
 os.makedirs(W + '/vo', exist_ok=True)
 shutil.copytree(os.path.join(os.path.dirname(__file__), 'template'), W, dirs_exist_ok=True)
 os.chdir(W)
+HF = os.environ.get('HYPERFRAMES_PKG', 'hyperframes@0.10.0')  # pinned: a fresh release can 404 on npm for a while
 BROWSER = (glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome') + glob.glob('/opt/pw-browsers/chromium_headless_shell-*/chrome-linux*/headless_shell'))[0]
 ENV = dict(os.environ, HYPERFRAMES_BROWSER_PATH=BROWSER)
 def run(*a, **k): return subprocess.run(a, check=True, env=ENV, **k)
@@ -46,7 +47,7 @@ for i, ln in enumerate(L):
     key = f'vo/{i:02d}.txt'
     if os.path.exists(f) and os.path.exists(key) and open(key).read() == ln['who'] + '|' + say: continue
     v, s = V[ln['who']]
-    run('npx', 'hyperframes', 'tts', say, '-v', v, '-s', s, '-o', f, capture_output=True)
+    run('npx', '-y', HF, 'tts', say, '-v', v, '-s', s, '-o', f, capture_output=True)
     open(key, 'w').write(ln['who'] + '|' + say)
 durs = [float(subprocess.check_output(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'vo/{i:02d}.wav'])) for i in range(len(L))]
 GAP, START = 0.28, 0.45
@@ -159,9 +160,11 @@ html,body{{width:1080px;height:1920px;overflow:hidden;background:#EDE6D6}}
 <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
  <div class="dots" data-layout-ignore></div><div class="fold" data-layout-ignore></div>
  <div class="mast" data-layout-ignore><b>THE DAILY OVERTHINK</b><span>{e(SP.get("masthead", ""))}</span></div>
+ <div id="stage" style="position:absolute;inset:0;transform-origin:540px 900px">
  {"".join(boards)}
  {GUS}
  {NELL}
+ </div>
 {cap_html}
 </div>
 <script>
@@ -192,6 +195,12 @@ WHO.forEach((w, i) => {{
   tl.set(el + ' .m-open', {{opacity:0}}, S[i] + D[i]); tl.set(el + ' .m-closed', {{opacity:1}}, S[i] + D[i]);
 }});
 {json.dumps(brows)}.forEach(([i, w, d]) => {{ tl.to('#' + w + ' .brow', {{y: d === 'up' ? -12 : 8, duration:0.15}}, S[i]); tl.to('#' + w + ' .brow', {{y:0, duration:0.2}}, S[i] + D[i]); }});
+// Shivam 2026-11-30: fast visuals — re-frame the stage on every line and mid-line (~1-1.5 s)
+const FR = [[1,0,0],[1.08,-35,12],[1.04,40,22],[1.1,0,28],[1.05,-25,16]]; let fi = 0;
+WHO.forEach((w, i) => {{
+  const cuts = [S[i]]; for (let c = S[i] + 1.3; c < S[i] + D[i] - 0.4; c += 1.3) cuts.push(c);
+  cuts.forEach(c => {{ const f = FR[(++fi) % FR.length]; const x = (w === 'gus' ? -1 : 1) * Math.abs(f[1]); tl.to('#stage', {{scale:f[0], x:x, y:f[2], duration:0.12, ease:'power3.out'}}, c); }});
+}});
 window.__timelines['main'] = tl; tl.seek(0);
 </script></body></html>'''
 open('index.html', 'w').write(html)
@@ -200,10 +209,10 @@ print('built', W, 'total', TOTAL, 's')
 if '--snap' in sys.argv or '--render' in sys.argv:
     at = ','.join(str(round(s + d * 0.85, 2)) for s, d in zip(starts, durs))
     shutil.rmtree('snap', ignore_errors=True)
-    run('npx', 'hyperframes', 'snapshot', '--at', at, '--no-end', '-o', 'snap', capture_output=True)
+    run('npx', '-y', HF, 'snapshot', '--at', at, '--no-end', '-o', 'snap', capture_output=True)
     print('contact sheets:', sorted(glob.glob(W + '/snap/contact-sheet*.jpg')))
 if '--render' in sys.argv:
-    run('npx', 'hyperframes', 'render', '-o', 'silent.mp4', capture_output=True)
+    run('npx', '-y', HF, 'render', '-o', 'silent.mp4', capture_output=True)
     mus = SP.get('music', '3aab69285b.ogg')
     with open('music.ogg', 'wb') as f: f.write(subprocess.check_output(['git', '-C', ROOT, 'show', f'origin/music:{mus}']))
     out = os.path.join(ROOT, 'shorts', SLUG, 'source'); os.makedirs(out, exist_ok=True)

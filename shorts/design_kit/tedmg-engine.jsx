@@ -5,6 +5,17 @@
 // centre, default 1480 — move it if the subject sits there).
 const MG_CAP_FONT = "'Bebas Neue', 'Oswald', sans-serif";
 
+// Shivam 2026-11-30: fast visuals — re-frame on every caption chunk (~1 s): alternating punch-ins + offsets, snapped in ~0.1 s.
+function fastCut(r, t) {
+  if (window.SCRIPT && window.SCRIPT.fast === false) return [1, 0, 0];
+  const FR = [[1, 0, 0], [1.09, -34, -22], [1.045, 38, 12], [1.13, 0, -38], [1.06, -26, 26]];
+  const bs = (r.beats || []).filter((b) => b > 0.08 && b <= t);
+  const n = bs.length, last = n ? bs[n - 1] : 0;
+  const a = FR[Math.max(0, n - 1) % FR.length], b = FR[n % FR.length];
+  const e = n ? 1 - Math.exp(-(t - last) * 24) : 1;
+  return [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, a[2] + (b[2] - a[2]) * e];
+}
+
 function MGCaption({ T, r }) {
   let cur = -1;
   r.abs.forEach((c, i) => { if (T >= c.at) cur = i; });
@@ -31,8 +42,9 @@ function MGScene({ r, T }) {
   const t = T - r.start, dur = Math.max(0.1, r.end - r.start);
   const Art = window[r.art] || (() => null);
   const [fx, fy, s0, s1] = r.cam || [540, 960, 1, 1.06];
-  const k = MG.lerp(s0, s1, MG.clamp(t / dur)) * (1 + 0.035 * Math.exp(-Math.max(0, t) * 14));
-  const tx = (540 - fx) * (k - 1) / k, ty = (960 - fy) * (k - 1) / k;
+  const FC = fastCut(r, t);
+  const k = (MG.lerp(s0, s1, MG.clamp(t / dur)) * (1 + 0.035 * Math.exp(-Math.max(0, t) * 14))) * FC[0];
+  const tx = (540 - fx) * (k - 1) / k + FC[1] / k, ty = (960 - fy) * (k - 1) / k + FC[2] / k;
   const seed = Math.floor(T * 12) % 4, u = 'u' + React.useId().replace(/[^a-zA-Z0-9]/g, '');
   return (
     <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: '#000' }}>

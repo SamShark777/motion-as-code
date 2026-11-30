@@ -9,7 +9,9 @@
       "look": "ted2",
       "cast": "shorts/characters/ted2-cast.json",
       "example": "shorts/rename-nerves",
-      "min_gap": 2
+      "min_gap": 2,
+      "auto": false,
+      "note_2026_11_30": "Shivam: removed from rotation (weakest on YouTube for weeks)."
     },
     {
       "id": "tedmg",
@@ -36,7 +38,7 @@
       "look": "xplog",
       "cast": "shorts/characters/xplog-cast.json",
       "example": "shorts/finn-left-on-read",
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "expressionism",
@@ -49,6 +51,6 @@
       "auto": false
     }
   ],
-  "weights_note": "2026-11-05 experiment: own-data medians retro 1044 / tedmg 965 vs ted2 319 views -> retro & tedmg weighted 2x.",
+  "weights_note": "2026-11-30 (Shivam): ted2 out of rotation; xplog, retro, tedmg weight 2 each (xplog made the 2 best Reels since Oct 30).",
   "rotation_note": "2026-11-08 (Shivam): through the Nov 15 review, retro + tedmg carry the rotation; ted2 limited to at most 1 in any 3 picks (min_gap 2 = not picked if it was one of the last 2), so about one Ted 2 a day. expressionism stays auto:false (paused, 12 views); off-slot topical tests (vox-explainer, hyperframes) paused too. 2026-11-09 (Shivam): experiment log (xplog) added to the rotation at weight 1 (retro/tedmg stay 2x), so roughly 1 pick in 5-6 until the review."
 }
