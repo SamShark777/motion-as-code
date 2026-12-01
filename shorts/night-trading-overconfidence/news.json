@@ -1,0 +1,148 @@
+{
+ "slug": "night-trading-overconfidence",
+ "masthead": "TUE · DEC 1",
+ "music": "98f83615b3.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You can buy stocks at 3 a.m. from Sunday. Finally!",
+   "say": "You can buy stocks at three A.M. from Sunday. Finally!",
+   "board": {
+    "headline": "STOCKS AT\n3 A.M.",
+    "chips": [
+     {
+      "text": "FROM SUNDAY",
+      "color": "mus",
+      "at": 1.5
+     },
+     {
+      "text": "BUY BUY BUY",
+      "color": "teal",
+      "at": 2.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Nasdaq is set to trade 23 hours a day from December 6. Night trading is expected to be thin.",
+   "say": "Nasdaq is set to trade twenty-three hours a day from December sixth. Night trading is expected to be thin.",
+   "board": {
+    "card": {
+     "title": "NASDAQ · DEC 6",
+     "body": "23 hours a day, 5 days a week. Night session 9 p.m.–4 a.m. ET."
+    },
+    "chips": [
+     {
+      "text": "23 HRS / DAY",
+      "color": "mus",
+      "at": 1.3
+     },
+     {
+      "text": "FROM DEC 6",
+      "color": "paper",
+      "at": 3.0
+     },
+     {
+      "text": "THIN NIGHT TRADING",
+      "color": "red",
+      "at": 4.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "More hours, more trades, more money. I'm setting an alarm.",
+   "board": {
+    "big": {
+     "text": "MORE = MONEY?",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "MORE HOURS",
+      "color": "paper",
+      "at": 0.2
+     },
+     {
+      "text": "MORE TRADES",
+      "color": "mus",
+      "at": 0.9
+     },
+     {
+      "text": "⏰ ALARM: 3:00 A.M.",
+      "color": "red",
+      "at": 2.2
+     }
+    ]
+   },
+   "brow": "up"
+  },
+  {
+   "who": "nell",
+   "text": "That's overconfidence. Barber and Odean, 2000: heavy traders earned 11.4% a year. The market, 17.9%.",
+   "say": "That's overconfidence. Barber and Odean, two thousand: heavy traders earned eleven point four percent a year. The market, seventeen point nine.",
+   "board": {
+    "chips": [
+     {
+      "text": "BARBER & ODEAN · 2000",
+      "color": "paper",
+      "at": 1.2
+     },
+     {
+      "text": "HEAVY TRADERS: 11.4%/YR",
+      "color": "red",
+      "at": 3.2
+     },
+     {
+      "text": "MARKET: 17.9%",
+      "color": "teal",
+      "at": 5.6
+     }
+    ],
+    "headline": "OVERCONFIDENCE"
+   },
+   "brow": "down"
+  },
+  {
+   "who": "nell",
+   "text": "More hours aren't more skill. Just more chances to follow a hunch.",
+   "board": {
+    "bar": {
+     "label": "HOURS TO TRADE",
+     "sub": "your edge: SAME AS BEFORE",
+     "fill": 0.95
+    },
+    "stamp": {
+     "text": "NOT MORE SKILL",
+     "at": 1.6
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So sleeping is a strategy?",
+   "board": {
+    "headline": "SLEEP IS A\nSTRATEGY?",
+    "scrawl": {
+     "text": "zzz",
+     "at": 0.8
+    }
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Would you trade at 3 a.m.? Yes, no, or only in pajamas?",
+   "say": "Would you trade at three A.M.? Yes, no, or only in pajamas?",
+   "board": {
+    "headline": "3 A.M.\nTRADER?",
+    "vote": [
+     "YES",
+     "NO",
+     "IN PJS"
+    ]
+   }
+  }
+ ]
+}

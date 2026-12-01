@@ -1,0 +1,32 @@
+{
+ "slug": "night-trading-overconfidence",
+ "no": 271,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "question": "Would you trade at 3 a.m.? Yes, no, or only in pajamas?",
+ "note": "Story: Nasdaq (and NYSE Arca) scheduled to move to 23-hour, five-day US equity trading from Sunday Dec 6, 2026, 9 p.m. ET (night session 9 p.m.-4 a.m. ET, 8-9 p.m. pause). Confirmed: Nasdaq 23/5 Trading hub (nasdaq.com, launch 'pending SIP readiness'); Simpson Thacher memo Nov 24, 2026 (also: extended hours historically lower liquidity, wider spreads; market makers not expected overnight); NewsNation via Yahoo Finance Nov 29, 2026. Said 'scheduled/set to' since launch is still pending readiness. Nothing alleged. Psychology: overconfidence, Barber & Odean 2000, Journal of Finance 55(2): 66,465 households 1991-96, heaviest traders earned 11.4%/yr vs market 17.9% (verified on RePEc abstract). Chose this over the Anthropic training-delay story (conflicting/unreadable sources) and Spain election (political).",
+ "post": {
+  "title": "Stocks Will Trade at 3 A.M. Your Brain Thinks That's an Edge. #shorts",
+  "description": "Would you trade at 3 a.m.? Yes, no, or only in pajamas? Comment below.\n\nNasdaq is scheduled to start trading US stocks 23 hours a day, five days a week, from Sunday, Dec 6, with a new night session from 9 p.m. to 4 a.m. ET. Overnight trading is expected to be thin, with fewer traders and wider spreads. Gus is setting an alarm; Nell names the overconfidence effect: in Barber & Odean's 2000 study of 66,465 households, the ones that traded most earned 11.4% a year while the market returned 17.9%. More hours aren't more skill.\n\nSources: Nasdaq 23/5 Trading information hub (Dec 2026); Simpson Thacher & Bartlett, Nov 24, 2026; NewsNation via Yahoo Finance, Nov 29, 2026; Barber & Odean, Journal of Finance (2000).\n\nMusic: \"Night on the Docks - Trumpet\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #stockmarket #investing #overconfidence #news #shorts",
+  "tags": [
+   "Nasdaq",
+   "23 hour trading",
+   "overnight trading",
+   "overconfidence",
+   "Barber and Odean",
+   "psychology",
+   "investing",
+   "news"
+  ]
+ }
+}
