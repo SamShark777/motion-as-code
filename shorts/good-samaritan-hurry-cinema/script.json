@@ -1,0 +1,37 @@
+{
+ "slug": "good-samaritan-hurry-cinema",
+ "no": 270,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "question": "Would you have stopped?",
+ "music": "Scissors",
+ "note": "Cinematic story No. 2. Darley & Batson (1973), 'From Jerusalem to Jericho', JPSP 27(1):100-108; run at Princeton Theological Seminary (Dec 1970). Seminary students walked to another building to give a short talk (half on the Good Samaritan parable); on the way a man (confederate) sat slumped in a doorway, coughing and groaning. Stopped to help: low hurry 63%, intermediate 45%, high hurry 10%; talk topic made no significant difference; on several occasions students going to talk on the Good Samaritan literally stepped over him. Sources checked: Psychology Today (Geher 2017), whatsthepont.blog 2016, thinke.org 2009, By Common Consent 2018, Stanford SPARQ.",
+ "lines": [
+  "You're late, and a stranger is slumped in a doorway, groaning.",
+  "Princeton, 1970: seminary students walk across campus to give a talk.",
+  "Half of them will preach on the Good Samaritan.",
+  "Some are told: you're late. Hurry.",
+  "With time to spare, sixty-three percent stopped to help.",
+  "In a hurry? Just ten percent.",
+  "Some literally stepped over him, on their way to talk about helping strangers.",
+  "Would you have stopped? Comment below."
+ ],
+ "post": {
+  "title": "They Were Going to Preach About Helping. Then They Stepped Over Him. #shorts",
+  "description": "Would you have stopped? Comment below.\n\nPrinceton, 1970: seminary students had to walk to another building to give a talk, half of them on the Good Samaritan. On the way, a man sat slumped in a doorway, coughing and groaning. With time to spare, 63% stopped to help. Told they were late and had to hurry, just 10% did. Some literally stepped over him.\n\nSource: Darley & Batson, 1973 (\"From Jerusalem to Jericho\").\nMusic: \"Scissors\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #goodsamaritan #socialpsychology #bystandereffect #shorts",
+  "tags": [
+   "Good Samaritan experiment",
+   "Darley and Batson",
+   "helping behavior",
+   "psychology",
+   "social psychology",
+   "bystander"
+  ]
+ }
+}
