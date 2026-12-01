@@ -1,0 +1,17 @@
+{
+ "no": 230,
+ "slug": "mae-said-no",
+ "date": "2026-12-01",
+ "slot": "14:00",
+ "due": "2026-12-01T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-01/mae-said-no.mp4",
+ "buffer": {
+  "youtube": "6b0e7436ea667602cb98c13d",
+  "instagram": "6b0e743710c83b182a9fa02e",
+  "tiktok": "6b0e7438cf30ce2bf04dfeb3"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 31.8
+}
