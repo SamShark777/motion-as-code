@@ -1,0 +1,18 @@
+{
+ "no": 270,
+ "slug": "good-samaritan-hurry-cinema",
+ "date": "2026-12-01",
+ "slot": "16:30",
+ "due": "2026-12-02T00:30:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-01/good-samaritan-hurry-cinema.mp4",
+ "buffer": {
+  "instagram": "6b0e9c0f5ed03043de8c1bac",
+  "tiktok": "6b0e9c10839abde2f0b3c82b"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 27.3
+}
