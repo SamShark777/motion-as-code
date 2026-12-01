@@ -18,12 +18,12 @@
  "hud": {
   "clock_label": "WAITING FOR THE NEEDLE",
   "count_label": "WHAT-IFS",
-  "count_total": 3,
+  "count_total": 2,
   "tag": "THE OVERTHINK CLUB"
  },
  "post": {
   "title": "Scared of the Needle? Hold Someone's Hand (Your Brain Calms Down) #shorts",
-  "description": "Whose hand would you grab? Tell me in the comments. Send this to the friend who'd hold yours. Ten minutes before a jab, your brain runs every what-if. In 'Lending a hand: Social regulation of the neural response to threat' (Psychological Science, 2006), James Coan, Hillary Schaefer and Richard Davidson scanned the brains of married women under the threat of a mild electric shock while they held their husband's hand, a stranger's hand, or no hand. Holding the husband's hand calmed activity in threat-related brain areas the most; a stranger's hand helped less; and the happier the marriage, the bigger the effect. You weren't built to brace alone. #psychology #shorts #anxiety #overthinking #handholding",
+  "description": "Whose hand would you grab? Tell me in the comments. Send this to the friend who'd hold yours. Ten minutes before a jab, you try to think yourself calm. In 'Lending a hand: Social regulation of the neural response to threat' (Psychological Science, 2006), James Coan, Hillary Schaefer and Richard Davidson scanned the brains of married women under the threat of a mild electric shock while they held their husband's hand, a stranger's hand, or no hand. Holding the husband's hand calmed activity in threat-related brain areas the most; a stranger's hand helped less; and the happier the marriage, the bigger the effect. Calm is social. #psychology #shorts #anxiety #overthinking #handholding",
   "tags": [
    "hand holding",
    "anxiety",
@@ -40,9 +40,9 @@
  "pattern": "Experiment log",
  "thumb_scene": 2,
  "hook": {
-  "context": "Waiting room, a needle in ten minutes, already bracing",
+  "context": "Waiting room, a needle in ten minutes, you're bracing",
   "lean": "pain",
-  "snapback": "But the trick isn't in your head. It's a HAND."
+  "snapback": "But the fix isn't thinking. It's a HAND."
  },
  "relate": "barnum",
  "question": "Whose hand would you grab?",
@@ -66,39 +66,46 @@
      "in ten minutes."
     ],
     [
-     "You're already bracing."
+     "You're bracing."
     ]
    ],
-   "text": "Waiting room. A NEEDLE in ten minutes. You're already bracing.",
+   "text": "Waiting room. A NEEDLE in ten minutes. You're bracing.",
    "tone": "dry, tense",
    "hud": {
     "title": "MINUTE 0",
     "clock": 0,
-    "count": 0
+    "count": 1,
+    "count_beat": 1
    }
   },
   {
    "sec": "cd",
    "scene": "Lean",
-   "art": "XHPoster",
+   "art": "XHWhatIf",
    "chunks": [
     [
-     "You've read"
+     "What if"
     ],
     [
-     "the same poster"
-    ],
-    [
-     "SIX times.",
+     "it HURTS?",
      {
-      "emph": "SIX"
+      "emph": "HURTS"
      }
+    ],
+    [
+     "You try"
+    ],
+    [
+     "thinking calm."
     ]
    ],
-   "text": "You've read the same poster SIX times.",
-   "tone": "knowingly, teasing",
+   "text": "What if it HURTS? You try thinking calm.",
+   "tone": "anxious, quick",
    "hud": {
-    "clock": 40
+    "title": "MINUTE 6",
+    "clock": 360,
+    "count": 2,
+    "count_beat": 1
    }
   },
   {
@@ -107,13 +114,10 @@
    "art": "XHHand",
    "chunks": [
     [
-     "But the trick"
+     "But the fix"
     ],
     [
-     "isn't in"
-    ],
-    [
-     "your head."
+     "isn't thinking."
     ],
     [
      "It's a HAND.",
@@ -122,11 +126,11 @@
      }
     ]
    ],
-   "text": "But the trick isn't in your head. It's a HAND.",
+   "text": "But the fix isn't thinking. It's a HAND.",
    "tone": "whispers, surprised",
    "hud": {
     "title": "THE TWIST",
-    "clock": 75
+    "clock": 400
    },
    "cam": [
     540,
@@ -137,90 +141,6 @@
   },
   {
    "sec": "cd",
-   "scene": "Hurt",
-   "art": "XHHurts",
-   "chunks": [
-    [
-     "Minute three."
-    ],
-    [
-     "What if"
-    ],
-    [
-     "it HURTS?",
-     {
-      "emph": "HURTS"
-     }
-    ]
-   ],
-   "text": "Minute three. What if it HURTS?",
-   "tone": "anxious, quick",
-   "hud": {
-    "title": "MINUTE 3",
-    "clock": 180,
-    "count": 1,
-    "count_beat": 2
-   }
-  },
-  {
-   "sec": "cd",
-   "scene": "Faint",
-   "art": "XHFaint",
-   "chunks": [
-    [
-     "Minute seven."
-    ],
-    [
-     "What if"
-    ],
-    [
-     "you FAINT?",
-     {
-      "emph": "FAINT"
-     }
-    ]
-   ],
-   "text": "Minute seven. What if you FAINT?",
-   "tone": "anxious, faster",
-   "hud": {
-    "title": "MINUTE 7",
-    "clock": 420,
-    "count": 2,
-    "count_beat": 2
-   }
-  },
-  {
-   "sec": "cd",
-   "scene": "Name",
-   "art": "XHName",
-   "chunks": [
-    [
-     "Minute nine."
-    ],
-    [
-     "What if"
-    ],
-    [
-     "they call"
-    ],
-    [
-     "your NAME?",
-     {
-      "emph": "NAME"
-     }
-    ]
-   ],
-   "text": "Minute nine. What if they call your NAME?",
-   "tone": "panicky, laughs",
-   "hud": {
-    "title": "MINUTE 9",
-    "clock": 540,
-    "count": 3,
-    "count_beat": 3
-   }
-  },
-  {
-   "sec": "cd",
    "scene": "Study",
    "art": "XHStudy",
    "chunks": [
@@ -228,28 +148,25 @@
      "In 2006,"
     ],
     [
-     "a brain-scan study."
+     "women in"
     ],
     [
-     "Married women,"
+     "a scanner"
     ],
     [
-     "warned of"
-    ],
-    [
-     "a small SHOCK.",
+     "await a SHOCK.",
      {
       "emph": "SHOCK"
      }
     ]
    ],
-   "text": "In 2006, a brain-scan study. Married women, warned of a small SHOCK.",
+   "text": "In 2006, women in a scanner await a SHOCK.",
    "tone": "curious",
    "hud": {
     "title": "THE STUDY",
     "run": false
    },
-   "say": "In two thousand six, a brain scan study. Married women, warned of a small shock."
+   "say": "In two thousand six, women in a scanner await a shock."
   },
   {
    "sec": "cd",
@@ -260,7 +177,7 @@
      "They held"
     ],
     [
-     "their husband's hand,"
+     "a husband's hand,"
     ],
     [
      "a STRANGER'S,",
@@ -272,7 +189,7 @@
      "or none."
     ]
    ],
-   "text": "They held their husband's hand, a STRANGER'S, or none.",
+   "text": "They held a husband's hand, a STRANGER'S, or none.",
    "tone": "building",
    "hud": {
     "title": "3 HANDS"
@@ -284,22 +201,25 @@
    "art": "XHCalm",
    "chunks": [
     [
-     "With the"
-    ],
-    [
-     "husband's hand,"
+     "Husband's hand:"
     ],
     [
      "threat areas"
     ],
     [
-     "CALMED.",
+     "CALMED most.",
      {
       "emph": "CALMED"
      }
+    ],
+    [
+     "A stranger's:"
+    ],
+    [
+     "a little."
     ]
    ],
-   "text": "With the husband's hand, threat areas CALMED.",
+   "text": "Husband's hand: threat areas CALMED most. A stranger's: a little.",
    "tone": "warm, impressed",
    "hud": {
     "title": "THE RESULT"
@@ -307,62 +227,26 @@
   },
   {
    "sec": "cd",
-   "scene": "Stranger",
-   "art": "XHStranger",
-   "chunks": [
-    [
-     "A stranger's hand"
-    ],
-    [
-     "helped a"
-    ],
-    [
-     "LITTLE.",
-     {
-      "emph": "LITTLE"
-     }
-    ]
-   ],
-   "text": "A stranger's hand helped a LITTLE.",
-   "tone": "surprised, light"
-  },
-  {
-   "sec": "cd",
-   "scene": "Bond",
-   "art": "XHBond",
-   "chunks": [
-    [
-     "Happier marriage,"
-    ],
-    [
-     "BIGGER calm.",
-     {
-      "emph": "BIGGER"
-     }
-    ]
-   ],
-   "text": "Happier marriage, BIGGER calm.",
-   "tone": "thoughtfully"
-  },
-  {
-   "sec": "cd",
    "scene": "Truth",
    "art": "XHAlone",
    "chunks": [
     [
-     "You weren't"
+     "Calm is"
     ],
     [
-     "built to"
-    ],
-    [
-     "brace ALONE.",
+     "SOCIAL.",
      {
-      "emph": "ALONE"
+      "emph": "SOCIAL"
      }
+    ],
+    [
+     "Nobody's built"
+    ],
+    [
+     "to brace alone."
     ]
    ],
-   "text": "You weren't built to brace ALONE.",
+   "text": "Calm is SOCIAL. Nobody's built to brace alone.",
    "tone": "reassuring, warm",
    "hud": {
     "title": "THE TRUTH"
@@ -380,19 +264,16 @@
      "grabs Gus's hand."
     ],
     [
-     "Jab done."
-    ],
-    [
-     "Easier than"
-    ],
-    [
-     "the WAITING.",
+     "The WAITING",
      {
       "emph": "WAITING"
      }
+    ],
+    [
+     "was worse."
     ]
    ],
-   "text": "So Ivy grabs Gus's hand. Jab done. Easier than the WAITING.",
+   "text": "So Ivy grabs Gus's hand. The WAITING was worse.",
    "tone": "warmly, amused",
    "hud": {
     "title": "MINUTE 10",
@@ -401,34 +282,15 @@
   },
   {
    "sec": "cd",
-   "scene": "Ask",
-   "art": "XHAsk",
+   "scene": "Share",
+   "art": "XHShare",
    "chunks": [
     [
      "Whose hand"
     ],
     [
-     "would YOU",
-     {
-      "emph": "YOU"
-     }
+     "would you grab?"
     ],
-    [
-     "grab?"
-    ]
-   ],
-   "text": "Whose hand would YOU grab?",
-   "tone": "curious, friendly",
-   "hud": {
-    "title": "YOUR TURN",
-    "run": false
-   }
-  },
-  {
-   "sec": "cd",
-   "scene": "Share",
-   "art": "XHShare",
-   "chunks": [
     [
      "Send this"
     ],
@@ -442,8 +304,12 @@
      "who'd hold yours."
     ]
    ],
-   "text": "Send this to the FRIEND who'd hold yours.",
-   "tone": "warmly, playful"
+   "text": "Whose hand would you grab? Send this to the FRIEND who'd hold yours.",
+   "tone": "curious, warmly",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
   }
  ]
 }

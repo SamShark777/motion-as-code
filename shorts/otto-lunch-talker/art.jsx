@@ -1,4 +1,4 @@
-// art.jsx — "5 Signs You Talk More Than You Ask" (Otto ep. 14, with Lila; retro modern illustration, signs-list).
+// art.jsx — "3 Signs You Talk More Than You Ask" (rewritten 2026-12-01 for the retention reset) (Otto ep. 14, with Lila; retro modern illustration, signs-list).
 // Question-asking increases liking: Huang, Yeomans, Brooks, Minson & Gino 2017 (JPSP) — in chats and speed dates, people who
 // asked more questions, especially follow-up questions, were liked more; speed daters who asked more got more second dates.
 // No invented numbers on screen. Full 1080×1920 frames with retro-kit.jsx; captions at y ≈ 1540; keep faces/numbers out of 1420–1660.
@@ -29,26 +29,33 @@ function WordStream({ x, y, t, n = 6, dir = 1 }) {
 
 /* 1 — hook: lunch table, Otto talking a tower of words, Lila buried behind it */
 function RLLunch({ T, t, beats }) {
-  const c3 = bt(beats, 3, 1.4);
+  const c1 = bt(beats, 1, 0.6), c3 = bt(beats, 3, 1.4);
   return (<g><RMBg kind="red" />
-    <RMChip x={540} y={110} text={t > c3 ? 'LUNCH · 1:58 PM' : 'LUNCH · 12:30 PM'} col={P.cream} size={44} pop={t / 0.25} />
+    <RMChip x={540} y={110} text={t > c1 ? 'LUNCH · 1:58 PM' : 'LUNCH · 12:30 PM'} col={t > c1 ? P.yel : P.cream} size={44} pop={t > c1 ? (t - c1) / 0.25 : t / 0.25} />
     <RMOtto x={300} y={800} s={0.42} mouth={osc(T, 0.25) > 0 ? 'open' : 'smile'} brow="up" lid={0.35} look={[1, 0]} />
-    <RMLila x={790} y={820} s={0.4} mouth="flat" brow="sad" lid={0.6} look={[-1, 0.3]} />
+    <RMLila x={790} y={820} s={0.4} mouth={t > c1 ? 'frown' : 'flat'} brow="sad" lid={t > c1 ? 0.75 : 0.5} look={[-1, 0.3]} />
     <WordStream x={420} y={660} t={t} n={5} />
     <Table y={1180} />
     {t > c3 && <RMChip x={300} y={1340} text="'GREAT CHAT!'" col={P.yel} size={44} pop={(t - c3) / 0.25} />}</g>);
 }
-/* 2 — to the viewer: "5 SIGNS" stacked title, Otto beaming */
+/* 2 — to the viewer: YOU at the table telling a story, a STORY = LIKED? card, then a big tick on RIGHT? */
 function RLFiveSigns({ T, t, beats }) {
+  const c2 = bt(beats, 2, 0.9), c4 = bt(beats, 4, 1.8);
   return (<g><RMBg kind="red" />
-    <RMTitle lines={[['5 SIGNS', P.yel, 220], ['YOU TALK MORE', P.cream, 110], ['THAN YOU ASK', P.cream, 110]]} y={300} a={EO(t / 0.35)} />
-    <RMOtto x={540} y={940} s={0.45} mouth="smile" brow="up" lid={0.3} look={[0, 0]} /></g>);
+    <RMChip x={540} y={150} text="YOU, AT LUNCH" col={P.cream} size={48} pop={t / 0.25} />
+    <RMOtto x={540} y={940} s={0.45} mouth={osc(T, 0.25) > 0 ? 'open' : 'smile'} brow="up" lid={0.3} look={[0, 0]} />
+    <RMSpeech x={540} y={420} text="AND THEN MY BOAT…" k={t / 0.3} size={70} col={P.cream} />
+    {t > c2 && <RMChip x={540} y={1240} text="GOOD STORY = LIKED" col={P.yel} size={56} pop={(t - c2) / 0.25} />}
+    {t > c4 && <g transform={`translate(880 560) rotate(-8) scale(${BK((t - c4) / 0.3)})`}><circle r="110" fill={P.cream} {...ink(8)} />
+      <path d="M-50 0 L-12 40 L55 -45" fill="none" stroke={P.red} strokeWidth="22" strokeLinecap="round" /></g>}</g>);
 }
 /* 3 — snapback: a scale: INTERESTING (megaphone) vs INTERESTED (ear) — the ear wins */
 function RLNotTrick({ T, t, beats }) {
   const c2 = bt(beats, 2, 0.9), tilt = 0.3 * SM(c2 - 0.2, c2 + 0.4, t);
   return (<g><RMBg kind="blue" />
-    <RMChip x={540} y={230} text="THE REAL TRICK?" col={P.yel} size={54} pop={t / 0.25} />
+    <g transform={`translate(540 230) rotate(-6) scale(${BK(t / 0.25)})`}><rect x="-190" y="-70" width="380" height="140" fill="none" stroke={P.red} strokeWidth="14" />
+      <text x="0" y="45" textAnchor="middle" fontFamily={BEB} fontSize="130" letterSpacing="10" fill={P.red}>WRONG</text></g>
+    {t > c2 && <RMChip x={540} y={1250} text="THE REAL TRICK" col={P.yel} size={54} pop={(t - c2) / 0.25} />}
     <RMScale tilt={tilt}
       left={(x, y) => (<g><path d={`M${x - 90} ${y - 20} L${x + 40} ${y - 80} L${x + 40} ${y + 40} Z`} fill={P.cream} {...ink(6)} />
         <rect x={x - 120} y={y - 40} width={40} height={40} fill={P.blk} /><RMChip x={x} y={y + 120} text="INTERESTING" col={P.cream} size={34} pop={1} /></g>)}
@@ -60,11 +67,11 @@ function RLSignLine({ T, t, beats }) {
   return (<g><RMBg kind="redDark" />
     <SignNo n="1" t={t} />
     <RMLila x={280} y={820} s={0.36} mouth={osc(T, 0.3) > 0 ? 'open' : 'flat'} brow="up" lid={0.2} look={[1, 0]} />
-    <RMOtto x={780} y={820} s={0.36} mouth="flat" brow="flat" lid={0.5} look={[0, -1]} />
-    <g transform={`translate(760 420) scale(${BK((t - 0.3) / 0.3)})`}><rect x="-210" y="-120" width="420" height="240" fill={P.blk} transform="translate(10 10)" />
+    <RMOtto x={780} y={820} s={0.36} mouth={t > bt(beats, 2, 1) ? 'smile' : 'flat'} brow={t > bt(beats, 2, 1) ? 'up' : 'flat'} lid={0.5} look={t > bt(beats, 2, 1) ? [0.6, -1] : [-1, 0]} />
+    <g transform={`translate(760 420) scale(${BK((t - bt(beats, 1, 0.4)) / 0.3)})`}><rect x="-210" y="-120" width="420" height="240" fill={P.blk} transform="translate(10 10)" />
       <rect x="-210" y="-120" width="420" height="240" fill={P.cream} {...ink(6)} />
       <text x="0" y="-60" textAnchor="middle" fontFamily={BEB} fontSize="50" fill={P.red}>MY NEXT LINE:</text>
-      {[0, 1, 2].map((i) => <rect key={i} x={-170} y={-20 + i * 40} width={340 - hsh(i) * 120} height="14" fill={P.blue} opacity={cl(t * 2 - i * 0.6)} />)}</g>
+      {[0, 1, 2].map((i) => <rect key={i} x={-170} y={-20 + i * 40} width={340 - hsh(i) * 120} height="14" fill={P.blue} opacity={cl((t - bt(beats, 1, 0.4)) * 2 - i * 0.6)} />)}</g>
     <path d="M760 560 L740 640" stroke={P.cream} strokeWidth="8" strokeDasharray="12 10" /></g>);
 }
 /* 5 — sign 2: Lila's speech bubble gets shoved aside by Otto's SAME! */
@@ -82,7 +89,7 @@ function RLSignSilence({ T, t, beats }) {
   const c2 = bt(beats, 2, 1.0), ring = t > c2 - 0.1 ? 1 : 0;
   return (<g><RMBg kind={ring ? 'red' : 'dark'} />
     <SignNo n="3" t={t} />
-    <RMChip x={760} y={300} text="2 SECONDS OF SILENCE" col={P.cream} size={40} pop={(t - 0.2) / 0.25} />
+    {t > bt(beats, 1, 0.5) && <RMChip x={760} y={300} text="2 SECONDS OF SILENCE" col={P.cream} size={40} pop={(t - bt(beats, 1, 0.5)) / 0.25} />}
     <RMAlarm x={540} y={720} T={T} ring={ring} s={1.1} />
     <RMOtto x={540} y={1070} s={0.3} mouth={ring ? 'shout' : 'flat'} brow={ring ? 'up' : 'flat'} lid={0.1} look={[0, -1]} wide={!!ring} /></g>);
 }
@@ -127,9 +134,10 @@ function RLStudy({ T, t, beats }) {
 }
 /* 10 — result: FOLLOW-UP questions lift the liking meter */
 function RLFollowUp({ T, t, beats }) {
-  const c2 = bt(beats, 2, 1.0), k = SM(c2, c2 + 0.8, t);
-  return (<g><RMBg kind="red" />
-    <RMTitle lines={[['FOLLOW-UP', P.yel, 170], ['QUESTIONS', P.cream, 120]]} y={260} a={EO(t / 0.35)} />
+  const c3 = bt(beats, 3, 1.2), c2 = c3, c4 = bt(beats, 4, 2.0), k = SM(c4 - 0.2, c4 + 0.6, t);
+  return (<g><RMBg kind={t > c3 ? 'red' : 'blue'} />
+    <RMChip x={540} y={110} text="HARVARD · QUESTION STUDY · 2017" col={P.cream} size={40} pop={t / 0.25} />
+    {t > c3 - 0.1 && <RMTitle lines={[['FOLLOW-UP', P.yel, 170], ['QUESTIONS', P.cream, 120]]} y={260} a={EO((t - c3 + 0.1) / 0.35)} />}
     <RMSpeech x={540} y={700} text="WAIT, THEN WHAT?" k={(t - c2 + 0.1) / 0.3} size={80} col={P.yel} />
     <g transform="translate(180 1000)"><text x="0" y="-30" fontFamily={BEB} fontSize="56" letterSpacing="4" fill={P.cream}>LIKED</text>
       <rect x="0" y="0" width="720" height="90" fill={P.blk} transform="translate(10 10)" /><rect x="0" y="0" width="720" height="90" fill={P.cream} {...ink(6)} />
@@ -156,20 +164,21 @@ function RLThenWhat({ T, t, beats }) {
     <RMChip x={540} y={200} text="NEXT LUNCH" col={P.cream} size={48} pop={t / 0.25} />
     <RMOtto x={300} y={800} s={0.42} mouth="smile" brow="up" lid={0.2} look={[1, 0]} rot={0.08} />
     <RMLila x={790} y={800} s={0.42} mouth={t > c4 ? 'smile' : osc(T, 0.3) > 0 ? 'open' : 'smile'} brow="up" lid={0.15} look={[-1, 0]} />
-    <RMSpeech x={330} y={450} text="THEN WHAT HAPPENED?" k={(t - 0.5) / 0.3} size={60} col={P.yel} />
+    <RMSpeech x={330} y={450} text="THEN WHAT HAPPENED?" k={(t - bt(beats, 2, 0.9)) / 0.3} size={60} col={P.yel} />
     <Table y={1180} />
     {t > c4 && <RMChip x={790} y={1340} text="STAYS FOR DESSERT" col={P.yel} size={40} pop={(t - c4) / 0.25} />}</g>);
 }
 /* 13 — end: the five-sign checklist */
 function RLEndSigns({ T, t, beats }) {
-  const signs = ['PLAN YOUR NEXT LINE', "'SAME! ONCE I…'", 'SILENCE = EMERGENCY', 'SKIP THE ANSWER', 'LEARN NOTHING NEW'];
+  const signs = ['PLAN YOUR NEXT LINE', "'SAME! ONCE I…'", 'SILENCE = EMERGENCY'];
   return (<g><RMBg kind="blue" />
     <RMChip x={540} y={200} text="HOW MANY DID YOU CHECK?" col={P.yel} size={48} pop={t / 0.25} />
-    {signs.map((s, i) => { const at = 0.4 + i * 0.3, k = SM(at, at + 0.2, t);
+    {signs.map((s, i) => { const at = bt(beats, i + 1, 0.4 + i * 0.4), k = SM(at, at + 0.2, t);
       return (<g key={i}><rect x="150" y={350 + i * 150} width="90" height="90" fill={P.cream} {...ink(7)} />
         {k > 0 && <path d={`M165 ${395 + i * 150} l25 28 l45 -58`} fill="none" stroke={P.red} strokeWidth="14" strokeLinecap="round" opacity={k} />}
         <text x={280} y={420 + i * 150} fontFamily={BEB} fontSize="64" letterSpacing="3" fill={P.cream}>{s}</text></g>); })}
-    <RMOtto x={880} y={1200} s={0.2} mouth="frown" brow="up" lid={0.3} look={[-1, -0.5]} body={false} /></g>);
+    {t > bt(beats, 4, 2) && <g transform={`translate(540 1060) scale(${BK((t - bt(beats, 4, 2)) / 0.3)})`}><RMChip x={0} y={0} text="SEND IT TO THEM" col={P.red} size={56} pop={1} /></g>}
+    <RMOtto x={880} y={1200} s={0.2} mouth={t > bt(beats, 2, 1.2) ? 'smile' : 'frown'} brow="up" lid={0.3} look={[-1, -0.5]} body={false} /></g>);
 }
 
 Object.assign(window, { RLLunch, RLFiveSigns, RLNotTrick, RLSignLine, RLSignSame, RLSignSilence, RLSignHowAre, RLSignNothing, RLStudy, RLFollowUp, RLSecondDate, RLThenWhat, RLEndSigns });

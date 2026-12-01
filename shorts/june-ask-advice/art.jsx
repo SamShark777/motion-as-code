@@ -36,7 +36,7 @@ function Card({ x, y, w, h, col = '#232a44', edge = A, k = 1, children }) {
 
 /* 1 — hook: June stuck at the desk, the clock ticks past two hours, ASK? crossed out; Nia at the next desk */
 function JADesk({ T, t, beats }) {
-  const c0 = b(beats, 0, 0.1), c3 = b(beats, 3, 1.3), sec = 7186 + Math.min(t * 6, 14);
+  const c0 = b(beats, 1, 0.6), c3 = b(beats, 2, 1.2), sec = 7186 + Math.min(t * 6, 14);
   return (<g><MGBg kind="room" />
     <MGPerson x={900} y={1170} s={2.6} who="nia" look={[0.6, 0]} brow="flat" mouth="smile" bl={BL(T, 0.4)} />
     <MGBust x={330} y={760} r={135} who="june" look={[0.8, 0.3]} brow="worried" mouth="wave" sweat={(T * 0.7) % 1} bl={BL(T)} />
@@ -46,7 +46,8 @@ function JADesk({ T, t, beats }) {
       <rect x="-120" y="-60" width="240" height="120" rx="60" fill="#fff" stroke={K} strokeWidth="7" />
       <text x="0" y="24" textAnchor="middle" fontFamily={BB} fontSize="74" fill={K}>ASK?</text>
       {t > c0 + 0.5 && <line x1="-110" y1="40" x2={lp(-110, 110, EO((t - c0 - 0.5) / 0.3))} y2={lp(40, -40, EO((t - c0 - 0.5) / 0.3))} stroke={R} strokeWidth="14" strokeLinecap="round" />}</g>
-    {t > c3 && <MGChip x={540} y={240} text="ONE TASK" size={36} col={R} txt="#fff" pop={(t - c3) / 0.25} />}</g>);
+    {t > c3 && <MGRing cx={900} cy={900} rx={170} ry={300} p={(t - c3) / 0.4} />}
+    {t > c3 && <MGChip x={900} y={560} text="ONE QUESTION AWAY" size={32} col={R} txt="#fff" pop={(t - c3) / 0.25} />}</g>);
 }
 /* 2 — lean: the hand creeps up, the thought bubble says CLUELESS, the hand drops */
 function JAClueless({ T, t, beats }) {
@@ -60,10 +61,13 @@ function JAClueless({ T, t, beats }) {
 }
 /* 3 — snapback: Nia's view — June's raised hand earns a glowing SMART tag */
 function JASmarter({ T, t, beats }) {
-  const c2 = b(beats, 2, 0.9), k = SM(c2 - 0.2, c2 + 0.3, t);
+  const c1 = b(beats, 1, 0.6), c2 = b(beats, 4, 1.6), k = SM(c2 - 0.2, c2 + 0.3, t), gone = SM(c1 + 0.3, c1 + 0.6, t);
   return (<g><MGBg kind="wall" c1="#3f5a6a" c2="#1d2a36" />
     <MGGlow x={540} y={820} r={520} col={A} a={0.35 * k} />
-    <Hand x={760} up={1} />
+    {gone < 1 && <g opacity={1 - gone}><rect x="80" y="1050" width="300" height="110" rx="24" fill="#2a2f45" stroke="#8a8fa0" strokeWidth="8" />
+      <text x="230" y="1128" textAnchor="middle" fontFamily={BB} fontSize="70" fill="#fff">SILENT</text>
+      {t > c1 && <g stroke={R} strokeWidth="16" strokeLinecap="round"><line x1="90" y1="1040" x2={lp(90, 370, EO((t - c1) / 0.2))} y2={lp(1040, 1170, EO((t - c1) / 0.2))} /></g>}</g>}
+    <Hand x={760} up={SM(c1, c1 + 0.5, t)} />
     <MGBust x={500} y={860} r={170} who="june" look={[0.4, -0.4]} brow="up" mouth={k > 0.5 ? 'smile' : 'o'} bl={BL(T)} />
     <g transform={`translate(540 380) scale(${BK(k)})`}><rect x="-230" y="-80" width="460" height="160" rx="80" fill={A} stroke={K} strokeWidth="8" />
       <text x="0" y="40" textAnchor="middle" fontFamily={BB} fontSize="120" fill={K}>SMART ↑</text></g>
@@ -71,9 +75,10 @@ function JASmarter({ T, t, beats }) {
 }
 /* 4 — the test: pause icon, two cards — ASKS vs STAYS QUIET */
 function JAPick({ T, t, beats }) {
-  const c2 = b(beats, 2, 0.9), c4 = b(beats, 4, 1.6);
+  const c0 = b(beats, 2, 0.8), c2 = b(beats, 4, 1.6), c4 = b(beats, 6, 2.4);
   return (<g><MGBg kind="navy" />
-    <g transform={`translate(540 250) scale(${1 + 0.05 * osc(T, 0.8)})`}><rect x="-70" y="-80" width="48" height="160" rx="12" fill="#fff" /><rect x="22" y="-80" width="48" height="160" rx="12" fill="#fff" /></g>
+    {t < c0 && <MGChip x={540} y={250} text="YOU, RIGHT NOW" size={44} pop={t / 0.25} />}
+    <g transform={`translate(540 250) scale(${BK((t - c0) / 0.3) * (1 + 0.05 * osc(T, 0.8))})`}><rect x="-70" y="-80" width="48" height="160" rx="12" fill="#fff" /><rect x="22" y="-80" width="48" height="160" rx="12" fill="#fff" /></g>
     <Card x={280} y={820} w={420} h={620} edge={A} k={BK((t - c2 + 0.15) / 0.3)}>
       <MGHead x={0} y={-60} r={110} who="june" look={[0.3, -0.5]} brow="up" mouth="o" bl={BL(T)} />
       <rect x="90" y="-280" width="40" height="150" rx="20" fill="#f2dccb" stroke={K} strokeWidth="6" />
@@ -87,7 +92,7 @@ function JAPick({ T, t, beats }) {
 }
 /* 5 — the study: a paper card, HARVARD + WHARTON · 2015 */
 function JAStudy({ T, t, beats }) {
-  const c2 = b(beats, 2, 1.2);
+  const c2 = b(beats, 1, 0.8);
   return (<g><MGBg kind="navy" />
     <MGChip x={540} y={150} text="HARVARD + WHARTON · 2015" size={40} pop={t / 0.25} />
     <g transform={`translate(540 ${lp(1300, 720, EO((t - 0.1) / 0.5))}) rotate(-3)`}>
@@ -101,7 +106,7 @@ function JAStudy({ T, t, beats }) {
 }
 /* 6 — result: SEEN AS COMPETENT — asked vs didn't ask (schematic bars) */
 function JACompetent({ T, t, beats }) {
-  const c3 = b(beats, 3, 1.4);
+  const c3 = b(beats, 2, 1.0), c4 = b(beats, 3, 1.6);
   const bar = (y, lab, v, col) => (<g><text x="150" y={y - 30} fontFamily={BB} fontSize="70" letterSpacing="3" fill="#fff">{lab}</text>
     <rect x="150" y={y} width="780" height="90" rx="45" fill="#2a2f45" stroke={K} strokeWidth="8" />
     <rect x="156" y={y + 6} width={Math.max(0, 768 * v)} height="78" rx="39" fill={col} /></g>);
@@ -111,7 +116,8 @@ function JACompetent({ T, t, beats }) {
     {bar(700, "DIDN'T ASK", 0.55 * SM(0.4, 1.1, t), '#8a8fa0')}
     {t > c3 && <MGRing cx={430} cy={465} rx={330} ry={110} p={(t - c3) / 0.4} />}
     <text x="540" y="900" textAnchor="middle" fontFamily={OS} fontWeight="700" fontSize="28" fill="#fff" opacity="0.6">SCHEMATIC · NOT REAL VALUES</text>
-    <MGBust x={540} y={1150} r={70} who="june" look={[0, -1]} brow="up" mouth="o" bl={BL(T)} /></g>);
+    {t > c4 && <MGChip x={540} y={1060} text="EVEN MORE ON HARD TASKS" size={40} col={R} txt="#fff" pop={(t - c4) / 0.25} />}
+    <MGBust x={540} y={1230} r={70} who="june" look={[0, -1]} brow="up" mouth={t > c3 ? "grin" : "o"} bl={BL(T)} /></g>);
 }
 /* 7 — hard tasks: an EASY / HARD switch flips, the boost arrow grows; then "ASKED ME" */
 function JAHard({ T, t, beats }) {
@@ -129,13 +135,13 @@ function JAHard({ T, t, beats }) {
 }
 /* 8 — self-proof: someone asked YOU — a little crown, sparkles */
 function JAYou({ T, t, beats }) {
-  const c3 = b(beats, 3, 1.3), k = SM(c3 - 0.2, c3 + 0.3, t);
+  const c1 = b(beats, 1, 0.5), c3 = b(beats, 4, 1.8), k = SM(c3 - 0.2, c3 + 0.3, t);
   return (<g><MGBg kind="party" T={T} dim={0.4} />
     <MGBubble x={360} y={520} text={'CAN I ASK|YOUR ADVICE?'} k={(t - 0.3) / 0.3} size={48} />
     <MGBust x={620} y={900} r={160} who="nia" look={[-0.4, 0]} brow="up" mouth={k > 0.5 ? 'grin' : 'smile'} bl={BL(T, 0.3)} />
     <g transform={`translate(620 ${640 + osc(T, 1.6) * 6}) scale(${BK(k)})`}><path d="M-110 40 L-110 -50 L-55 0 L0 -70 L55 0 L110 -50 L110 40 Z" fill={A} stroke={K} strokeWidth="8" strokeLinejoin="round" /></g>
     {k > 0 && [0, 1, 2, 3, 4].map((i) => { const a = i * 1.26 + T * 0.6; return <text key={i} x={620 + Math.cos(a) * 300} y={860 + Math.sin(a) * 260} textAnchor="middle" fontFamily={BB} fontSize="64" fill={A} opacity={k * (0.5 + 0.5 * Math.abs(osc(T, 0.8, i * 0.2)))}>✦</text>; })}
-    <MGChip x={540} y={160} text="REMEMBER THAT FEELING?" size={40} pop={t / 0.25} /></g>);
+    <MGChip x={540} y={160} text={t > c3 ? "REMEMBER THAT FEELING?" : "BEING ASKED = FLATTERED"} size={40} pop={t > c3 ? (t - c3) / 0.25 : (t - c1) / 0.25} /></g>);
 }
 /* 9 — payoff: June walks to Nia's desk, the error cell turns green, Nia: GOOD QUESTION */
 function JAAsks({ T, t, beats }) {

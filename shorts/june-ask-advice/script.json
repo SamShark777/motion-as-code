@@ -17,7 +17,7 @@
  "handle": "@aroundthestrangeai",
  "post": {
   "title": "Asking for Help Makes You Look Smarter, Not Weaker #shorts",
-  "description": "Asker or silent struggler? Tell me in the comments. Send this to the friend who'd rather suffer than ask. June has been stuck on one task for two hours because asking feels like admitting she's clueless. But in 'Smart People Ask for (My) Advice: Seeking Advice Boosts Perceptions of Competence' (Management Science, 2015), Alison Wood Brooks, Francesca Gino and Maurice Schweitzer found across several experiments that people who asked for advice were seen as more competent than people who didn't, especially when the task was hard and when they asked the person judging them. Ask the question. #psychology #shorts #askforhelp #overthinking #impostersyndrome",
+  "description": "Asker or silent struggler? Tell me in the comments. Send this to the friend who'd rather suffer than ask. June has been stuck for two hours with Nia sitting right there. But in 'Smart People Ask for (My) Advice: Seeking Advice Boosts Perceptions of Competence' (Management Science, 2015), Alison Wood Brooks, Francesca Gino and Maurice Schweitzer found across several experiments that people who asked for advice were seen as more competent than people who didn't, especially when the task was hard; part of the reason is that being asked for advice flatters the person you ask. Ask the question. #psychology #shorts #askforhelp #overthinking #impostersyndrome",
   "tags": [
    "asking for help",
    "advice",
@@ -34,9 +34,9 @@
  "pattern": "test",
  "thumb_scene": 0,
  "hook": {
-  "context": "June won't ask for help: two hours stuck on one task",
+  "context": "June stuck for two hours on one task, Nia right there; you'd stay quiet too",
   "lean": "pain",
-  "snapback": "But asking makes you look SMARTER."
+  "snapback": "Picked silent? Wrong. Asking makes you look SMARTER."
  },
  "relate": "barnum",
  "question": "Asker or silent struggler?",
@@ -48,25 +48,22 @@
    "art": "JADesk",
    "chunks": [
     [
-     "June won't"
+     "June's stuck."
     ],
     [
-     "ASK",
+     "Two HOURS.",
      {
-      "emph": "ASK"
+      "emph": "HOURS"
      }
     ],
     [
-     "for help."
+     "Nia's"
     ],
     [
-     "Two hours,"
-    ],
-    [
-     "one task."
+     "right there."
     ]
    ],
-   "text": "June won't ASK for help. Two hours, one task.",
+   "text": "June's stuck. Two HOURS. Nia's right there.",
    "tone": "dry, amused",
    "cam": [
     540,
@@ -78,62 +75,14 @@
   {
    "sec": "cd",
    "scene": "Lean",
-   "art": "JAClueless",
-   "chunks": [
-    [
-     "You do"
-    ],
-    [
-     "this too."
-    ],
-    [
-     "Asking feels"
-    ],
-    [
-     "like admitting"
-    ],
-    [
-     "you're CLUELESS.",
-     {
-      "emph": "CLUELESS"
-     }
-    ]
-   ],
-   "text": "You do this too. Asking feels like admitting you're CLUELESS.",
-   "tone": "knowingly, warmly"
-  },
-  {
-   "sec": "cd",
-   "scene": "Snapback",
-   "art": "JASmarter",
-   "chunks": [
-    [
-     "But asking"
-    ],
-    [
-     "makes you"
-    ],
-    [
-     "look SMARTER.",
-     {
-      "emph": "SMARTER"
-     }
-    ]
-   ],
-   "text": "But asking makes you look SMARTER.",
-   "tone": "whispers, surprised",
-   "cam": [
-    540,
-    820,
-    1.0,
-    1.2
-   ]
-  },
-  {
-   "sec": "cd",
-   "scene": "Test",
    "art": "JAPick",
    "chunks": [
+    [
+     "You'd stay"
+    ],
+    [
+     "quiet too."
+    ],
     [
      "Pause and"
     ],
@@ -153,17 +102,47 @@
      "silent one?"
     ]
    ],
-   "text": "Pause and PICK: the asker, or the silent one?",
+   "text": "You'd stay quiet too. Pause and PICK: the asker, or the silent one?",
    "tone": "playful, teasing"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "JASmarter",
+   "chunks": [
+    [
+     "Picked silent?"
+    ],
+    [
+     "Wrong."
+    ],
+    [
+     "Asking makes"
+    ],
+    [
+     "you look"
+    ],
+    [
+     "SMARTER.",
+     {
+      "emph": "SMARTER"
+     }
+    ]
+   ],
+   "text": "Picked silent? Wrong. Asking makes you look SMARTER.",
+   "tone": "surprised, whispers",
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.2
+   ]
   },
   {
    "sec": "cd",
    "scene": "Study",
    "art": "JAStudy",
    "chunks": [
-    [
-     "In 2015,"
-    ],
     [
      "Harvard and Wharton"
     ],
@@ -174,12 +153,12 @@
      }
     ],
     [
-     "it."
+     "it in 2015."
     ]
    ],
-   "text": "In 2015, Harvard and Wharton researchers TESTED it.",
+   "text": "Harvard and Wharton researchers TESTED it in 2015.",
    "tone": "curious",
-   "say": "In twenty fifteen, Harvard and Wharton researchers tested it."
+   "say": "Harvard and Wharton researchers tested it in twenty fifteen."
   },
   {
    "sec": "cd",
@@ -187,80 +166,54 @@
    "art": "JACompetent",
    "chunks": [
     [
-     "People who"
-    ],
-    [
-     "asked for advice"
+     "Advice-seekers"
     ],
     [
      "were rated"
     ],
     [
-     "more COMPETENT.",
+     "more COMPETENT,",
      {
       "emph": "COMPETENT"
      }
+    ],
+    [
+     "especially on"
+    ],
+    [
+     "hard tasks."
     ]
    ],
-   "text": "People who asked for advice were rated more COMPETENT.",
-   "tone": "surprised"
+   "text": "Advice-seekers were rated more COMPETENT, especially on hard tasks.",
+   "tone": "impressed",
+   "say": "Advice seekers were rated more competent, especially on hard tasks."
   },
   {
    "sec": "cd",
-   "scene": "Hard",
-   "art": "JAHard",
-   "chunks": [
-    [
-     "Especially on"
-    ],
-    [
-     "HARD tasks,",
-     {
-      "emph": "HARD"
-     }
-    ],
-    [
-     "and when"
-    ],
-    [
-     "the asker"
-    ],
-    [
-     "came to them."
-    ]
-   ],
-   "text": "Especially on HARD tasks, and when the asker came to them.",
-   "tone": "building, impressed"
-  },
-  {
-   "sec": "cd",
-   "scene": "Proof",
+   "scene": "Why",
    "art": "JAYou",
    "chunks": [
     [
-     "Think of"
+     "Being asked"
     ],
     [
-     "the last time"
+     "flatters people."
+    ],
+    [
+     "Remember when"
     ],
     [
      "someone asked"
     ],
     [
-     "YOU.",
+     "YOU?",
      {
       "emph": "YOU"
      }
-    ],
-    [
-     "Felt kind of"
-    ],
-    [
-     "smart, right?"
     ]
    ],
-   "text": "Think of the last time someone asked YOU. Felt kind of smart, right?",
-   "tone": "knowing, laughs"
+   "text": "Being asked flatters people. Remember when someone asked YOU?",
+   "tone": "knowing, warmly"
   },
   {
    "sec": "cd",
@@ -268,7 +221,7 @@
    "art": "JAAsks",
    "chunks": [
     [
-     "June asks Nia."
+     "June asks."
     ],
     [
      "Five minutes."
@@ -286,7 +239,7 @@
      "'Good question.'"
     ]
    ],
-   "text": "June asks Nia. Five minutes. DONE. Nia grins: 'Good question.'",
+   "text": "June asks. Five minutes. DONE. Nia grins: 'Good question.'",
    "tone": "warmly, amused"
   },
   {

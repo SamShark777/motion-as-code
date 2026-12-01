@@ -10,14 +10,14 @@
   "lila"
  ],
  "title": [
-  "5 Signs",
+  "3 Signs",
   "You Over-Talk"
  ],
  "credit": "Huang, Yeomans, Brooks, Minson & Gino · 2017",
  "handle": "@aroundthestrangeai",
  "post": {
-  "title": "5 Signs You Talk More Than You Ask (And the One Fix) #shorts",
-  "description": "How many did you check? Tell me in the comments. Send this to the friend who checks all five. Otto talked through the whole lunch and thinks it went great. In 'It doesn't hurt to ask: Question-asking increases liking' (Journal of Personality and Social Psychology, 2017), Karen Huang, Michael Yeomans, Alison Wood Brooks, Julia Minson and Francesca Gino studied online chats and speed dates: people who asked more questions, especially follow-up questions, were liked more by their partners, and on speed dates question-askers got more second dates. Being interesting isn't the trick; being interested is. Ask 'then what happened?' #psychology #shorts #conversation #likability #overthinking",
+  "title": "3 Signs You Talk More Than You Ask (And the One Fix) #shorts",
+  "description": "How many did you check? Tell me in the comments. Send this to the friend who checks all three. Otto talked through the whole lunch and thinks it went great. In 'It doesn't hurt to ask: Question-asking increases liking' (Journal of Personality and Social Psychology, 2017), Karen Huang, Michael Yeomans, Alison Wood Brooks, Julia Minson and Francesca Gino studied online chats and speed dates: people who asked more questions, especially follow-up questions, were liked more by their partners, and on speed dates question-askers got more second dates. Being interesting isn't the trick; being interested is. Ask 'then what happened?' #psychology #shorts #conversation #likability #overthinking",
   "tags": [
    "follow-up questions",
    "how to be likable",
@@ -27,20 +27,20 @@
    "speed dating"
   ]
  },
- "thumb_text": "5 Signs You Over-Talk",
+ "thumb_text": "3 Signs You Over-Talk",
  "thumb_emph": "Over-Talk",
  "thumb_mood": "smug",
  "music_vibe": "playful",
  "pattern": "signs-list",
  "thumb_scene": 0,
  "hook": {
-  "context": "Otto talked through the whole lunch and thinks it went great",
+  "context": "Otto talked through the whole lunch and thinks it went great; you'd assume good stories make people like you",
   "lean": "pain",
-  "snapback": "But being interesting isn't the TRICK."
+  "snapback": "Wrong. Being interesting isn't the TRICK."
  },
  "relate": "barnum",
  "question": "How many did you check?",
- "share": "Send this to the friend who checks all five.",
+ "share": "Send this to the friend who checks all three.",
  "lines": [
   {
    "sec": "cd",
@@ -51,10 +51,7 @@
      "Otto talked"
     ],
     [
-     "through the"
-    ],
-    [
-     "whole LUNCH.",
+     "the whole LUNCH.",
      {
       "emph": "LUNCH"
      }
@@ -66,7 +63,7 @@
      "it went great."
     ]
    ],
-   "text": "Otto talked through the whole LUNCH. He thinks it went great.",
+   "text": "Otto talked the whole LUNCH. He thinks it went great.",
    "tone": "dry, amused",
    "cam": [
     540,
@@ -81,19 +78,25 @@
    "art": "RLFiveSigns",
    "chunks": [
     [
-     "Five signs"
+     "You'd do"
     ],
     [
-     "you do"
+     "the same."
     ],
     [
-     "it TOO.",
+     "Good stories"
+    ],
+    [
+     "make people"
+    ],
+    [
+     "like you, RIGHT?",
      {
-      "emph": "TOO"
+      "emph": "RIGHT"
      }
     ]
    ],
-   "text": "Five signs you do it TOO.",
+   "text": "You'd do the same. Good stories make people like you, RIGHT?",
    "tone": "knowingly, teasing"
   },
   {
@@ -102,19 +105,19 @@
    "art": "RLNotTrick",
    "chunks": [
     [
-     "But being"
+     "Wrong."
     ],
     [
-     "interesting isn't"
+     "Being interesting"
     ],
     [
-     "the TRICK.",
+     "isn't the TRICK.",
      {
       "emph": "TRICK"
      }
     ]
    ],
-   "text": "But being interesting isn't the TRICK.",
+   "text": "Wrong. Being interesting isn't the TRICK.",
    "tone": "whispers, surprised",
    "cam": [
     540,
@@ -194,127 +197,30 @@
   },
   {
    "sec": "cd",
-   "scene": "Sign4",
-   "art": "RLSignHowAre",
-   "chunks": [
-    [
-     "Four: you"
-    ],
-    [
-     "ask 'how"
-    ],
-    [
-     "are you?'"
-    ],
-    [
-     "then skip"
-    ],
-    [
-     "the ANSWER.",
-     {
-      "emph": "ANSWER"
-     }
-    ]
-   ],
-   "text": "Four: you ask 'how are you?' then skip the ANSWER.",
-   "tone": "sheepish"
-  },
-  {
-   "sec": "cd",
-   "scene": "Sign5",
-   "art": "RLSignNothing",
-   "chunks": [
-    [
-     "Five: you"
-    ],
-    [
-     "leave knowing"
-    ],
-    [
-     "NOTHING new",
-     {
-      "emph": "NOTHING"
-     }
-    ],
-    [
-     "about them."
-    ]
-   ],
-   "text": "Five: you leave knowing NOTHING new about them.",
-   "tone": "slower, a little guilty"
-  },
-  {
-   "sec": "cd",
-   "scene": "Study",
-   "art": "RLStudy",
-   "chunks": [
-    [
-     "In 2017,"
-    ],
-    [
-     "Harvard researchers"
-    ],
-    [
-     "studied chats"
-    ],
-    [
-     "and SPEED dates.",
-     {
-      "emph": "SPEED"
-     }
-    ]
-   ],
-   "text": "In 2017, Harvard researchers studied chats and SPEED dates.",
-   "tone": "curious",
-   "say": "In twenty seventeen, Harvard researchers studied chats and speed dates."
-  },
-  {
-   "sec": "cd",
    "scene": "Result",
    "art": "RLFollowUp",
    "chunks": [
     [
-     "People who"
+     "Harvard researchers"
     ],
     [
-     "asked more"
+     "found people"
     ],
     [
-     "FOLLOW-UP",
+     "asking more"
+    ],
+    [
+     "FOLLOW-UP questions",
      {
       "emph": "FOLLOW-UP"
      }
     ],
     [
-     "questions were"
-    ],
-    [
-     "liked more."
+     "were liked more."
     ]
    ],
-   "text": "People who asked more FOLLOW-UP questions were liked more.",
+   "text": "Harvard researchers found people asking more FOLLOW-UP questions were liked more.",
    "tone": "surprised"
-  },
-  {
-   "sec": "cd",
-   "scene": "Dates",
-   "art": "RLSecondDate",
-   "chunks": [
-    [
-     "On speed dates,"
-    ],
-    [
-     "they got more"
-    ],
-    [
-     "SECOND dates.",
-     {
-      "emph": "SECOND"
-     }
-    ]
-   ],
-   "text": "On speed dates, they got more SECOND dates.",
-   "tone": "impressed, playful"
   },
   {
    "sec": "cd",
@@ -367,10 +273,10 @@
      "who checks"
     ],
     [
-     "all five."
+     "all three."
     ]
    ],
-   "text": "How many did you CHECK? Send this to the friend who checks all five.",
+   "text": "How many did you CHECK? Send this to the friend who checks all three.",
    "tone": "warmly, playful"
   }
  ]
