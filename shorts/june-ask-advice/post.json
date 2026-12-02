@@ -1,0 +1,17 @@
+{
+ "no": 233,
+ "slug": "june-ask-advice",
+ "date": "2026-12-03",
+ "slot": "19:00",
+ "due": "2026-12-04T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-03/june-ask-advice.mp4",
+ "buffer": {
+  "youtube": "6b1028ab077725ee8b8b073e",
+  "instagram": "6b1028ac67b1ec9202832836",
+  "tiktok": "6b1028ac5bba1b9c93721583"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 31.8
+}

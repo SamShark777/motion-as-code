@@ -1,0 +1,17 @@
+{
+ "no": 232,
+ "slug": "otto-lunch-talker",
+ "date": "2026-12-03",
+ "slot": "14:00",
+ "due": "2026-12-03T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-03/otto-lunch-talker.mp4",
+ "buffer": {
+  "youtube": "6b1028a7077725ee8b8b0644",
+  "instagram": "6b1028a70601ddd966ff7a28",
+  "tiktok": "6b1028a8f0480a8d700b4d61"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 30.0
+}
