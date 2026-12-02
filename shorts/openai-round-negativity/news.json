@@ -1,0 +1,163 @@
+{
+ "slug": "openai-round-negativity",
+ "masthead": "WED · DEC 2",
+ "music": "39b3700d73.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just saw the headline: OpenAI is struggling to raise money.",
+   "board": {
+    "headline": "OPENAI\nSTRUGGLES?",
+    "chips": [
+     {
+      "text": "$20B ROUND",
+      "color": "mus",
+      "at": 1.6
+     },
+     {
+      "text": "REPORTED · FT",
+      "color": "paper",
+      "at": 2.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "It reportedly cut its round from $30B to $20B, and gave investors more time.",
+   "say": "It reportedly cut its round from thirty billion to twenty, and gave investors more time.",
+   "board": {
+    "card": {
+     "title": "THE FT REPORTS",
+     "body": "Round cut from $30B to $20B at ~$1.25T. Investors given more time."
+    },
+    "chips": [
+     {
+      "text": "$30B → $20B",
+      "color": "red",
+      "at": 1.8
+     },
+     {
+      "text": "~$1.25T VALUE",
+      "color": "paper",
+      "at": 3.0
+     },
+     {
+      "text": "DEADLINE EXTENDED",
+      "color": "mus",
+      "at": 4.0
+     }
+    ],
+    "stamp": {
+     "text": "REPORTED",
+     "at": 0.4
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So the AI bubble's popping. Sell everything!",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "BUBBLE?",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "\"SELL EVERYTHING!\"",
+      "color": "red",
+      "at": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's negativity bias. Baumeister, 2001: bad is stronger than good.",
+   "brow": "up",
+   "say": "That's negativity bias. Baumeister, two thousand one: bad is stronger than good.",
+   "board": {
+    "big": {
+     "text": "NEGATIVITY BIAS",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "BAUMEISTER · 2001",
+      "color": "paper",
+      "at": 1.5
+     },
+     {
+      "text": "BAD > GOOD",
+      "color": "red",
+      "at": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "One scary word outweighs the rest. OpenAI says its run rate grew over 70%.",
+   "say": "One scary word outweighs the rest. OpenAI says its run rate grew over seventy percent.",
+   "board": {
+    "bar": {
+     "label": "OPENAI SAYS: RUN RATE +70%",
+     "sub": "your brain: HEARD \"STRUGGLING\"",
+     "fill": 0.7
+    },
+    "chips": [
+     {
+      "text": "1 SCARY WORD",
+      "color": "red",
+      "at": 0.6
+     },
+     {
+      "text": "Q3 RUN RATE +70%",
+      "color": "mus",
+      "at": 2.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So... not popping?",
+   "board": {
+    "big": {
+     "text": "NO POP?",
+     "color": "mus"
+    },
+    "chips": [
+     {
+      "text": "STILL RAISING",
+      "color": "teal",
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Slower isn't collapse. Nothing's decided.",
+   "board": {
+    "headline": "SLOWER\nNOT COLLAPSE",
+    "stamp": {
+     "text": "NOT CONFIRMED",
+     "at": 1.0
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Bubble, blip, or too early? Vote below.",
+   "board": {
+    "vote": [
+     "BUBBLE",
+     "BLIP",
+     "TOO EARLY?"
+    ]
+   }
+  }
+ ]
+}

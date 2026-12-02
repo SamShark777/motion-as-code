@@ -1,0 +1,29 @@
+{
+ "slug": "openai-round-negativity",
+ "no": 272,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "note": "2026-12-02 daily news Short. Facts (FT Dec 1 2026, corroborated by The Decoder Dec 1 and TechTimes Dec 2; Sept target $30B at >=$1.4T also in TNW/Nairametrics Sept 2026): OpenAI reportedly scaled its round from $30B to up to $20B at ~$1.25T and extended the investor deadline; IPO reportedly slipped to 1H 2027 (FT). OpenAI's own claim (to FT): Q3 annualized revenue run rate +70%. Committed amount NOT used (sources conflict: $11B Bloomberg vs $15B CNBC). All round details worded 'reported'. Negativity bias: Baumeister, Bratslavsky, Finkenauer & Vohs 2001, Review of General Psychology 5(4) 'Bad is stronger than good'. Music: Magic Escape Room (39b3700d73.ogg).",
+ "post": {
+  "title": "OpenAI Reportedly Cut Its $30B Round to $20B. Your Brain Heard \"Crash.\" #shorts",
+  "description": "OpenAI has reportedly cut its funding round from $30 billion to up to $20 billion, at a valuation of about $1.25 trillion, and given investors more time to commit, according to the Financial Times. OpenAI says its annualized revenue run rate grew more than 70% in Q3; nothing about the round's final size is confirmed. Gus and Nell talk about negativity bias: one scary word outweighs everything else, because bad is stronger than good (Baumeister, Bratslavsky, Finkenauer & Vohs, 2001). Bubble, blip, or too early to tell? Comment below. Sources: Financial Times (Dec 1, 2026), via The Decoder (Dec 1, 2026) and TechTimes (Dec 2, 2026). Music: \"Magic Escape Room\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #openai #news #negativitybias #ai #shorts",
+  "tags": [
+   "OpenAI",
+   "OpenAI funding",
+   "AI bubble",
+   "negativity bias",
+   "psychology",
+   "news"
+  ]
+ }
+}
