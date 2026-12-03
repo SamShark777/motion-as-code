@@ -1,0 +1,17 @@
+{
+ "no": 235,
+ "slug": "lila-froze-pitch",
+ "date": "2026-12-04",
+ "slot": "19:00",
+ "due": "2026-12-05T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-04/lila-froze-pitch.mp4",
+ "buffer": {
+  "youtube": "6b11b63f3f66c132899dfca6",
+  "instagram": "6b11b63fad6d075a994fa175",
+  "tiktok": "6b11b6403f66c132899dfd9c"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 29.5
+}

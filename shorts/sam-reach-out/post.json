@@ -1,0 +1,17 @@
+{
+ "no": 234,
+ "slug": "sam-reach-out",
+ "date": "2026-12-04",
+ "slot": "14:00",
+ "due": "2026-12-04T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-04/sam-reach-out.mp4",
+ "buffer": {
+  "youtube": "6b11b63b33abba2c8bec7bcf",
+  "instagram": "6b11b63cad6d075a994f9f3a",
+  "tiktok": "6b11b63cad6d075a994f9fa6"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 28.3
+}
