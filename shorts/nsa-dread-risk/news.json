@@ -1,0 +1,156 @@
+{
+ "slug": "nsa-dread-risk",
+ "masthead": "THU · DEC 3",
+ "music": "0bf2e31074.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just saw \"AI cracks encryption\" and thought: my bank is toast.",
+   "board": {
+    "headline": "AI CRACKS\nENCRYPTION?",
+    "chips": [
+     {
+      "text": "YOUR BANK",
+      "color": "paper",
+      "at": 2.2
+     },
+     {
+      "text": "TOAST?",
+      "color": "red",
+      "at": 3.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Yesterday the NSA urged faster quantum-safe upgrades, citing AI discoveries. Officials: no immediate threat.",
+   "say": "Yesterday the N.S.A. urged faster quantum-safe upgrades, citing A.I. discoveries. Officials: no immediate threat.",
+   "board": {
+    "card": {
+     "title": "NSA · DEC 2",
+     "body": "Speed up the move to quantum-safe encryption."
+    },
+    "chips": [
+     {
+      "text": "CITING AI LABS",
+      "color": "mus",
+      "at": 2.6
+     },
+     {
+      "text": "NO IMMEDIATE THREAT",
+      "color": "teal",
+      "at": 4.2
+     },
+     {
+      "text": "NOTHING REPORTED BROKEN",
+      "color": "paper",
+      "at": 5.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Nope. If spies are nervous, my savings go under the mattress.",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "MATTRESS MODE",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "\"SELL THE INTERNET!\"",
+      "color": "paper",
+      "at": 1.2
+     },
+     {
+      "text": "CASH: SAFE?",
+      "color": "mus",
+      "at": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's dread risk. Slovic, 1987: unseen, unfamiliar threats feel bigger than they are.",
+   "brow": "up",
+   "say": "That's dread risk. Slovic, nineteen eighty-seven: unseen, unfamiliar threats feel bigger than they are.",
+   "board": {
+    "big": {
+     "text": "DREAD RISK",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "SLOVIC · 1987",
+      "color": "mus",
+      "at": 0.9
+     },
+     {
+      "text": "UNSEEN",
+      "color": "paper",
+      "at": 2.6
+     },
+     {
+      "text": "UNFAMILIAR",
+      "color": "paper",
+      "at": 3.2
+     },
+     {
+      "text": "= FEELS HUGE",
+      "color": "red",
+      "at": 4.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "So cash under a mattress feels safer. Burglars disagree.",
+   "board": {
+    "bar": {
+     "label": "FEELS SAFE",
+     "sub": "is it, though?",
+     "fill": 0.9
+    },
+    "chips": [
+     {
+      "text": "CASH IN MATTRESS",
+      "color": "mus",
+      "at": 0.6
+     },
+     {
+      "text": "BURGLARS: \"THANKS!\"",
+      "color": "red",
+      "at": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "It's an upgrade notice, not a heist.",
+   "board": {
+    "headline": "UPGRADE,\nNOT HEIST",
+    "stamp": {
+     "text": "NO BREAK REPORTED",
+     "at": 1.0
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Bank or mattress, which feels safer to you? Vote below.",
+   "board": {
+    "vote": [
+     "BANK",
+     "MATTRESS",
+     "BOTH SCARY"
+    ]
+   }
+  }
+ ]
+}

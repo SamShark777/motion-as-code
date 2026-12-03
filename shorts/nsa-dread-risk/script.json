@@ -1,0 +1,31 @@
+{
+ "slug": "nsa-dread-risk",
+ "no": 273,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "question": "Bank or mattress, which feels safer to you?",
+ "note": "2026-12-03 daily news Short. Confirmed by CyberScoop, Fortune and VentureBeat (all Dec 2 2026): the NSA issued an advisory on Dec 2 urging national security systems to accelerate the move to post-quantum (quantum-safe) cryptography, citing discoveries disclosed by unnamed AI companies; a same-day NSA/CISA/ONCD joint statement says the advances do not present an immediate and widespread threat; officials did not say current encryption is broken. NOT used: which company/algorithms are involved (the NSA names none; outlets link it to Anthropic's Nov 30 lattice papers, VentureBeat says the link is unclear) and Valsorda's speculation that P-256/X25519 may be weaker (unconfirmed). 'AI cracks encryption' is shown only as the viewer's assumed headline, with a question mark. Dread risk: Slovic, P. (1987) Perception of Risk, Science 236:280-285 (dread + unknown risk factors). Music: Scissors (0bf2e31074.ogg).",
+ "post": {
+  "title": "The NSA Just Warned About AI and Encryption. Your Brain Overreacted. #shorts",
+  "description": "Bank or mattress, which feels safer to you? On Dec 2 the NSA urged national security systems to speed up their move to quantum-safe encryption, citing discoveries disclosed by AI companies it did not name. A joint statement with CISA and the National Cyber Director said there is no immediate and widespread threat, and officials did not say any current encryption is broken. Gus and Nell talk about dread risk: unseen, unfamiliar threats feel far bigger than familiar ones (Paul Slovic, Perception of Risk, Science, 1987). Comment below. Sources: CyberScoop (Dec 2, 2026), Fortune (Dec 2, 2026), VentureBeat (Dec 2, 2026). Music: \"Scissors\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #encryption #cybersecurity #news #shorts",
+  "tags": [
+   "NSA",
+   "encryption",
+   "quantum-safe",
+   "post-quantum cryptography",
+   "dread risk",
+   "psychology",
+   "news"
+  ]
+ }
+}
