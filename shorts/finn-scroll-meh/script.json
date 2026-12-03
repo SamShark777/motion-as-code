@@ -1,0 +1,39 @@
+{
+ "slug": "finn-scroll-meh",
+ "no": 239,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Finn",
+ "episode": 4,
+ "cast": ["finn", "ivy"],
+ "title": ["Scroll", "Meh"],
+ "credit": "Kenrick & Gutierres · 1980",
+ "handle": "@aroundthestrangeai",
+ "hud": {"clock_label": "SCROLLING FOR", "count_label": "VERDICTS", "count_total": 3, "tag": "THE OVERTHINK CLUB"},
+ "post": {
+  "title": "Why Normal Faces Look 'Meh' After Scrolling #shorts",
+  "description": "Has this fooled you? Tell me in the comments. Send this to the friend who swipes left on everyone. Twenty minutes of perfect faces, then a normal profile looks 'meh'. In 'Contrast effects and judgments of physical attractiveness' (Journal of Personality and Social Psychology, 1980), Douglas Kenrick and Sara Gutierres had young men rate the same photo of an average-looking woman: those who had just watched the glamorous TV show Charlie's Angels rated her as less attractive than men who had watched a different show. It's the contrast effect: we judge against whatever we just saw. #psychology #shorts #overthinking #dating #socialmedia",
+  "tags": ["contrast effect", "attractiveness", "dating apps", "Kenrick Gutierres", "psychology"]
+ },
+ "thumb_text": "Scrolling Ruins Faces",
+ "thumb_emph": "Scrolling",
+ "thumb_mood": "squint",
+ "music_vibe": "lofi",
+ "pattern": "Experiment log",
+ "thumb_scene": 1,
+ "hook": {"context": "You've scrolled perfect faces for twenty minutes, then a normal profile appears", "lean": "pain", "snapback": "Nope. Your brain is COMPARING."},
+ "relate": "barnum",
+ "question": "Has this fooled you?",
+ "share": "Send this to the FRIEND who swipes left on everyone.",
+ "lines": [
+  {"sec": "cd", "scene": "Hook", "art": "XCSScroll", "chunks": [["You've scrolled"], ["PERFECT faces", {"emph": "PERFECT"}], ["for twenty minutes."], ["Then a"], ["normal one"], ["appears."]], "text": "You've scrolled PERFECT faces for twenty minutes. Then a normal one appears.", "tone": "dry, tired", "hud": {"title": "MINUTE 20", "clock": 1200, "count": 0}},
+  {"sec": "cd", "scene": "Meh", "art": "XCSMeh", "chunks": [["Your gut says:"], ["MEH.", {"emph": "MEH"}], ["Must be them,"], ["right?"]], "text": "Your gut says: MEH. Must be them, right?", "tone": "deadpan, then unsure", "hud": {"title": "THE VERDICT", "count": 1, "count_beat": 1}},
+  {"sec": "cd", "scene": "Snapback", "art": "XCSCompare", "chunks": [["Nope."], ["Your brain"], ["is COMPARING.", {"emph": "COMPARING"}]], "text": "Nope. Your brain is COMPARING.", "tone": "whispers, surprised", "cam": [540, 960, 1.0, 1.16], "hud": {"title": "THE TWIST"}},
+  {"sec": "cd", "scene": "Study", "art": "XCSStudy", "chunks": [["In 1980,"], ["men watched"], ["Charlie's ANGELS,", {"emph": "ANGELS"}], ["or a"], ["different show."]], "text": "In 1980, men watched Charlie's ANGELS, or a different show.", "say": "In nineteen eighty, men watched Charlie's Angels, or a different show.", "tone": "curious, storytelling", "hud": {"title": "THE STUDY", "run": false}},
+  {"sec": "cd", "scene": "Photo", "art": "XCSPhoto", "chunks": [["Then rated"], ["one photo"], ["of an average-looking"], ["WOMAN.", {"emph": "WOMAN"}]], "text": "Then rated one photo of an average-looking WOMAN.", "tone": "building", "hud": {"title": "THE PHOTO"}},
+  {"sec": "cd", "scene": "Less", "art": "XCSLess", "chunks": [["After the Angels,"], ["she looked"], ["LESS attractive.", {"emph": "LESS"}]], "text": "After the Angels, she looked LESS attractive.", "tone": "matter-of-fact, eyebrows up", "hud": {"title": "THE RESULT", "count": 2, "count_beat": 2}},
+  {"sec": "cd", "scene": "Name", "art": "XCSCurve", "chunks": [["It's the"], ["contrast EFFECT.", {"emph": "EFFECT"}], ["Your eyes"], ["grade on"], ["a curve."]], "text": "It's the contrast EFFECT. Your eyes grade on a curve.", "tone": "knowing", "hud": {"title": "THE NAME"}},
+  {"sec": "cd", "scene": "Payoff", "art": "XCSFlip", "chunks": [["So that 'meh'"], ["wasn't about them."], ["It was"], ["the SCROLL.", {"emph": "SCROLL"}]], "text": "So that 'meh' wasn't about them. It was the SCROLL.", "tone": "warm, amused", "hud": {"title": "MINUTE 21", "clock": 1260, "run": true, "count": 3, "count_beat": 3}},
+  {"sec": "cd", "scene": "Share", "art": "XCSShare", "chunks": [["Has this"], ["fooled you?"], ["Send this"], ["to the FRIEND", {"emph": "FRIEND"}], ["who swipes left"], ["on everyone."]], "text": "Has this fooled you? Send this to the FRIEND who swipes left on everyone.", "tone": "curious, playful", "hud": {"title": "YOUR TURN", "run": false}}
+ ]
+}

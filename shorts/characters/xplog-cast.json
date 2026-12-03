@@ -16,7 +16,9 @@
     "ep 1 (finn-left-on-read): texts Sam \"we still on for Saturday?\", left on read 23 hours, 7 spirals; Sam's phone had died",
     "ep 2 cameo (gus-no-time): calls Gus at 5:30, goes to missed call",
     "ep 2 (finn-cant-hang-up, with Ivy): wants to end a call with Ivy for ten minutes, 5 exit attempts (anyway, yawn, let you go, the time, okay bye); conversations rarely end when both want (Mastroianni, Gilbert, Cooney & Wilson 2021: about 2%); says \"I've got to go\", Ivy is relieved",
-    "ep 3 (finn-wrong-list, with Ivy cameo): lies awake at 11:48 PM listing what went wrong (the typo, the weird wave, a 2014 'you too' to a waiter); counting blessings (Emmons & McCullough 2003: ten weeks of weekly lists, the gratitude group felt better about life, more optimistic, fewer symptoms, more exercise); writes three things that went right"
+    "ep 3 (finn-wrong-list, with Ivy cameo): lies awake at 11:48 PM listing what went wrong (the typo, the weird wave, a 2014 'you too' to a waiter); counting blessings (Emmons & McCullough 2003: ten weeks of weekly lists, the gratitude group felt better about life, more optimistic, fewer symptoms, more exercise); writes three things that went right",
+    "ep 2 cameo (gus-old-song): passenger seat, singing along to Gus's old song",
+    "ep 4 (finn-scroll-meh, with Ivy cameo): 20 minutes of scrolling perfect faces, then a normal profile looks 'meh'; contrast effect (Kenrick & Gutierres 1980: after Charlie's Angels, men rated an average-looking woman's photo less attractive); puts the phone face down"
    ]
   },
   "ivy": {
@@ -35,7 +37,8 @@
     "ep 3 cameo (finn-cant-hang-up): on the other end of Finn's call, secretly tired too",
     "ep 4 cameo (gus-name-letters): rolls her eyes at Gus, then quietly holds up an I",
     "ep 5 cameo (finn-wrong-list): on Finn's 'went right' list ('Ivy laughed'); he hands her the list",
-    "ep 6 (ivy-hold-hand, with Gus): waiting room, a jab in ten minutes, three what-ifs (hurts, faint, they call her name); hand-holding calms the brain's threat response (Coan, Schaefer & Davidson 2006: husband's hand most, a stranger's a little, more in happier marriages); grabs Gus's hand, 'easier than the waiting'"
+    "ep 6 (ivy-hold-hand, with Gus): waiting room, a jab in ten minutes, three what-ifs (hurts, faint, they call her name); hand-holding calms the brain's threat response (Coan, Schaefer & Davidson 2006: husband's hand most, a stranger's a little, more in happier marriages); grabs Gus's hand, 'easier than the waiting'",
+    "ep 7 cameo (finn-scroll-meh): leans over Finn's shoulder: 'seems nice!'"
    ]
   },
   "gus": {
@@ -53,7 +56,8 @@
     "ep 2 (gus-no-time, Finn on the phone): rushed from 7 AM, says 'no time' five times, misses Finn's call and the sunset; awe expands perceived time (Rudd, Vohs & Aaker 2012: a one-minute awe ad vs a happy ad, awe viewers felt they had more time); day 2: one minute of sky before the inbox",
     "ep 3 cameo (ivy-heads-streak): flips the coin, grinning",
     "ep 4 (gus-name-letters, with Ivy): picks G because 'it just looks nice', then G, U, S in three letter-pair rounds; name-letter effect (Nuttin 1985, 1987: 12 languages, 2,047 students); hugs his G",
-    "ep 5 (ivy-hold-hand): sits with Ivy in the clinic waiting room and holds her hand for the jab"
+    "ep 5 (ivy-hold-hand): sits with Ivy in the clinic waiting room and holds her hand for the jab",
+    "ep 6 (gus-old-song, with Finn cameo): driving, an old song from age 16 comes on and he knows every word; memories bunch up between ten and thirty (reminiscence bump, Rubin, Wetzler & Nebes 1986); the song is a bookmark in those years; Finn sings along"
    ]
   }
  }

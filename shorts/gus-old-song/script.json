@@ -1,0 +1,38 @@
+{
+ "slug": "gus-old-song",
+ "no": 238,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Gus",
+ "episode": 6,
+ "cast": ["gus", "finn"],
+ "title": ["Old", "Songs"],
+ "credit": "Rubin, Wetzler & Nebes · 1986",
+ "handle": "@aroundthestrangeai",
+ "hud": {"clock_label": "SONG PLAYING", "count_label": "FLASHBACKS", "count_total": 3, "tag": "THE OVERTHINK CLUB"},
+ "post": {
+  "title": "Why Old Songs Hit Different (Your Memory Has a Bump) #shorts",
+  "description": "Which song takes you back? Tell me in the comments. Send this to the friend who knows every word. An old song comes on and you know every word. You'd guess your memories are spread evenly across your life, but they bunch up. In 'Autobiographical memory across the lifespan' (1986), David Rubin, Scott Wetzler and Robert Nebes pooled studies where older adults recalled memories to simple cue words: besides the most recent years, memories piled up from roughly ages 10 to 30. It's called the reminiscence bump; one leading idea is that those years are full of firsts while your identity forms. #psychology #shorts #memory #nostalgia #overthinking",
+  "tags": ["reminiscence bump", "memory", "nostalgia", "Rubin Wetzler Nebes", "psychology"]
+ },
+ "thumb_text": "Why Old Songs Hit",
+ "thumb_emph": "Old Songs",
+ "thumb_mood": "wide",
+ "music_vibe": "lofi",
+ "pattern": "Experiment log",
+ "thumb_scene": 0,
+ "hook": {"context": "You're driving, an old song comes on, you know every word", "lean": "pain", "snapback": "Nope. They BUNCH up in one stretch."},
+ "relate": "barnum",
+ "question": "Which song takes you back?",
+ "share": "Send this to the FRIEND who knows every word.",
+ "lines": [
+  {"sec": "cd", "scene": "Hook", "art": "XOSCar", "chunks": [["You're driving."], ["An old song"], ["comes ON.", {"emph": "ON"}], ["You know"], ["every word."]], "text": "You're driving. An old song comes ON. You know every word.", "tone": "warm, amused", "hud": {"title": "TRACK 1", "clock": 0, "count": 1, "count_beat": 2}},
+  {"sec": "cd", "scene": "Guess", "art": "XOSGuess", "chunks": [["Guess:"], ["are your memories"], ["spread EVENLY", {"emph": "EVENLY"}], ["across your life?"]], "text": "Guess: are your memories spread EVENLY across your life?", "tone": "curious, quick", "hud": {"title": "YOUR GUESS"}},
+  {"sec": "cd", "scene": "Snapback", "art": "XOSBunch", "chunks": [["Nope."], ["They BUNCH up", {"emph": "BUNCH"}], ["in one stretch."]], "text": "Nope. They BUNCH up in one stretch.", "tone": "whispers, surprised", "cam": [540, 960, 1.0, 1.16], "hud": {"title": "THE TWIST"}},
+  {"sec": "cd", "scene": "Study", "art": "XOSStudy", "chunks": [["In 1986,"], ["older adults"], ["recalled memories"], ["from simple"], ["cue WORDS.", {"emph": "WORDS"}]], "text": "In 1986, older adults recalled memories from simple cue WORDS.", "say": "In nineteen eighty-six, older adults recalled memories from simple cue words.", "tone": "curious", "hud": {"title": "THE STUDY", "run": false}},
+  {"sec": "cd", "scene": "Curve", "art": "XOSCurve", "chunks": [["By age,"], ["they PILED up", {"emph": "PILED"}], ["between ten"], ["and thirty."]], "text": "By age, they PILED up between ten and thirty.", "tone": "impressed, building", "hud": {"title": "THE CURVE", "count": 2, "count_beat": 1}},
+  {"sec": "cd", "scene": "Name", "art": "XOSFirsts", "chunks": [["It's called the"], ["reminiscence BUMP.", {"emph": "BUMP"}], ["Lots of firsts,"], ["while you"], ["became you."]], "text": "It's called the reminiscence BUMP. Lots of firsts, while you became you.", "tone": "warm, knowing", "hud": {"title": "THE NAME"}},
+  {"sec": "cd", "scene": "Payoff", "art": "XOSBookmark", "chunks": [["So that song"], ["isn't just catchy."], ["It's a BOOKMARK", {"emph": "BOOKMARK"}], ["in those years."]], "text": "So that song isn't just catchy. It's a BOOKMARK in those years.", "tone": "gentle, smiling", "hud": {"title": "THE TRUTH", "clock": 160, "run": true, "count": 3, "count_beat": 2}},
+  {"sec": "cd", "scene": "Share", "art": "XOSShare", "chunks": [["Which song"], ["takes you back?"], ["Send this"], ["to the FRIEND", {"emph": "FRIEND"}], ["who knows"], ["every word."]], "text": "Which song takes you back? Send this to the FRIEND who knows every word.", "tone": "curious, warmly", "hud": {"title": "YOUR TURN", "run": false}}
+ ]
+}
