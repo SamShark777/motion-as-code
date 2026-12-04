@@ -1,0 +1,17 @@
+{
+ "no": 236,
+ "slug": "ivy-hold-hand",
+ "date": "2026-12-05",
+ "slot": "14:00",
+ "due": "2026-12-05T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-05/ivy-hold-hand.mp4",
+ "buffer": {
+  "youtube": "6b134de5791eaf0af2317c67",
+  "instagram": "6b134de5553e4aa09ccc137f",
+  "tiktok": "6b134de6a9e9f3efc0e1c9e2"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 29.4
+}
