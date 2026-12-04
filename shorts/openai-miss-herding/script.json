@@ -1,0 +1,32 @@
+{
+ "slug": "openai-miss-herding",
+ "no": 275,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "question": "Smart move or herd move?",
+ "note": "2026-12-04 daily news Short. Confirmed by Reuters via Investing.com (Dec 4 2026) and The Next Web (Dec 4 2026): the Wall Street Journal REPORTED, citing people familiar with the matter, that OpenAI ended November at about $50B in annualised revenue, roughly flat vs two months earlier and nearly 20% below its own Q4 target; OpenAI did not confirm the figures (a spokesperson told the WSJ the company is 'still in the very early stages'). Confirmed market reaction: Nasdaq 100 futures fell about 2% overnight; Nvidia, AMD and CoreWeave fell (Reuters: US chip names down ~4-7% premarket). Not used: GPT-6.2 reception as the cause (WSJ attribution only), funding-round details, exact closing moves. Nvidia/AMD are not reported to have missed anything. Herding: Banerjee, A. V. (1992) A Simple Model of Herd Behavior, QJE 107(3):797-817. Music: Twisting (5ae3fd2b63.ogg).",
+ "post": {
+  "title": "OpenAI Reportedly Missed Its Target. Why Nvidia Fell Too. #shorts",
+  "description": "Smart move or herd move? The Wall Street Journal reported, citing people familiar with the matter, that OpenAI's annualised revenue stalled near $50 billion in November, about 20% below its own target; OpenAI hasn't confirmed the figures and says it is still early. Nasdaq futures fell about 2% overnight and chipmakers like Nvidia and AMD dropped too, though they weren't reported to have missed anything. Gus and Nell talk about herding: we copy the crowd and set aside what we know (Abhijit Banerjee, A Simple Model of Herd Behavior, 1992). Comment below. Sources: Reuters via Investing.com (Dec 4, 2026), The Next Web (Dec 4, 2026). Music: \"Twisting\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #openai #stocks #ai #news #shorts",
+  "tags": [
+   "OpenAI",
+   "Nvidia",
+   "AI stocks",
+   "herd behavior",
+   "herding",
+   "stock market",
+   "psychology",
+   "news"
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "slug": "openai-miss-herding",
+ "masthead": "FRI · DEC 4",
+ "music": "5ae3fd2b63.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just watched AI stocks sink over one OpenAI report.",
+   "say": "You just watched A.I. stocks sink over one Open A.I. report.",
+   "board": {
+    "headline": "AI STOCKS\nSINK",
+    "chips": [
+     {
+      "text": "ONE REPORT",
+      "color": "red",
+      "at": 2.2
+     },
+     {
+      "text": "OPENAI",
+      "color": "paper",
+      "at": 3.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "WSJ reports OpenAI's revenue stalled near $50 billion a year, about 20% under target.",
+   "say": "The Journal reports Open A.I.'s revenue stalled near fifty billion a year, about twenty percent under target.",
+   "board": {
+    "card": {
+     "title": "WSJ REPORTS",
+     "body": "OpenAI revenue pace ~$50B a year. Flat for two months."
+    },
+    "chips": [
+     {
+      "text": "PEOPLE FAMILIAR",
+      "color": "paper",
+      "at": 1.0
+     },
+     {
+      "text": "~$50B / YEAR",
+      "color": "mus",
+      "at": 2.8
+     },
+     {
+      "text": "~20% UNDER TARGET",
+      "color": "red",
+      "at": 4.6
+     }
+    ],
+    "stamp": {
+     "text": "REPORTED",
+     "at": 5.6
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Nvidia's falling too. Sell everything, the bubble popped!",
+   "say": "Nvidia's falling too. Sell everything, the bubble popped!",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "SELL IT ALL",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "NVIDIA ↓",
+      "color": "paper",
+      "at": 0.5
+     },
+     {
+      "text": "AMD ↓",
+      "color": "paper",
+      "at": 1.2
+     },
+     {
+      "text": "\"POPPED!\"",
+      "color": "mus",
+      "at": 2.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's herding. Banerjee, 1992: we copy the crowd and ignore what we know.",
+   "say": "That's herding. Banerjee, nineteen ninety-two: we copy the crowd and ignore what we know.",
+   "brow": "up",
+   "board": {
+    "big": {
+     "text": "HERDING",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "BANERJEE · 1992",
+      "color": "mus",
+      "at": 1.0
+     },
+     {
+      "text": "COPY THE CROWD",
+      "color": "paper",
+      "at": 2.8
+     },
+     {
+      "text": "IGNORE WHAT YOU KNOW",
+      "color": "red",
+      "at": 3.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Nvidia didn't report a miss. It just sits next to OpenAI.",
+   "say": "Nvidia didn't report a miss. It just sits next to Open A.I.",
+   "board": {
+    "bar": {
+     "label": "THEIR OWN NEWS",
+     "sub": "your brain: GUILTY BY SEAT",
+     "fill": 0.15
+    },
+    "chips": [
+     {
+      "text": "NO MISS REPORTED",
+      "color": "teal",
+      "at": 0.8
+     },
+     {
+      "text": "JUST NEIGHBOURS",
+      "color": "mus",
+      "at": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "And OpenAI says it's still early.",
+   "say": "And Open A.I. says it's still early.",
+   "board": {
+    "headline": "REPORT,\nNOT VERDICT",
+    "stamp": {
+     "text": "NOT CONFIRMED",
+     "at": 1.0
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Whole sector sells. Smart move or herd move? Vote below.",
+   "board": {
+    "vote": [
+     "SMART MOVE",
+     "HERD MOVE",
+     "TOO EARLY"
+    ]
+   }
+  }
+ ]
+}
