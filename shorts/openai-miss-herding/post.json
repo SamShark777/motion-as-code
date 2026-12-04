@@ -1,0 +1,18 @@
+{
+ "no": 275,
+ "slug": "openai-miss-herding",
+ "date": "2026-12-04",
+ "slot": "09:00",
+ "due": "2026-12-04T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-04/openai-miss-herding.mp4",
+ "buffer": {
+  "instagram": "6b12c23bb4aacbb2205d9622",
+  "tiktok": "6b12c23cb8335b08b4049aed"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 34.8
+}
