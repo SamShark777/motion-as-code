@@ -1,0 +1,37 @@
+{
+ "slug": "one-dollar-lie-cinema",
+ "no": 274,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "question": "Would you have bought your own lie?",
+ "music": "Look Busy",
+ "note": "Cinematic story No. 3. Festinger & Carlsmith (1959), 'Cognitive consequences of forced compliance', J. Abnormal & Social Psychology 58:203-210. 71 male Stanford intro-psych students (60 analysed, 20 per condition) spent about an hour on dull tasks (half an hour loading 12 spools onto a tray, half an hour giving 48 square pegs quarter turns), then were paid $1 or $20 to tell the next 'subject' (a female confederate) the tasks were enjoyable; controls told no one. Enjoyment rating (-5 to +5): control -0.45, $20 -0.05 (n.s.), $1 +1.35 (p=.02 vs control). Checked against the full paper text at psychclassics.yorku.ca/Festinger.",
+ "lines": [
+  "You've spent an hour turning pegs, and now you're paid to call it fun.",
+  "Stanford, 1959: Leon Festinger gives students the dullest task he can invent.",
+  "Then he pays them to tell the next student it was enjoyable.",
+  "Some get twenty dollars. Some get just one.",
+  "Asked later, the twenty-dollar group still called it boring.",
+  "The one-dollar group rated it enjoyable.",
+  "A dollar wasn't reason enough to lie, so they believed the lie instead.",
+  "Would you have bought your own lie? Comment below."
+ ],
+ "post": {
+  "title": "Paid $1 to Lie, They Started Believing It #shorts",
+  "description": "Would you have bought your own lie? Comment below.\n\nStanford, 1959: students spent an hour on a deliberately dull task (loading spools, turning pegs), then were paid either $1 or $20 to tell the next student it was enjoyable. Later, asked how enjoyable it really was (-5 to +5), the $20 group rated it -0.05, basically boring. The $1 group rated it +1.35. A dollar wasn't reason enough to lie, so they changed their minds instead: cognitive dissonance.\n\nSource: Festinger & Carlsmith, 1959 (\"Cognitive consequences of forced compliance\").\nMusic: \"Look Busy\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #cognitivedissonance #festinger #socialpsychology #shorts",
+  "tags": [
+   "cognitive dissonance",
+   "Festinger and Carlsmith",
+   "one dollar experiment",
+   "psychology",
+   "social psychology",
+   "forced compliance"
+  ]
+ }
+}
