@@ -13,5 +13,10 @@
  "errors": {},
  "engine": "kokoro",
  "voice_name": null,
- "duration": 30.0
+ "duration": 30.0,
+ "links": {
+  "youtube": "https://www.youtube.com/shorts/d1raALgt6Sw",
+  "instagram": "https://www.instagram.com/reel/DggKDM_h9EB/",
+  "tiktok": "https://www.tiktok.com/@theoverthink.club/video/7715201536065932558?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+ }
 }

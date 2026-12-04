@@ -1,0 +1,17 @@
+{
+ "no": 274,
+ "slug": "one-dollar-lie-cinema",
+ "date": "2026-12-04",
+ "slot": "16:30",
+ "due": "2026-12-05T00:30:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-04/one-dollar-lie-cinema.mp4",
+ "buffer": {
+  "youtube": "6b128f365429ccb1496efb48",
+  "instagram": "6b128f3b66112b086f9c709d",
+  "tiktok": "6b128f3fce89b8f0ddc92008"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 30.7
+}
