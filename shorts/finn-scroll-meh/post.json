@@ -1,0 +1,17 @@
+{
+ "no": 239,
+ "slug": "finn-scroll-meh",
+ "date": "2026-12-06",
+ "slot": "19:00",
+ "due": "2026-12-07T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-06/finn-scroll-meh.mp4",
+ "buffer": {
+  "youtube": "6b149545b4760ec00e22809b",
+  "instagram": "6b1495468f3fff7d7297aee1",
+  "tiktok": "6b149546b4760ec00e2280d2"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 30.0
+}

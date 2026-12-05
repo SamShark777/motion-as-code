@@ -1,0 +1,17 @@
+{
+ "no": 238,
+ "slug": "gus-old-song",
+ "date": "2026-12-06",
+ "slot": "14:00",
+ "due": "2026-12-06T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-06/gus-old-song.mp4",
+ "buffer": {
+  "youtube": "6b149543917a597feb66abb7",
+  "instagram": "6b1495431c202fc1dc2f3699",
+  "tiktok": "6b1495446f7991d6c5ed5a6e"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 29.0
+}
