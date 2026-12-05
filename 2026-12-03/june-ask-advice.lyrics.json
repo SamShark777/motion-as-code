@@ -1,0 +1,453 @@
+{
+ "lines": [
+  {
+   "text": "June's stuck. Two HOURS. Nia's right there.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 2.77,
+   "words": [
+    {
+     "w": "June's",
+     "start": 0.15,
+     "end": 0.653
+    },
+    {
+     "w": "stuck.",
+     "start": 0.685,
+     "end": 0.978
+    },
+    {
+     "w": "Two",
+     "start": 1.13,
+     "end": 1.39
+    },
+    {
+     "w": "HOURS.",
+     "start": 1.407,
+     "end": 1.7
+    },
+    {
+     "w": "Nia's",
+     "start": 1.852,
+     "end": 2.129
+    },
+    {
+     "w": "right",
+     "start": 2.146,
+     "end": 2.439
+    },
+    {
+     "w": "there.",
+     "start": 2.458,
+     "end": 2.751
+    }
+   ]
+  },
+  {
+   "text": "You'd stay quiet too. Pause and PICK: the asker, or the silent one?",
+   "sec": "cd",
+   "start": 3.09,
+   "end": 7.07,
+   "words": [
+    {
+     "w": "You'd",
+     "start": 3.09,
+     "end": 3.317
+    },
+    {
+     "w": "stay",
+     "start": 3.331,
+     "end": 3.558
+    },
+    {
+     "w": "quiet",
+     "start": 3.572,
+     "end": 3.812
+    },
+    {
+     "w": "too.",
+     "start": 3.828,
+     "end": 4.04
+    },
+    {
+     "w": "Pause",
+     "start": 4.164,
+     "end": 4.404
+    },
+    {
+     "w": "and",
+     "start": 4.419,
+     "end": 4.632
+    },
+    {
+     "w": "PICK:",
+     "start": 4.645,
+     "end": 4.872
+    },
+    {
+     "w": "the",
+     "start": 4.996,
+     "end": 5.209
+    },
+    {
+     "w": "asker,",
+     "start": 5.222,
+     "end": 5.634
+    },
+    {
+     "w": "or",
+     "start": 5.77,
+     "end": 5.969
+    },
+    {
+     "w": "the",
+     "start": 5.982,
+     "end": 6.195
+    },
+    {
+     "w": "silent",
+     "start": 6.208,
+     "end": 6.634
+    },
+    {
+     "w": "one?",
+     "start": 6.661,
+     "end": 7.045
+    }
+   ]
+  },
+  {
+   "text": "Picked silent? Wrong. Asking makes you look SMARTER.",
+   "sec": "cd",
+   "start": 7.39,
+   "end": 10.25,
+   "words": [
+    {
+     "w": "Picked",
+     "start": 7.39,
+     "end": 7.77
+    },
+    {
+     "w": "silent?",
+     "start": 7.794,
+     "end": 8.174
+    },
+    {
+     "w": "Wrong.",
+     "start": 8.296,
+     "end": 8.51
+    },
+    {
+     "w": "Asking",
+     "start": 8.621,
+     "end": 9.001
+    },
+    {
+     "w": "makes",
+     "start": 9.025,
+     "end": 9.393
+    },
+    {
+     "w": "you",
+     "start": 9.416,
+     "end": 9.606
+    },
+    {
+     "w": "look",
+     "start": 9.618,
+     "end": 9.82
+    },
+    {
+     "w": "SMARTER.",
+     "start": 9.833,
+     "end": 10.225
+    }
+   ]
+  },
+  {
+   "text": "Harvard and Wharton researchers TESTED it in 2015.",
+   "sec": "cd",
+   "start": 10.57,
+   "end": 13.99,
+   "words": [
+    {
+     "w": "Harvard",
+     "start": 10.57,
+     "end": 11.083
+    },
+    {
+     "w": "and",
+     "start": 11.116,
+     "end": 11.364
+    },
+    {
+     "w": "Wharton",
+     "start": 11.38,
+     "end": 11.893
+    },
+    {
+     "w": "researchers",
+     "start": 11.926,
+     "end": 12.704
+    },
+    {
+     "w": "TESTED",
+     "start": 12.753,
+     "end": 13.25
+    },
+    {
+     "w": "it",
+     "start": 13.282,
+     "end": 13.515
+    },
+    {
+     "w": "in",
+     "start": 13.529,
+     "end": 13.762
+    },
+    {
+     "w": "2015.",
+     "start": 13.777,
+     "end": 13.977
+    }
+   ]
+  },
+  {
+   "text": "Advice-seekers were rated more COMPETENT, especially on hard tasks.",
+   "sec": "cd",
+   "start": 14.31,
+   "end": 18.46,
+   "words": [
+    {
+     "w": "Advice-seekers",
+     "start": 14.31,
+     "end": 15.288
+    },
+    {
+     "w": "were",
+     "start": 15.351,
+     "end": 15.565
+    },
+    {
+     "w": "rated",
+     "start": 15.578,
+     "end": 15.967
+    },
+    {
+     "w": "more",
+     "start": 15.992,
+     "end": 16.206
+    },
+    {
+     "w": "COMPETENT,",
+     "start": 16.22,
+     "end": 16.822
+    },
+    {
+     "w": "especially",
+     "start": 16.964,
+     "end": 17.742
+    },
+    {
+     "w": "on",
+     "start": 17.791,
+     "end": 17.979
+    },
+    {
+     "w": "hard",
+     "start": 17.991,
+     "end": 18.205
+    },
+    {
+     "w": "tasks.",
+     "start": 18.219,
+     "end": 18.445
+    }
+   ]
+  },
+  {
+   "text": "Being asked flatters people. Remember when someone asked YOU?",
+   "sec": "cd",
+   "start": 18.78,
+   "end": 21.79,
+   "words": [
+    {
+     "w": "Being",
+     "start": 18.78,
+     "end": 18.972
+    },
+    {
+     "w": "asked",
+     "start": 18.984,
+     "end": 19.312
+    },
+    {
+     "w": "flatters",
+     "start": 19.333,
+     "end": 19.694
+    },
+    {
+     "w": "people.",
+     "start": 19.717,
+     "end": 20.057
+    },
+    {
+     "w": "Remember",
+     "start": 20.166,
+     "end": 20.664
+    },
+    {
+     "w": "when",
+     "start": 20.695,
+     "end": 20.876
+    },
+    {
+     "w": "someone",
+     "start": 20.888,
+     "end": 21.238
+    },
+    {
+     "w": "asked",
+     "start": 21.26,
+     "end": 21.589
+    },
+    {
+     "w": "YOU?",
+     "start": 21.609,
+     "end": 21.779
+    }
+   ]
+  },
+  {
+   "text": "June asks. Five minutes. DONE. Nia grins: 'Good question.'",
+   "sec": "cd",
+   "start": 22.11,
+   "end": 25.84,
+   "words": [
+    {
+     "w": "June",
+     "start": 22.11,
+     "end": 22.369
+    },
+    {
+     "w": "asks.",
+     "start": 22.386,
+     "end": 22.645
+    },
+    {
+     "w": "Five",
+     "start": 22.787,
+     "end": 23.047
+    },
+    {
+     "w": "minutes.",
+     "start": 23.063,
+     "end": 23.763
+    },
+    {
+     "w": "DONE.",
+     "start": 23.933,
+     "end": 24.193
+    },
+    {
+     "w": "Nia",
+     "start": 24.335,
+     "end": 24.578
+    },
+    {
+     "w": "grins:",
+     "start": 24.594,
+     "end": 24.869
+    },
+    {
+     "w": "'Good",
+     "start": 25.012,
+     "end": 25.271
+    },
+    {
+     "w": "question.'",
+     "start": 25.288,
+     "end": 25.807
+    }
+   ]
+  },
+  {
+   "text": "Asker or silent STRUGGLER? Send this to the friend who'd rather suffer than ask.",
+   "sec": "cd",
+   "start": 26.16,
+   "end": 30.77,
+   "words": [
+    {
+     "w": "Asker",
+     "start": 26.16,
+     "end": 26.581
+    },
+    {
+     "w": "or",
+     "start": 26.608,
+     "end": 26.811
+    },
+    {
+     "w": "silent",
+     "start": 26.824,
+     "end": 27.259
+    },
+    {
+     "w": "STRUGGLER?",
+     "start": 27.286,
+     "end": 27.763
+    },
+    {
+     "w": "Send",
+     "start": 27.905,
+     "end": 28.137
+    },
+    {
+     "w": "this",
+     "start": 28.152,
+     "end": 28.383
+    },
+    {
+     "w": "to",
+     "start": 28.398,
+     "end": 28.601
+    },
+    {
+     "w": "the",
+     "start": 28.614,
+     "end": 28.832
+    },
+    {
+     "w": "friend",
+     "start": 28.845,
+     "end": 29.105
+    },
+    {
+     "w": "who'd",
+     "start": 29.121,
+     "end": 29.353
+    },
+    {
+     "w": "rather",
+     "start": 29.368,
+     "end": 29.802
+    },
+    {
+     "w": "suffer",
+     "start": 29.83,
+     "end": 30.265
+    },
+    {
+     "w": "than",
+     "start": 30.293,
+     "end": 30.524
+    },
+    {
+     "w": "ask.",
+     "start": 30.539,
+     "end": 30.756
+    }
+   ]
+  }
+ ]
+}

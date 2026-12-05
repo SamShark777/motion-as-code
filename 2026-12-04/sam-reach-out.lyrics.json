@@ -1,0 +1,483 @@
+{
+ "lines": [
+  {
+   "text": "Sam almost didn't TEXT an old friend. It felt random.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 3.26,
+   "words": [
+    {
+     "w": "Sam",
+     "start": 0.15,
+     "end": 0.378
+    },
+    {
+     "w": "almost",
+     "start": 0.393,
+     "end": 0.849
+    },
+    {
+     "w": "didn't",
+     "start": 0.879,
+     "end": 1.136
+    },
+    {
+     "w": "TEXT",
+     "start": 1.153,
+     "end": 1.396
+    },
+    {
+     "w": "an",
+     "start": 1.411,
+     "end": 1.625
+    },
+    {
+     "w": "old",
+     "start": 1.638,
+     "end": 1.867
+    },
+    {
+     "w": "friend.",
+     "start": 1.881,
+     "end": 2.154
+    },
+    {
+     "w": "It",
+     "start": 2.289,
+     "end": 2.502
+    },
+    {
+     "w": "felt",
+     "start": 2.516,
+     "end": 2.759
+    },
+    {
+     "w": "random.",
+     "start": 2.774,
+     "end": 3.231
+    }
+   ]
+  },
+  {
+   "text": "You've done this. Typed 'hey', then DELETED it.",
+   "sec": "cd",
+   "start": 3.58,
+   "end": 5.96,
+   "words": [
+    {
+     "w": "You've",
+     "start": 3.58,
+     "end": 3.79
+    },
+    {
+     "w": "done",
+     "start": 3.803,
+     "end": 4.001
+    },
+    {
+     "w": "this.",
+     "start": 4.014,
+     "end": 4.212
+    },
+    {
+     "w": "Typed",
+     "start": 4.32,
+     "end": 4.68
+    },
+    {
+     "w": "'hey',",
+     "start": 4.703,
+     "end": 4.889
+    },
+    {
+     "w": "then",
+     "start": 4.997,
+     "end": 5.194
+    },
+    {
+     "w": "DELETED",
+     "start": 5.207,
+     "end": 5.741
+    },
+    {
+     "w": "it.",
+     "start": 5.775,
+     "end": 5.949
+    }
+   ]
+  },
+  {
+   "text": "But they'd have loved it MORE than you think.",
+   "sec": "cd",
+   "start": 6.28,
+   "end": 8.06,
+   "words": [
+    {
+     "w": "But",
+     "start": 6.28,
+     "end": 6.442
+    },
+    {
+     "w": "they'd",
+     "start": 6.452,
+     "end": 6.635
+    },
+    {
+     "w": "have",
+     "start": 6.647,
+     "end": 6.82
+    },
+    {
+     "w": "loved",
+     "start": 6.831,
+     "end": 7.144
+    },
+    {
+     "w": "it",
+     "start": 7.164,
+     "end": 7.316
+    },
+    {
+     "w": "MORE",
+     "start": 7.326,
+     "end": 7.498
+    },
+    {
+     "w": "than",
+     "start": 7.509,
+     "end": 7.682
+    },
+    {
+     "w": "you",
+     "start": 7.693,
+     "end": 7.855
+    },
+    {
+     "w": "think.",
+     "start": 7.865,
+     "end": 8.048
+    }
+   ]
+  },
+  {
+   "text": "In 2022, researchers had people reach out. Senders UNDERESTIMATED how much it meant.",
+   "sec": "cd",
+   "start": 8.38,
+   "end": 14.42,
+   "words": [
+    {
+     "w": "In",
+     "start": 8.38,
+     "end": 8.612
+    },
+    {
+     "w": "2022,",
+     "start": 8.627,
+     "end": 8.827
+    },
+    {
+     "w": "researchers",
+     "start": 8.967,
+     "end": 9.743
+    },
+    {
+     "w": "had",
+     "start": 9.792,
+     "end": 10.04
+    },
+    {
+     "w": "people",
+     "start": 10.056,
+     "end": 10.552
+    },
+    {
+     "w": "reach",
+     "start": 10.583,
+     "end": 10.863
+    },
+    {
+     "w": "out.",
+     "start": 10.881,
+     "end": 11.129
+    },
+    {
+     "w": "Senders",
+     "start": 11.272,
+     "end": 11.784
+    },
+    {
+     "w": "UNDERESTIMATED",
+     "start": 11.817,
+     "end": 13.24
+    },
+    {
+     "w": "how",
+     "start": 13.331,
+     "end": 13.579
+    },
+    {
+     "w": "much",
+     "start": 13.595,
+     "end": 13.859
+    },
+    {
+     "w": "it",
+     "start": 13.876,
+     "end": 14.107
+    },
+    {
+     "w": "meant.",
+     "start": 14.122,
+     "end": 14.402
+    }
+   ]
+  },
+  {
+   "text": "The more SURPRISING the message, the bigger the gap.",
+   "sec": "cd",
+   "start": 14.74,
+   "end": 17.32,
+   "words": [
+    {
+     "w": "The",
+     "start": 14.74,
+     "end": 14.917
+    },
+    {
+     "w": "more",
+     "start": 14.929,
+     "end": 15.117
+    },
+    {
+     "w": "SURPRISING",
+     "start": 15.129,
+     "end": 15.673
+    },
+    {
+     "w": "the",
+     "start": 15.708,
+     "end": 15.885
+    },
+    {
+     "w": "message,",
+     "start": 15.896,
+     "end": 16.262
+    },
+    {
+     "w": "the",
+     "start": 16.377,
+     "end": 16.554
+    },
+    {
+     "w": "bigger",
+     "start": 16.565,
+     "end": 16.92
+    },
+    {
+     "w": "the",
+     "start": 16.943,
+     "end": 17.12
+    },
+    {
+     "w": "gap.",
+     "start": 17.131,
+     "end": 17.309
+    }
+   ]
+  },
+  {
+   "text": "But Grace knows: random IS the gift. Sam hits send.",
+   "sec": "cd",
+   "start": 17.64,
+   "end": 20.79,
+   "words": [
+    {
+     "w": "But",
+     "start": 17.64,
+     "end": 17.88
+    },
+    {
+     "w": "Grace",
+     "start": 17.895,
+     "end": 18.166
+    },
+    {
+     "w": "knows:",
+     "start": 18.183,
+     "end": 18.453
+    },
+    {
+     "w": "random",
+     "start": 18.594,
+     "end": 19.073
+    },
+    {
+     "w": "IS",
+     "start": 19.104,
+     "end": 19.328
+    },
+    {
+     "w": "the",
+     "start": 19.342,
+     "end": 19.582
+    },
+    {
+     "w": "gift.",
+     "start": 19.597,
+     "end": 19.853
+    },
+    {
+     "w": "Sam",
+     "start": 19.992,
+     "end": 20.232
+    },
+    {
+     "w": "hits",
+     "start": 20.247,
+     "end": 20.502
+    },
+    {
+     "w": "send.",
+     "start": 20.519,
+     "end": 20.774
+    }
+   ]
+  },
+  {
+   "text": "Think of who just popped into your head. Yeah, THEM.",
+   "sec": "cd",
+   "start": 21.11,
+   "end": 23.51,
+   "words": [
+    {
+     "w": "Think",
+     "start": 21.11,
+     "end": 21.303
+    },
+    {
+     "w": "of",
+     "start": 21.315,
+     "end": 21.474
+    },
+    {
+     "w": "who",
+     "start": 21.485,
+     "end": 21.655
+    },
+    {
+     "w": "just",
+     "start": 21.666,
+     "end": 21.848
+    },
+    {
+     "w": "popped",
+     "start": 21.859,
+     "end": 22.2
+    },
+    {
+     "w": "into",
+     "start": 22.222,
+     "end": 22.541
+    },
+    {
+     "w": "your",
+     "start": 22.562,
+     "end": 22.743
+    },
+    {
+     "w": "head.",
+     "start": 22.755,
+     "end": 22.936
+    },
+    {
+     "w": "Yeah,",
+     "start": 23.036,
+     "end": 23.217
+    },
+    {
+     "w": "THEM.",
+     "start": 23.317,
+     "end": 23.498
+    }
+   ]
+  },
+  {
+   "text": "Did you TEXT them? Send this to the friend you keep meaning to text.",
+   "sec": "cd",
+   "start": 23.83,
+   "end": 27.28,
+   "words": [
+    {
+     "w": "Did",
+     "start": 23.83,
+     "end": 24.033
+    },
+    {
+     "w": "you",
+     "start": 24.046,
+     "end": 24.248
+    },
+    {
+     "w": "TEXT",
+     "start": 24.261,
+     "end": 24.477
+    },
+    {
+     "w": "them?",
+     "start": 24.491,
+     "end": 24.707
+    },
+    {
+     "w": "Send",
+     "start": 24.825,
+     "end": 25.04
+    },
+    {
+     "w": "this",
+     "start": 25.054,
+     "end": 25.27
+    },
+    {
+     "w": "to",
+     "start": 25.284,
+     "end": 25.473
+    },
+    {
+     "w": "the",
+     "start": 25.485,
+     "end": 25.688
+    },
+    {
+     "w": "friend",
+     "start": 25.701,
+     "end": 25.943
+    },
+    {
+     "w": "you",
+     "start": 25.958,
+     "end": 26.161
+    },
+    {
+     "w": "keep",
+     "start": 26.174,
+     "end": 26.39
+    },
+    {
+     "w": "meaning",
+     "start": 26.404,
+     "end": 26.822
+    },
+    {
+     "w": "to",
+     "start": 26.849,
+     "end": 27.038
+    },
+    {
+     "w": "text.",
+     "start": 27.05,
+     "end": 27.266
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "lines": [
+  {
+   "text": "Lila froze mid-PRESENTATION. She's replayed it all week.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 3.54,
+   "words": [
+    {
+     "w": "Lila",
+     "start": 0.15,
+     "end": 0.556
+    },
+    {
+     "w": "froze",
+     "start": 0.582,
+     "end": 0.827
+    },
+    {
+     "w": "mid-PRESENTATION.",
+     "start": 0.843,
+     "end": 1.928
+    },
+    {
+     "w": "She's",
+     "start": 2.109,
+     "end": 2.341
+    },
+    {
+     "w": "replayed",
+     "start": 2.355,
+     "end": 2.818
+    },
+    {
+     "w": "it",
+     "start": 2.847,
+     "end": 3.05
+    },
+    {
+     "w": "all",
+     "start": 3.063,
+     "end": 3.28
+    },
+    {
+     "w": "week.",
+     "start": 3.294,
+     "end": 3.525
+    }
+   ]
+  },
+  {
+   "text": "You'd bet the whole room still REMEMBERS.",
+   "sec": "cd",
+   "start": 3.86,
+   "end": 5.72,
+   "words": [
+    {
+     "w": "You'd",
+     "start": 3.86,
+     "end": 4.043
+    },
+    {
+     "w": "bet",
+     "start": 4.054,
+     "end": 4.226
+    },
+    {
+     "w": "the",
+     "start": 4.237,
+     "end": 4.408
+    },
+    {
+     "w": "whole",
+     "start": 4.419,
+     "end": 4.751
+    },
+    {
+     "w": "room",
+     "start": 4.772,
+     "end": 4.955
+    },
+    {
+     "w": "still",
+     "start": 4.967,
+     "end": 5.16
+    },
+    {
+     "w": "REMEMBERS.",
+     "start": 5.173,
+     "end": 5.687
+    }
+   ]
+  },
+  {
+   "text": "But they judged her far less HARSHLY than she thinks.",
+   "sec": "cd",
+   "start": 6.04,
+   "end": 8.61,
+   "words": [
+    {
+     "w": "But",
+     "start": 6.04,
+     "end": 6.234
+    },
+    {
+     "w": "they",
+     "start": 6.246,
+     "end": 6.453
+    },
+    {
+     "w": "judged",
+     "start": 6.466,
+     "end": 6.854
+    },
+    {
+     "w": "her",
+     "start": 6.879,
+     "end": 7.073
+    },
+    {
+     "w": "far",
+     "start": 7.085,
+     "end": 7.279
+    },
+    {
+     "w": "less",
+     "start": 7.292,
+     "end": 7.498
+    },
+    {
+     "w": "HARSHLY",
+     "start": 7.511,
+     "end": 7.912
+    },
+    {
+     "w": "than",
+     "start": 7.938,
+     "end": 8.144
+    },
+    {
+     "w": "she",
+     "start": 8.157,
+     "end": 8.351
+    },
+    {
+     "w": "thinks.",
+     "start": 8.364,
+     "end": 8.595
+    }
+   ]
+  },
+  {
+   "text": "Sign one: you replay a stumble from MONTHS ago.",
+   "sec": "cd",
+   "start": 8.93,
+   "end": 11.52,
+   "words": [
+    {
+     "w": "Sign",
+     "start": 8.93,
+     "end": 9.124
+    },
+    {
+     "w": "one:",
+     "start": 9.136,
+     "end": 9.466
+    },
+    {
+     "w": "you",
+     "start": 9.581,
+     "end": 9.763
+    },
+    {
+     "w": "replay",
+     "start": 9.775,
+     "end": 10.139
+    },
+    {
+     "w": "a",
+     "start": 10.162,
+     "end": 10.321
+    },
+    {
+     "w": "stumble",
+     "start": 10.331,
+     "end": 10.708
+    },
+    {
+     "w": "from",
+     "start": 10.732,
+     "end": 10.926
+    },
+    {
+     "w": "MONTHS",
+     "start": 10.938,
+     "end": 11.156
+    },
+    {
+     "w": "ago.",
+     "start": 11.17,
+     "end": 11.499
+    }
+   ]
+  },
+  {
+   "text": "Two: you apologise for a typo three TIMES.",
+   "sec": "cd",
+   "start": 11.84,
+   "end": 14.46,
+   "words": [
+    {
+     "w": "Two:",
+     "start": 11.84,
+     "end": 12.028
+    },
+    {
+     "w": "you",
+     "start": 12.137,
+     "end": 12.325
+    },
+    {
+     "w": "apologise",
+     "start": 12.337,
+     "end": 13.053
+    },
+    {
+     "w": "for",
+     "start": 13.098,
+     "end": 13.286
+    },
+    {
+     "w": "a",
+     "start": 13.298,
+     "end": 13.462
+    },
+    {
+     "w": "typo",
+     "start": 13.473,
+     "end": 13.824
+    },
+    {
+     "w": "three",
+     "start": 13.847,
+     "end": 14.059
+    },
+    {
+     "w": "TIMES.",
+     "start": 14.073,
+     "end": 14.437
+    }
+   ]
+  },
+  {
+   "text": "Three: you're sure they'll remember it FOREVER.",
+   "sec": "cd",
+   "start": 14.78,
+   "end": 16.86,
+   "words": [
+    {
+     "w": "Three:",
+     "start": 14.78,
+     "end": 14.968
+    },
+    {
+     "w": "you're",
+     "start": 15.066,
+     "end": 15.254
+    },
+    {
+     "w": "sure",
+     "start": 15.266,
+     "end": 15.443
+    },
+    {
+     "w": "they'll",
+     "start": 15.454,
+     "end": 15.653
+    },
+    {
+     "w": "remember",
+     "start": 15.666,
+     "end": 16.155
+    },
+    {
+     "w": "it",
+     "start": 16.186,
+     "end": 16.341
+    },
+    {
+     "w": "FOREVER.",
+     "start": 16.351,
+     "end": 16.829
+    }
+   ]
+  },
+  {
+   "text": "In 2001, psychologists found observers were KINDER than people feared.",
+   "sec": "cd",
+   "start": 17.18,
+   "end": 21.85,
+   "words": [
+    {
+     "w": "In",
+     "start": 17.18,
+     "end": 17.401
+    },
+    {
+     "w": "2001,",
+     "start": 17.416,
+     "end": 17.606
+    },
+    {
+     "w": "psychologists",
+     "start": 17.74,
+     "end": 18.702
+    },
+    {
+     "w": "found",
+     "start": 18.764,
+     "end": 19.031
+    },
+    {
+     "w": "observers",
+     "start": 19.048,
+     "end": 19.758
+    },
+    {
+     "w": "were",
+     "start": 19.803,
+     "end": 20.055
+    },
+    {
+     "w": "KINDER",
+     "start": 20.071,
+     "end": 20.545
+    },
+    {
+     "w": "than",
+     "start": 20.575,
+     "end": 20.827
+    },
+    {
+     "w": "people",
+     "start": 20.843,
+     "end": 21.316
+    },
+    {
+     "w": "feared.",
+     "start": 21.346,
+     "end": 21.82
+    }
+   ]
+  },
+  {
+   "text": "You see the slip in CLOSE-UP. Mae saw a good pitch.",
+   "sec": "cd",
+   "start": 22.17,
+   "end": 24.87,
+   "words": [
+    {
+     "w": "You",
+     "start": 22.17,
+     "end": 22.371
+    },
+    {
+     "w": "see",
+     "start": 22.384,
+     "end": 22.585
+    },
+    {
+     "w": "the",
+     "start": 22.598,
+     "end": 22.799
+    },
+    {
+     "w": "slip",
+     "start": 22.812,
+     "end": 23.026
+    },
+    {
+     "w": "in",
+     "start": 23.04,
+     "end": 23.228
+    },
+    {
+     "w": "CLOSE-UP.",
+     "start": 23.24,
+     "end": 23.656
+    },
+    {
+     "w": "Mae",
+     "start": 23.786,
+     "end": 23.987
+    },
+    {
+     "w": "saw",
+     "start": 24.0,
+     "end": 24.201
+    },
+    {
+     "w": "a",
+     "start": 24.214,
+     "end": 24.389
+    },
+    {
+     "w": "good",
+     "start": 24.4,
+     "end": 24.615
+    },
+    {
+     "w": "pitch.",
+     "start": 24.628,
+     "end": 24.855
+    }
+   ]
+  },
+  {
+   "text": "How many did you CHECK? Send this to the friend who checks all three.",
+   "sec": "cd",
+   "start": 25.19,
+   "end": 28.52,
+   "words": [
+    {
+     "w": "How",
+     "start": 25.19,
+     "end": 25.385
+    },
+    {
+     "w": "many",
+     "start": 25.397,
+     "end": 25.762
+    },
+    {
+     "w": "did",
+     "start": 25.785,
+     "end": 25.98
+    },
+    {
+     "w": "you",
+     "start": 25.992,
+     "end": 26.187
+    },
+    {
+     "w": "CHECK?",
+     "start": 26.2,
+     "end": 26.42
+    },
+    {
+     "w": "Send",
+     "start": 26.534,
+     "end": 26.741
+    },
+    {
+     "w": "this",
+     "start": 26.755,
+     "end": 26.962
+    },
+    {
+     "w": "to",
+     "start": 26.975,
+     "end": 27.158
+    },
+    {
+     "w": "the",
+     "start": 27.169,
+     "end": 27.364
+    },
+    {
+     "w": "friend",
+     "start": 27.377,
+     "end": 27.609
+    },
+    {
+     "w": "who",
+     "start": 27.624,
+     "end": 27.819
+    },
+    {
+     "w": "checks",
+     "start": 27.831,
+     "end": 28.064
+    },
+    {
+     "w": "all",
+     "start": 28.079,
+     "end": 28.274
+    },
+    {
+     "w": "three.",
+     "start": 28.286,
+     "end": 28.506
+    }
+   ]
+  }
+ ]
+}

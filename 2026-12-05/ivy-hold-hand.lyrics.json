@@ -1,0 +1,491 @@
+{
+ "lines": [
+  {
+   "text": "Waiting room. A NEEDLE in ten minutes. You're bracing.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 3.13,
+   "words": [
+    {
+     "w": "Waiting",
+     "start": 0.15,
+     "end": 0.536
+    },
+    {
+     "w": "room.",
+     "start": 0.561,
+     "end": 0.76
+    },
+    {
+     "w": "A",
+     "start": 0.869,
+     "end": 1.032
+    },
+    {
+     "w": "NEEDLE",
+     "start": 1.043,
+     "end": 1.417
+    },
+    {
+     "w": "in",
+     "start": 1.441,
+     "end": 1.616
+    },
+    {
+     "w": "ten",
+     "start": 1.627,
+     "end": 1.814
+    },
+    {
+     "w": "minutes.",
+     "start": 1.826,
+     "end": 2.364
+    },
+    {
+     "w": "You're",
+     "start": 2.494,
+     "end": 2.705
+    },
+    {
+     "w": "bracing.",
+     "start": 2.719,
+     "end": 3.105
+    }
+   ]
+  },
+  {
+   "text": "What if it HURTS? You try thinking calm.",
+   "sec": "cd",
+   "start": 3.45,
+   "end": 5.59,
+   "words": [
+    {
+     "w": "What",
+     "start": 3.45,
+     "end": 3.67
+    },
+    {
+     "w": "if",
+     "start": 3.684,
+     "end": 3.877
+    },
+    {
+     "w": "it",
+     "start": 3.889,
+     "end": 4.083
+    },
+    {
+     "w": "HURTS?",
+     "start": 4.095,
+     "end": 4.328
+    },
+    {
+     "w": "You",
+     "start": 4.449,
+     "end": 4.656
+    },
+    {
+     "w": "try",
+     "start": 4.669,
+     "end": 4.875
+    },
+    {
+     "w": "thinking",
+     "start": 4.888,
+     "end": 5.328
+    },
+    {
+     "w": "calm.",
+     "start": 5.356,
+     "end": 5.576
+    }
+   ]
+  },
+  {
+   "text": "But the fix isn't thinking. It's a HAND.",
+   "sec": "cd",
+   "start": 5.91,
+   "end": 8.03,
+   "words": [
+    {
+     "w": "But",
+     "start": 5.91,
+     "end": 6.117
+    },
+    {
+     "w": "the",
+     "start": 6.131,
+     "end": 6.338
+    },
+    {
+     "w": "fix",
+     "start": 6.351,
+     "end": 6.558
+    },
+    {
+     "w": "isn't",
+     "start": 6.572,
+     "end": 6.792
+    },
+    {
+     "w": "thinking.",
+     "start": 6.806,
+     "end": 7.248
+    },
+    {
+     "w": "It's",
+     "start": 7.383,
+     "end": 7.59
+    },
+    {
+     "w": "a",
+     "start": 7.603,
+     "end": 7.784
+    },
+    {
+     "w": "HAND.",
+     "start": 7.795,
+     "end": 8.016
+    }
+   ]
+  },
+  {
+   "text": "In 2006, women in a scanner await a SHOCK.",
+   "sec": "cd",
+   "start": 8.35,
+   "end": 11.31,
+   "words": [
+    {
+     "w": "In",
+     "start": 8.35,
+     "end": 8.567
+    },
+    {
+     "w": "2006,",
+     "start": 8.581,
+     "end": 8.769
+    },
+    {
+     "w": "women",
+     "start": 8.901,
+     "end": 9.35
+    },
+    {
+     "w": "in",
+     "start": 9.379,
+     "end": 9.597
+    },
+    {
+     "w": "a",
+     "start": 9.611,
+     "end": 9.813
+    },
+    {
+     "w": "scanner",
+     "start": 9.826,
+     "end": 10.306
+    },
+    {
+     "w": "await",
+     "start": 10.337,
+     "end": 10.787
+    },
+    {
+     "w": "a",
+     "start": 10.815,
+     "end": 11.018
+    },
+    {
+     "w": "SHOCK.",
+     "start": 11.031,
+     "end": 11.293
+    }
+   ]
+  },
+  {
+   "text": "They held a husband's hand, a STRANGER'S, or none.",
+   "sec": "cd",
+   "start": 11.63,
+   "end": 14.27,
+   "words": [
+    {
+     "w": "They",
+     "start": 11.63,
+     "end": 11.846
+    },
+    {
+     "w": "held",
+     "start": 11.86,
+     "end": 12.076
+    },
+    {
+     "w": "a",
+     "start": 12.09,
+     "end": 12.267
+    },
+    {
+     "w": "husband's",
+     "start": 12.278,
+     "end": 12.71
+    },
+    {
+     "w": "hand,",
+     "start": 12.738,
+     "end": 12.954
+    },
+    {
+     "w": "a",
+     "start": 13.072,
+     "end": 13.249
+    },
+    {
+     "w": "STRANGER'S,",
+     "start": 13.26,
+     "end": 13.705
+    },
+    {
+     "w": "or",
+     "start": 13.838,
+     "end": 14.028
+    },
+    {
+     "w": "none.",
+     "start": 14.04,
+     "end": 14.256
+    }
+   ]
+  },
+  {
+   "text": "Husband's hand: threat areas CALMED most. A stranger's: a little.",
+   "sec": "cd",
+   "start": 14.59,
+   "end": 18.34,
+   "words": [
+    {
+     "w": "Husband's",
+     "start": 14.59,
+     "end": 15.037
+    },
+    {
+     "w": "hand:",
+     "start": 15.066,
+     "end": 15.29
+    },
+    {
+     "w": "threat",
+     "start": 15.412,
+     "end": 15.663
+    },
+    {
+     "w": "areas",
+     "start": 15.679,
+     "end": 16.086
+    },
+    {
+     "w": "CALMED",
+     "start": 16.112,
+     "end": 16.532
+    },
+    {
+     "w": "most.",
+     "start": 16.559,
+     "end": 16.782
+    },
+    {
+     "w": "A",
+     "start": 16.905,
+     "end": 17.088
+    },
+    {
+     "w": "stranger's:",
+     "start": 17.1,
+     "end": 17.561
+    },
+    {
+     "w": "a",
+     "start": 17.698,
+     "end": 17.881
+    },
+    {
+     "w": "little.",
+     "start": 17.893,
+     "end": 18.313
+    }
+   ]
+  },
+  {
+   "text": "Calm is SOCIAL. Nobody's built to brace alone.",
+   "sec": "cd",
+   "start": 18.66,
+   "end": 21.52,
+   "words": [
+    {
+     "w": "Calm",
+     "start": 18.66,
+     "end": 18.889
+    },
+    {
+     "w": "is",
+     "start": 18.904,
+     "end": 19.105
+    },
+    {
+     "w": "SOCIAL.",
+     "start": 19.118,
+     "end": 19.549
+    },
+    {
+     "w": "Nobody's",
+     "start": 19.687,
+     "end": 20.305
+    },
+    {
+     "w": "built",
+     "start": 20.345,
+     "end": 20.588
+    },
+    {
+     "w": "to",
+     "start": 20.604,
+     "end": 20.805
+    },
+    {
+     "w": "brace",
+     "start": 20.818,
+     "end": 21.061
+    },
+    {
+     "w": "alone.",
+     "start": 21.077,
+     "end": 21.493
+    }
+   ]
+  },
+  {
+   "text": "So Ivy grabs Gus's hand. The WAITING was worse.",
+   "sec": "cd",
+   "start": 21.84,
+   "end": 24.83,
+   "words": [
+    {
+     "w": "So",
+     "start": 21.84,
+     "end": 22.065
+    },
+    {
+     "w": "Ivy",
+     "start": 22.08,
+     "end": 22.514
+    },
+    {
+     "w": "grabs",
+     "start": 22.542,
+     "end": 22.814
+    },
+    {
+     "w": "Gus's",
+     "start": 22.831,
+     "end": 23.087
+    },
+    {
+     "w": "hand.",
+     "start": 23.104,
+     "end": 23.36
+    },
+    {
+     "w": "The",
+     "start": 23.5,
+     "end": 23.741
+    },
+    {
+     "w": "WAITING",
+     "start": 23.756,
+     "end": 24.253
+    },
+    {
+     "w": "was",
+     "start": 24.285,
+     "end": 24.526
+    },
+    {
+     "w": "worse.",
+     "start": 24.541,
+     "end": 24.813
+    }
+   ]
+  },
+  {
+   "text": "Whose hand would you grab? Send this to the FRIEND who'd hold yours.",
+   "sec": "cd",
+   "start": 25.15,
+   "end": 28.41,
+   "words": [
+    {
+     "w": "Whose",
+     "start": 25.15,
+     "end": 25.39
+    },
+    {
+     "w": "hand",
+     "start": 25.406,
+     "end": 25.633
+    },
+    {
+     "w": "would",
+     "start": 25.647,
+     "end": 25.888
+    },
+    {
+     "w": "you",
+     "start": 25.903,
+     "end": 26.116
+    },
+    {
+     "w": "grab?",
+     "start": 26.129,
+     "end": 26.356
+    },
+    {
+     "w": "Send",
+     "start": 26.48,
+     "end": 26.707
+    },
+    {
+     "w": "this",
+     "start": 26.722,
+     "end": 26.948
+    },
+    {
+     "w": "to",
+     "start": 26.963,
+     "end": 27.162
+    },
+    {
+     "w": "the",
+     "start": 27.175,
+     "end": 27.388
+    },
+    {
+     "w": "FRIEND",
+     "start": 27.401,
+     "end": 27.656
+    },
+    {
+     "w": "who'd",
+     "start": 27.672,
+     "end": 27.898
+    },
+    {
+     "w": "hold",
+     "start": 27.913,
+     "end": 28.14
+    },
+    {
+     "w": "yours.",
+     "start": 28.154,
+     "end": 28.395
+    }
+   ]
+  }
+ ]
+}

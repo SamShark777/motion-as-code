@@ -1,0 +1,496 @@
+{
+ "lines": [
+  {
+   "text": "Otto talked the whole LUNCH. He thinks it went great.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 2.82,
+   "words": [
+    {
+     "w": "Otto",
+     "start": 0.15,
+     "end": 0.493
+    },
+    {
+     "w": "talked",
+     "start": 0.515,
+     "end": 0.882
+    },
+    {
+     "w": "the",
+     "start": 0.906,
+     "end": 1.089
+    },
+    {
+     "w": "whole",
+     "start": 1.101,
+     "end": 1.456
+    },
+    {
+     "w": "LUNCH.",
+     "start": 1.479,
+     "end": 1.686
+    },
+    {
+     "w": "He",
+     "start": 1.794,
+     "end": 1.965
+    },
+    {
+     "w": "thinks",
+     "start": 1.976,
+     "end": 2.195
+    },
+    {
+     "w": "it",
+     "start": 2.209,
+     "end": 2.381
+    },
+    {
+     "w": "went",
+     "start": 2.392,
+     "end": 2.587
+    },
+    {
+     "w": "great.",
+     "start": 2.6,
+     "end": 2.807
+    }
+   ]
+  },
+  {
+   "text": "You'd do the same. Good stories make people like you, RIGHT?",
+   "sec": "cd",
+   "start": 3.14,
+   "end": 6.31,
+   "words": [
+    {
+     "w": "You'd",
+     "start": 3.14,
+     "end": 3.36
+    },
+    {
+     "w": "do",
+     "start": 3.374,
+     "end": 3.567
+    },
+    {
+     "w": "the",
+     "start": 3.58,
+     "end": 3.786
+    },
+    {
+     "w": "same.",
+     "start": 3.8,
+     "end": 4.02
+    },
+    {
+     "w": "Good",
+     "start": 4.14,
+     "end": 4.36
+    },
+    {
+     "w": "stories",
+     "start": 4.374,
+     "end": 4.801
+    },
+    {
+     "w": "make",
+     "start": 4.828,
+     "end": 5.048
+    },
+    {
+     "w": "people",
+     "start": 5.062,
+     "end": 5.475
+    },
+    {
+     "w": "like",
+     "start": 5.502,
+     "end": 5.722
+    },
+    {
+     "w": "you,",
+     "start": 5.736,
+     "end": 5.942
+    },
+    {
+     "w": "RIGHT?",
+     "start": 6.062,
+     "end": 6.295
+    }
+   ]
+  },
+  {
+   "text": "Wrong. Being interesting isn't the TRICK.",
+   "sec": "cd",
+   "start": 6.63,
+   "end": 8.6,
+   "words": [
+    {
+     "w": "Wrong.",
+     "start": 6.63,
+     "end": 6.842
+    },
+    {
+     "w": "Being",
+     "start": 6.952,
+     "end": 7.164
+    },
+    {
+     "w": "interesting",
+     "start": 7.177,
+     "end": 7.916
+    },
+    {
+     "w": "isn't",
+     "start": 7.963,
+     "end": 8.162
+    },
+    {
+     "w": "the",
+     "start": 8.175,
+     "end": 8.363
+    },
+    {
+     "w": "TRICK.",
+     "start": 8.375,
+     "end": 8.586
+    }
+   ]
+  },
+  {
+   "text": "One: you plan your next LINE while they talk.",
+   "sec": "cd",
+   "start": 8.92,
+   "end": 11.01,
+   "words": [
+    {
+     "w": "One:",
+     "start": 8.92,
+     "end": 9.226
+    },
+    {
+     "w": "you",
+     "start": 9.332,
+     "end": 9.501
+    },
+    {
+     "w": "plan",
+     "start": 9.512,
+     "end": 9.692
+    },
+    {
+     "w": "your",
+     "start": 9.704,
+     "end": 9.884
+    },
+    {
+     "w": "next",
+     "start": 9.895,
+     "end": 10.075
+    },
+    {
+     "w": "LINE",
+     "start": 10.087,
+     "end": 10.267
+    },
+    {
+     "w": "while",
+     "start": 10.279,
+     "end": 10.606
+    },
+    {
+     "w": "they",
+     "start": 10.627,
+     "end": 10.807
+    },
+    {
+     "w": "talk.",
+     "start": 10.818,
+     "end": 10.999
+    }
+   ]
+  },
+  {
+   "text": "Two: 'Same! Once I\u2026' Their story becomes YOURS.",
+   "sec": "cd",
+   "start": 11.33,
+   "end": 14.18,
+   "words": [
+    {
+     "w": "Two:",
+     "start": 11.33,
+     "end": 11.553
+    },
+    {
+     "w": "'Same!",
+     "start": 11.681,
+     "end": 11.918
+    },
+    {
+     "w": "Once",
+     "start": 12.048,
+     "end": 12.285
+    },
+    {
+     "w": "I\u2026'",
+     "start": 12.3,
+     "end": 12.494
+    },
+    {
+     "w": "Their",
+     "start": 12.507,
+     "end": 12.758
+    },
+    {
+     "w": "story",
+     "start": 12.774,
+     "end": 13.205
+    },
+    {
+     "w": "becomes",
+     "start": 13.233,
+     "end": 13.872
+    },
+    {
+     "w": "YOURS.",
+     "start": 13.913,
+     "end": 14.164
+    }
+   ]
+  },
+  {
+   "text": "Three: silence feels like an EMERGENCY.",
+   "sec": "cd",
+   "start": 14.5,
+   "end": 16.79,
+   "words": [
+    {
+     "w": "Three:",
+     "start": 14.5,
+     "end": 14.729
+    },
+    {
+     "w": "silence",
+     "start": 14.848,
+     "end": 15.267
+    },
+    {
+     "w": "feels",
+     "start": 15.293,
+     "end": 15.522
+    },
+    {
+     "w": "like",
+     "start": 15.537,
+     "end": 15.753
+    },
+    {
+     "w": "an",
+     "start": 15.767,
+     "end": 15.957
+    },
+    {
+     "w": "EMERGENCY.",
+     "start": 15.969,
+     "end": 16.741
+    }
+   ]
+  },
+  {
+   "text": "Harvard researchers found people asking more FOLLOW-UP questions were liked more.",
+   "sec": "cd",
+   "start": 17.11,
+   "end": 21.78,
+   "words": [
+    {
+     "w": "Harvard",
+     "start": 17.11,
+     "end": 17.55
+    },
+    {
+     "w": "researchers",
+     "start": 17.578,
+     "end": 18.246
+    },
+    {
+     "w": "found",
+     "start": 18.288,
+     "end": 18.529
+    },
+    {
+     "w": "people",
+     "start": 18.545,
+     "end": 18.971
+    },
+    {
+     "w": "asking",
+     "start": 18.998,
+     "end": 19.425
+    },
+    {
+     "w": "more",
+     "start": 19.452,
+     "end": 19.679
+    },
+    {
+     "w": "FOLLOW-UP",
+     "start": 19.694,
+     "end": 20.32
+    },
+    {
+     "w": "questions",
+     "start": 20.36,
+     "end": 20.828
+    },
+    {
+     "w": "were",
+     "start": 20.858,
+     "end": 21.085
+    },
+    {
+     "w": "liked",
+     "start": 21.099,
+     "end": 21.512
+    },
+    {
+     "w": "more.",
+     "start": 21.538,
+     "end": 21.766
+    }
+   ]
+  },
+  {
+   "text": "Next lunch, Otto asks: 'Then what happened?' Lila STAYS.",
+   "sec": "cd",
+   "start": 22.1,
+   "end": 25.35,
+   "words": [
+    {
+     "w": "Next",
+     "start": 22.1,
+     "end": 22.33
+    },
+    {
+     "w": "lunch,",
+     "start": 22.344,
+     "end": 22.588
+    },
+    {
+     "w": "Otto",
+     "start": 22.714,
+     "end": 23.118
+    },
+    {
+     "w": "asks:",
+     "start": 23.144,
+     "end": 23.373
+    },
+    {
+     "w": "'Then",
+     "start": 23.499,
+     "end": 23.729
+    },
+    {
+     "w": "what",
+     "start": 23.744,
+     "end": 23.973
+    },
+    {
+     "w": "happened?'",
+     "start": 23.988,
+     "end": 24.621
+    },
+    {
+     "w": "Lila",
+     "start": 24.662,
+     "end": 25.065
+    },
+    {
+     "w": "STAYS.",
+     "start": 25.091,
+     "end": 25.334
+    }
+   ]
+  },
+  {
+   "text": "How many did you CHECK? Send this to the friend who checks all three.",
+   "sec": "cd",
+   "start": 25.67,
+   "end": 29.0,
+   "words": [
+    {
+     "w": "How",
+     "start": 25.67,
+     "end": 25.865
+    },
+    {
+     "w": "many",
+     "start": 25.877,
+     "end": 26.242
+    },
+    {
+     "w": "did",
+     "start": 26.265,
+     "end": 26.46
+    },
+    {
+     "w": "you",
+     "start": 26.472,
+     "end": 26.667
+    },
+    {
+     "w": "CHECK?",
+     "start": 26.68,
+     "end": 26.9
+    },
+    {
+     "w": "Send",
+     "start": 27.014,
+     "end": 27.221
+    },
+    {
+     "w": "this",
+     "start": 27.235,
+     "end": 27.442
+    },
+    {
+     "w": "to",
+     "start": 27.455,
+     "end": 27.638
+    },
+    {
+     "w": "the",
+     "start": 27.649,
+     "end": 27.844
+    },
+    {
+     "w": "friend",
+     "start": 27.857,
+     "end": 28.089
+    },
+    {
+     "w": "who",
+     "start": 28.104,
+     "end": 28.299
+    },
+    {
+     "w": "checks",
+     "start": 28.311,
+     "end": 28.544
+    },
+    {
+     "w": "all",
+     "start": 28.559,
+     "end": 28.754
+    },
+    {
+     "w": "three.",
+     "start": 28.766,
+     "end": 28.986
+    }
+   ]
+  }
+ ]
+}
