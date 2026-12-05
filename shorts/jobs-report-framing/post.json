@@ -1,0 +1,17 @@
+{
+ "no": 276,
+ "slug": "jobs-report-framing",
+ "date": "2026-12-05",
+ "slot": "09:00",
+ "due": "2026-12-05T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-05/jobs-report-framing.mp4",
+ "buffer": {
+  "youtube": "6b1414a413cbf22499f1815d",
+  "instagram": "6b1414a4ad82c0e4501e0810",
+  "tiktok": "6b1414a52a341611cd5f65fb"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 34.2
+}
