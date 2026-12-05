@@ -1,0 +1,162 @@
+{
+ "slug": "jobs-report-framing",
+ "masthead": "SAT · DEC 5",
+ "music": "356a2c0cb1.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just read \"six thousand jobs lost\" and your stomach dropped.",
+   "board": {
+    "headline": "6,000 JOBS\nLOST",
+    "chips": [
+     {
+      "text": "NOVEMBER JOBS REPORT",
+      "color": "paper",
+      "at": 0.5
+     }
+    ],
+    "stamp": {
+     "text": "GULP",
+     "at": 2.2
+    }
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Payrolls fell about 6,000. But unemployment dipped to 4%.",
+   "say": "Payrolls fell about six thousand. But unemployment dipped to four percent.",
+   "board": {
+    "card": {
+     "title": "BLS · DEC 4",
+     "body": "Payrolls -6,000. Unemployment 4.1% → 4.0%."
+    },
+    "chips": [
+     {
+      "text": "PAYROLLS ▼ ~6K",
+      "color": "red",
+      "at": 0.5
+     },
+     {
+      "text": "FORECAST: ~80K+",
+      "color": "paper",
+      "at": 1.5
+     },
+     {
+      "text": "UNEMPLOYMENT ▼ 4.0%",
+      "color": "teal",
+      "at": 2.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So we're crashing. Hide the wallet!",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "CRASH?!",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "HIDE THE WALLET",
+      "color": "mus",
+      "at": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's the framing effect. Tversky and Kahneman, 1981: same facts, different words, different choices.",
+   "say": "That's the framing effect. Tversky and Kahneman, nineteen eighty-one: same facts, different words, different choices.",
+   "brow": "up",
+   "board": {
+    "big": {
+     "text": "THE FRAMING EFFECT",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "TVERSKY & KAHNEMAN · 1981",
+      "color": "mus",
+      "at": 1.6
+     },
+     {
+      "text": "SAME FACTS",
+      "color": "paper",
+      "at": 4.0
+     },
+     {
+      "text": "DIFFERENT CHOICES",
+      "color": "red",
+      "at": 5.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "\"Jobs lost\" feels like a cliff. \"Unemployment down\" feels like a win.",
+   "board": {
+    "headline": "SAME REPORT.\nTWO FRAMES.",
+    "chips": [
+     {
+      "text": "\"JOBS LOST\" = CLIFF",
+      "color": "red",
+      "at": 0.3
+     },
+     {
+      "text": "\"UNEMPLOYMENT DOWN\" = WIN",
+      "color": "teal",
+      "at": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Wait. It's the same report?",
+   "board": {
+    "big": {
+     "text": "SAME REPORT?",
+     "color": "mus"
+    },
+    "scrawl": {
+     "text": "? ? ?",
+     "at": 0.6
+    }
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Same numbers. Your gut reads the headline first.",
+   "board": {
+    "bar": {
+     "label": "THE ACTUAL DATA",
+     "sub": "your gut: READ THE HEADLINE",
+     "fill": 0.3
+    },
+    "chips": [
+     {
+      "text": "READ PAST THE HEADLINE",
+      "color": "mus",
+      "at": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Which headline grabbed you? Jobs lost, or jobless rate down?",
+   "board": {
+    "vote": [
+     "JOBS LOST",
+     "JOBLESS ↓",
+     "BOTH?"
+    ]
+   }
+  }
+ ]
+}

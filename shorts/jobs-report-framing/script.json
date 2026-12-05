@@ -1,0 +1,30 @@
+{
+ "slug": "jobs-report-framing",
+ "no": 276,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "note": "Daily news Short 2026-12-05. Facts confirmed by BLS Employment Situation Nov 2026 (released Dec 4) and Deseret News Dec 4: nonfarm payrolls -6,000; unemployment 4.0% (Oct 4.1%); Sep/Oct revised down 78k combined. Consensus ~80k (Unusual Whales) / 86k (Dow Jones via Deseret) -> shown as '~80K+'. Nothing alleged; all figures official. Framing effect: Tversky & Kahneman 1981, Science 211:453-458 (verified PubMed 7455683). Neutral, no political side taken.",
+ "post": {
+  "title": "6,000 Jobs Lost. Unemployment Fell. Your Brain Picked One. #shorts",
+  "description": "The November jobs report (BLS, Dec 4, 2026) showed U.S. payrolls essentially flat at -6,000, far below forecasts of roughly 80,000+ new jobs, while the unemployment rate dipped from 4.1% to 4.0%. Same report, two very different headlines. Gus and Nell talk about the framing effect: the same facts, worded differently, lead to different choices (Tversky & Kahneman, 1981, Science). Which headline grabbed you: jobs lost, or jobless rate down? Comment below. Sources: U.S. Bureau of Labor Statistics, Employment Situation (Dec 4, 2026); Deseret News (Dec 4, 2026). Music: \"Look Busy\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #jobsreport #economy #framingeffect #shorts",
+  "tags": [
+   "jobs report",
+   "unemployment",
+   "framing effect",
+   "Kahneman",
+   "psychology",
+   "news",
+   "economy"
+  ]
+ }
+}
