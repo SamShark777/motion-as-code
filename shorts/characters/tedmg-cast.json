@@ -27,7 +27,8 @@
     "ep 11 (dev-five-text-signs): reads Dev's 'nice job, genius' as an insult ('is he mad at me?'), laughs once the laugh-face arrives",
     "ep 12 (milo-dont-open, with Nia + Theo): Theo's box says DON'T OPEN, Milo says 'don't care' then stares for ten minutes; reactance (Brehm 1966; Pennebaker & Sanders 1976: stricter no-graffiti signs drew more graffiti); Nia opens it: Theo's socks, Milo stops caring",
     "ep 13 (milo-weather-talk, with Nia): third weather chat at a party, too scared to ask anything real ('they'll think I'm weird'); deep talk with strangers (Kardas, Kumar & Epley 2021: 12 experiments, 1,800+ people, deep talks less awkward and more connecting than expected); asks 'what are you proud of?' and they talk till the music stops",
-    "ep 14 (theo-midnight-photos, Theo leads): peeks in at midnight; stand-in for the viewer, lonely at night until his old photos fly in as backup; grins in the doorway when Theo's student replies"
+    "ep 14 (theo-midnight-photos, Theo leads): peeks in at midnight; stand-in for the viewer, lonely at night until his old photos fly in as backup; grins in the doorway when Theo's student replies",
+    "ep 15 (dev-four-seconds, Dev leads): the silent friend at lunch; snorts, then laughs too hard to breathe; 'SO ANYWAY—'"
    ]
   },
   "nia": {
@@ -55,7 +56,8 @@
     "ep 12 (milo-dont-open): opens Theo's forbidden box for Milo: socks",
     "ep 13 (dev-new-watch): drags Dev to a gig",
     "ep 14 (milo-weather-talk): dares Milo at the party: 'Ask something real.'",
-    "ep 15 (june-ask-advice): June finally asks her; grins 'Good question.' — being asked feels like a compliment"
+    "ep 15 (june-ask-advice): June finally asks her; grins 'Good question.' — being asked feels like a compliment",
+    "ep 16 (rosa-worry-slot): squints at Rosa's worry box, 'dodging?'; peeks in at 5:30 grinning"
    ]
   },
   "theo": {
@@ -105,7 +107,8 @@
     "ep 6 (rosa-parking-ticket, with Nia): parks on the yellow line sure she won't get a ticket; optimism bias (Weinstein 1980); gets the ticket and shrugs",
     "ep 7 (rosa-perfect-birthday, with Nia): her birthday HAS to be the happiest night ever, so she keeps checking 'happy yet?'; valuing happiness backfires (Mauss et al. 2011); laughs for real when Nia drops the cake",
     "ep 8 (rosa-mirror-photo, with June): hates her face in the group photo ('delete it, I look wrong'); mirror image vs true image, mere exposure (Mita, Dermer & Knight 1977); June: 'that's just your face', Rosa keeps it",
-    "ep 9 (rosa-yellow-pages, with Theo; signs-list): exam Friday, highlighted the whole book; '5 signs you study the way that feels good'; generation effect (Slamecka & Graf 1978); Theo covers her notes, 'now tell me', she remembers"
+    "ep 9 (rosa-yellow-pages, with Theo; signs-list): exam Friday, highlighted the whole book; '5 signs you study the way that feels good'; generation effect (Slamecka & Graf 1978); Theo covers her notes, 'now tell me', she remembers",
+    "ep 10 (rosa-worry-slot, with Nia; pattern: test): at her desk at 3 PM worrying about Friday, again; worry postponement (Borkovec, Wilkinson, Folensbee & Lerman 1983: 4 weeks of saving worry for one set time and place cut daily worry vs no plan); books 5:30, by then Friday feels tiny"
    ]
   },
   "dev": {
@@ -129,7 +132,8 @@
     "ep 8 (dev-concert-ticket, with Nia): paid for concert tickets, sick in the rain, nearly goes anyway; sunk cost effect (Arkes & Blumer 1985); stays home with soup",
     "ep 9 (dev-five-text-signs, with Milo; signs-list): texts Milo 'nice job, genius' as a joke; '5 signs your texts sound meaner than you think'; egocentrism over email (Kruger et al. 2005: 78% guessed vs 56%); adds a laugh-face",
     "ep 10 (dev-zipper-explain, with Theo): 'easy, I know exactly how a zipper works', goes blank when asked to explain; illusion of explanatory depth (Rozenblit & Keil 2002); laughs: 'I know how to USE one'",
-    "ep 11 (dev-new-watch, with Nia): buys a smart watch, 'this'll make me happy for years', by week three it's just a watch; experiential vs material purchases (Van Boven & Gilovich 2003: most of 12,000+ surveyed Americans named an experience as their happier buy); Nia drags him to a gig he still talks about"
+    "ep 11 (dev-new-watch, with Nia): buys a smart watch, 'this'll make me happy for years', by week three it's just a watch; experiential vs material purchases (Van Boven & Gilovich 2003: most of 12,000+ surveyed Americans named an experience as their happier buy); Nia drags him to a gig he still talks about",
+    "ep 12 (dev-four-seconds, with Milo): tells his best joke at lunch, then four seconds of silence; brief silences feel like rejection (Koudenburg, Postmes & Gordijn 2011: one 4-second pause in a 6-min chat made viewers feel more rejected, without noticing it); Milo was laughing too hard to breathe"
    ]
   },
   "june": {

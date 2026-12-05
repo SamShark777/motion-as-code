@@ -1,0 +1,320 @@
+{
+ "slug": "ivy-ok-period",
+ "no": 245,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Ivy",
+ "episode": 8,
+ "cast": [
+  "ivy",
+  "gus"
+ ],
+ "title": [
+  "ok.",
+  "Full Stop"
+ ],
+ "credit": "Gunraj, Drumm-Hewitt, Dashow, Upadhyay & Klin · 2016",
+ "handle": "@aroundthestrangeai",
+ "hud": {
+  "clock_label": "STARING AT 'OK.' FOR",
+  "count_label": "REREADS",
+  "count_total": 5,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "post": {
+  "title": "They Replied 'ok.' With a Full Stop. Are They Mad? #shorts",
+  "description": "A or B: are you overthinking it, or does that full stop really feel colder? Tell me in the comments.\nSend this to the friend who full-stops every text.\n\nYou ask Gus about pizza and get back 'ok.' with a full stop. Normally we'd tell you you're overthinking. Not this time. Researchers at Binghamton University showed 126 students short exchanges ending in a one-word reply like 'Okay', 'Sure', 'Yeah' or 'Yup'. As text messages, replies ending in a period were rated less sincere than the same replies without one. In handwritten notes there was no such difference. In texting, punctuation carries tone. It doesn't tell you what Gus meant, though.\n\nStudy: Gunraj, Drumm-Hewitt, Dashow, Upadhyay & Klin (2016), 'Texting insincerely: The role of the period in text messaging', Computers in Human Behavior 55, 1067-1075.\n\n#psychology #texting #overthinking #communication #shorts",
+  "tags": [
+   "texting",
+   "overthinking",
+   "full stop",
+   "period in texts",
+   "psychology",
+   "communication",
+   "texting tips",
+   "psychology facts",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "thumb_text": "Why 'ok.' Feels Cold",
+ "thumb_emph": "ok.",
+ "thumb_mood": "worried",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "You text Gus about pizza and get back 'ok.' with a full stop",
+  "lean": "pain",
+  "snapback": "We'd usually say A. Not THIS time."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who full-stops every text.",
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "XIOText",
+   "chunks": [
+    [
+     "You text Gus:"
+    ],
+    [
+     "'Pizza tonight?'"
+    ],
+    [
+     "He replies:"
+    ],
+    [
+     "'ok.'"
+    ],
+    [
+     "Full STOP.",
+     {
+      "emph": "STOP"
+     }
+    ]
+   ],
+   "text": "You text Gus: 'Pizza tonight?' He replies: 'ok.' Full STOP.",
+   "say": "You text Gus: 'Pizza tonight?' He replies: 'okay.' Full STOP.",
+   "tone": "casual, then deflated",
+   "hud": {
+    "title": "MINUTE 1",
+    "clock": 60,
+    "count": 1
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "XIOPick",
+   "chunks": [
+    [
+     "Pause and pick."
+    ],
+    [
+     "A: you're"
+    ],
+    [
+     "overthinking."
+    ],
+    [
+     "B: that dot"
+    ],
+    [
+     "is COLDER.",
+     {
+      "emph": "COLDER"
+     }
+    ]
+   ],
+   "text": "Pause and pick. A: you're overthinking. B: that dot is COLDER.",
+   "tone": "curious, playfully",
+   "hud": {
+    "title": "PAUSE & PICK",
+    "count": 2
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Twist",
+   "art": "XIOTwist",
+   "chunks": [
+    [
+     "We'd usually"
+    ],
+    [
+     "say A."
+    ],
+    [
+     "Not THIS time.",
+     {
+      "emph": "THIS"
+     }
+    ]
+   ],
+   "text": "We'd usually say A. Not THIS time.",
+   "tone": "whispers, then firm",
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ],
+   "hud": {
+    "title": "THE TWIST",
+    "count": 3
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "XIOStudy",
+   "chunks": [
+    [
+     "Researchers showed"
+    ],
+    [
+     "126 students"
+    ],
+    [
+     "one-word REPLIES.",
+     {
+      "emph": "REPLIES"
+     }
+    ]
+   ],
+   "text": "Researchers showed 126 students one-word REPLIES.",
+   "say": "Researchers showed one hundred twenty-six students one-word REPLIES.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "XIOSincere",
+   "chunks": [
+    [
+     "'Okay.' 'Sure.'"
+    ],
+    [
+     "With a"
+    ],
+    [
+     "full stop,"
+    ],
+    [
+     "they read"
+    ],
+    [
+     "less SINCERE.",
+     {
+      "emph": "SINCERE"
+     }
+    ]
+   ],
+   "text": "'Okay.' 'Sure.' With a full stop, they read less SINCERE.",
+   "tone": "dry, matter-of-fact",
+   "hud": {
+    "title": "THE RESULT",
+    "count": 4
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Paper",
+   "art": "XIOPaper",
+   "chunks": [
+    [
+     "Same replies"
+    ],
+    [
+     "on paper?"
+    ],
+    [
+     "No DIFFERENCE.",
+     {
+      "emph": "DIFFERENCE"
+     }
+    ]
+   ],
+   "text": "Same replies on paper? No DIFFERENCE.",
+   "tone": "surprised",
+   "hud": {
+    "title": "ON PAPER"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "XIOTone",
+   "chunks": [
+    [
+     "In texts,"
+    ],
+    [
+     "a dot"
+    ],
+    [
+     "isn't grammar."
+    ],
+    [
+     "It's TONE.",
+     {
+      "emph": "TONE"
+     }
+    ]
+   ],
+   "text": "In texts, a dot isn't grammar. It's TONE.",
+   "tone": "confident, warm",
+   "hud": {
+    "title": "THE TRUTH"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "XIOBread",
+   "chunks": [
+    [
+     "Then Gus adds:"
+    ],
+    [
+     "'bring garlic bread!!'"
+    ],
+    [
+     "Same Gus."
+    ],
+    [
+     "Different DOTS.",
+     {
+      "emph": "DOTS"
+     }
+    ]
+   ],
+   "text": "Then Gus adds: 'bring garlic bread!!' Same Gus. Different DOTS.",
+   "tone": "amused, relieved",
+   "hud": {
+    "title": "MINUTE 6",
+    "clock": 360,
+    "run": true,
+    "count": 5
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "XIOShare",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who full-stops"
+    ],
+    [
+     "every TEXT.",
+     {
+      "emph": "TEXT"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who full-stops every TEXT.",
+   "tone": "warmly, mischievously",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ]
+}

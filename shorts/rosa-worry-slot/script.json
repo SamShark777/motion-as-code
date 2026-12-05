@@ -1,0 +1,274 @@
+{
+ "slug": "rosa-worry-slot",
+ "no": 242,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Rosa",
+ "episode": 10,
+ "cast": [
+  "rosa",
+  "nia"
+ ],
+ "title": [
+  "Worry",
+  "Later"
+ ],
+ "credit": "Borkovec, Wilkinson, Folensbee & Lerman · 1983",
+ "handle": "@aroundthestrangeai",
+ "post": {
+  "title": "Your Brain Wants to Worry Right Now. Tell It: 5:30. #shorts",
+  "description": "A or B: fight the worry now, or book it for later? Tell me in the comments.\nSend this to the friend who worries all day.\n\nRosa is worrying about Friday at her desk, again. Fighting the worry feels like the responsible move. But in 1983 Tom Borkovec's team gave self-labelled worriers one rule for four weeks: save your worrying for one set time and place each day. Their daily worry went down compared with worriers who got no plan. It's called worry postponement (stimulus control), and it's still used in therapy for worry today.\n\nStudy: Borkovec, Wilkinson, Folensbee & Lerman (1983), 'Stimulus control applications to the treatment of worry', Behaviour Research and Therapy 21(3), 247-251.\n\n#psychology #overthinking #worry #anxiety #shorts",
+  "tags": [
+   "worry",
+   "overthinking",
+   "psychology",
+   "worry time",
+   "worry postponement",
+   "anxiety tips",
+   "psychology facts",
+   "mental health tips",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "thumb_text": "Book Your Worry For 5:30",
+ "thumb_emph": "5:30",
+ "thumb_mood": "worried",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Rosa at her desk worrying about Friday, again",
+  "lean": "pain",
+  "snapback": "B sounds like dodging. It's the FIX."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who worries all day.",
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "RWDesk",
+   "chunks": [
+    [
+     "Rosa's at"
+    ],
+    [
+     "her desk,"
+    ],
+    [
+     "WORRYING about",
+     {
+      "emph": "WORRYING"
+     }
+    ],
+    [
+     "Friday."
+    ],
+    [
+     "Again."
+    ]
+   ],
+   "text": "Rosa's at her desk, WORRYING about Friday. Again.",
+   "tone": "softly, a little anxious",
+   "cam": [
+    540,
+    800,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "RWPick",
+   "chunks": [
+    [
+     "You too?"
+    ],
+    [
+     "Pause and pick:"
+    ],
+    [
+     "A, fight it"
+    ],
+    [
+     "now."
+    ],
+    [
+     "B, book it"
+    ],
+    [
+     "for LATER.",
+     {
+      "emph": "LATER"
+     }
+    ]
+   ],
+   "text": "You too? Pause and pick: A, fight it now. B, book it for LATER.",
+   "tone": "curious, playfully"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "RWFix",
+   "chunks": [
+    [
+     "B sounds"
+    ],
+    [
+     "like dodging."
+    ],
+    [
+     "It's the FIX.",
+     {
+      "emph": "FIX"
+     }
+    ]
+   ],
+   "text": "B sounds like dodging. It's the FIX.",
+   "tone": "whispers, then confident",
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "RWStudy",
+   "chunks": [
+    [
+     "In 1983,"
+    ],
+    [
+     "Borkovec's team"
+    ],
+    [
+     "told worriers:"
+    ],
+    [
+     "only worry"
+    ],
+    [
+     "at one"
+    ],
+    [
+     "set TIME.",
+     {
+      "emph": "TIME"
+     }
+    ]
+   ],
+   "text": "In 1983, Borkovec's team told worriers: only worry at one set TIME.",
+   "say": "In nineteen eighty-three, Borkovec's team told worriers: only worry at one set TIME.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd",
+   "scene": "Rule",
+   "art": "RWWait",
+   "chunks": [
+    [
+     "A worry"
+    ],
+    [
+     "at noon?"
+    ],
+    [
+     "Not now."
+    ],
+    [
+     "It WAITS.",
+     {
+      "emph": "WAITS"
+     }
+    ]
+   ],
+   "text": "A worry at noon? Not now. It WAITS.",
+   "tone": "firm, a little playful"
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "RWResult",
+   "chunks": [
+    [
+     "Four weeks in,"
+    ],
+    [
+     "they worried"
+    ],
+    [
+     "less each DAY",
+     {
+      "emph": "DAY"
+     }
+    ],
+    [
+     "than people"
+    ],
+    [
+     "with no plan."
+    ]
+   ],
+   "text": "Four weeks in, they worried less each DAY than people with no plan.",
+   "tone": "matter-of-fact, impressed"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "RWSlot",
+   "chunks": [
+    [
+     "Rosa booked"
+    ],
+    [
+     "5:30."
+    ],
+    [
+     "By then,"
+    ],
+    [
+     "Friday felt TINY.",
+     {
+      "emph": "TINY"
+     }
+    ]
+   ],
+   "text": "Rosa booked 5:30. By then, Friday felt TINY.",
+   "say": "Rosa booked five thirty. By then, Friday felt TINY.",
+   "tone": "warmly, smiling"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "RWEnd",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who worries"
+    ],
+    [
+     "ALL day.",
+     {
+      "emph": "ALL"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who worries ALL day.",
+   "tone": "warmly, mischievously"
+  }
+ ]
+}

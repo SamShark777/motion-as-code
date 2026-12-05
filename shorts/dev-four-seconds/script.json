@@ -1,0 +1,276 @@
+{
+ "slug": "dev-four-seconds",
+ "no": 244,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Dev",
+ "episode": 12,
+ "cast": [
+  "dev",
+  "milo"
+ ],
+ "title": [
+  "Four",
+  "Seconds"
+ ],
+ "credit": "Koudenburg, Postmes & Gordijn · 2011",
+ "handle": "@aroundthestrangeai",
+ "post": {
+  "title": "Four Seconds of Silence and Your Brain Screams: They Hate Me #shorts",
+  "description": "Ever counted the seconds after your joke? Tell me in the comments.\nSend this to the friend who fills every silence.\n\nDev tells his best joke at lunch. Then: nothing. Four seconds sounds like nothing, but your brain hears rejection. Researchers at the University of Groningen had people watch a six-minute conversation that contained one brief, four-second silence. Viewers felt more rejected and left out, and less self-assured, than people who watched the same chat flow without it, even though they didn't notice the silence itself. In a second study, people who imagined a conversation with a silence felt more anxious and more rejected.\n\nStudy: Koudenburg, Postmes & Gordijn (2011), 'Disrupting the flow: How brief silences in group conversations affect social needs', Journal of Experimental Social Psychology 47(2), 512-515.\n\n#psychology #overthinking #socialanxiety #awkwardsilence #shorts",
+  "tags": [
+   "awkward silence",
+   "overthinking",
+   "social anxiety",
+   "psychology",
+   "rejection",
+   "conversation tips",
+   "psychology facts",
+   "belonging",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "thumb_text": "4 Seconds Of Silence",
+ "thumb_emph": "4 Seconds",
+ "thumb_mood": "worried",
+ "music_vibe": "playful",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Dev tells his best joke at lunch, then silence",
+  "lean": "pain",
+  "snapback": "Four seconds sounds like nothing. Your brain hears REJECTION."
+ },
+ "relate": "barnum",
+ "question": "Ever counted the seconds?",
+ "share": "Send this to the friend who fills every silence.",
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "DSJoke",
+   "chunks": [
+    [
+     "Dev tells"
+    ],
+    [
+     "his best"
+    ],
+    [
+     "JOKE at lunch.",
+     {
+      "emph": "JOKE"
+     }
+    ],
+    [
+     "Then..."
+    ],
+    [
+     "nothing."
+    ]
+   ],
+   "text": "Dev tells his best JOKE at lunch. Then... nothing.",
+   "tone": "playful, then flat",
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Count",
+   "art": "DSCount",
+   "chunks": [
+    [
+     "You know"
+    ],
+    [
+     "this silence."
+    ],
+    [
+     "One,"
+    ],
+    [
+     "two,"
+    ],
+    [
+     "three,"
+    ],
+    [
+     "FOUR seconds.",
+     {
+      "emph": "FOUR"
+     }
+    ]
+   ],
+   "text": "You know this silence. One, two, three, FOUR seconds.",
+   "tone": "slow, tense, counting"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "DSAlarm",
+   "chunks": [
+    [
+     "Four seconds"
+    ],
+    [
+     "sounds like nothing."
+    ],
+    [
+     "Your brain"
+    ],
+    [
+     "hears REJECTION.",
+     {
+      "emph": "REJECTION"
+     }
+    ]
+   ],
+   "text": "Four seconds sounds like nothing. Your brain hears REJECTION.",
+   "tone": "whispers, then dramatic",
+   "cam": [
+    540,
+    760,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "DSStudy",
+   "chunks": [
+    [
+     "In 2011,"
+    ],
+    [
+     "Groningen researchers"
+    ],
+    [
+     "showed people"
+    ],
+    [
+     "a chat"
+    ],
+    [
+     "with one"
+    ],
+    [
+     "four-second PAUSE.",
+     {
+      "emph": "PAUSE"
+     }
+    ]
+   ],
+   "text": "In 2011, Groningen researchers showed people a chat with one four-second PAUSE.",
+   "say": "In twenty eleven, Groningen researchers showed people a chat with one four-second PAUSE.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd",
+   "scene": "Felt",
+   "art": "DSFelt",
+   "chunks": [
+    [
+     "Just watching it,"
+    ],
+    [
+     "people felt"
+    ],
+    [
+     "more REJECTED",
+     {
+      "emph": "REJECTED"
+     }
+    ],
+    [
+     "and left out."
+    ]
+   ],
+   "text": "Just watching it, people felt more REJECTED and left out.",
+   "tone": "surprised"
+  },
+  {
+   "sec": "cd",
+   "scene": "Unaware",
+   "art": "DSUnaware",
+   "chunks": [
+    [
+     "They didn't"
+    ],
+    [
+     "even notice"
+    ],
+    [
+     "the PAUSE.",
+     {
+      "emph": "PAUSE"
+     }
+    ]
+   ],
+   "text": "They didn't even notice the PAUSE.",
+   "tone": "amazed, quietly"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "DSLaugh",
+   "chunks": [
+    [
+     "Then Milo"
+    ],
+    [
+     "snorted."
+    ],
+    [
+     "He was laughing"
+    ],
+    [
+     "too hard"
+    ],
+    [
+     "to BREATHE.",
+     {
+      "emph": "BREATHE"
+     }
+    ]
+   ],
+   "text": "Then Milo snorted. He was laughing too hard to BREATHE.",
+   "tone": "laughing, warmly"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "DSEnd",
+   "chunks": [
+    [
+     "Ever counted"
+    ],
+    [
+     "the seconds?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who fills"
+    ],
+    [
+     "every SILENCE.",
+     {
+      "emph": "SILENCE"
+     }
+    ]
+   ],
+   "text": "Ever counted the seconds? Send this to the friend who fills every SILENCE.",
+   "tone": "warmly, mischievously"
+  }
+ ]
+}

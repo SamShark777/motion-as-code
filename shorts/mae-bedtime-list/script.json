@@ -1,0 +1,288 @@
+{
+ "slug": "mae-bedtime-list",
+ "no": 243,
+ "format": "retro",
+ "look": "retro",
+ "series": "Mae",
+ "episode": 16,
+ "cast": [
+  "mae",
+  "doubt"
+ ],
+ "title": [
+  "Bedtime",
+  "List"
+ ],
+ "credit": "Scullin, Krueger, Ballard, Pruett & Bliwise · 2018",
+ "handle": "@aroundthestrangeai",
+ "post": {
+  "title": "Brain Won't Shut Up at Bedtime? Give It a List. #shorts",
+  "description": "Same? Tell me in the comments: what's the first thing your brain reads out at night?\nSend this to the friend who plans tomorrow at midnight.\n\nLights out, and Mae's brain starts reading tomorrow out loud. The fix isn't emptying your head. In a sleep-lab study, 57 young adults spent five minutes before bed writing either what they'd already done or a to-do list for the next few days. The to-do group fell asleep about nine minutes faster (around 16 vs 25 minutes, measured with polysomnography), and the more specific their list, the faster they fell asleep.\n\nStudy: Scullin, Krueger, Ballard, Pruett & Bliwise (2018), 'The effects of bedtime writing on difficulty falling asleep: A polysomnographic study comparing to-do lists and completed activity lists', Journal of Experimental Psychology: General 147(1), 139-146 (Baylor University).\n\n#psychology #sleep #overthinking #todolist #shorts",
+  "tags": [
+   "sleep",
+   "can't sleep",
+   "overthinking",
+   "to-do list",
+   "psychology",
+   "sleep tips",
+   "bedtime routine",
+   "psychology facts",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "thumb_text": "Write This Before Bed",
+ "thumb_emph": "Before Bed",
+ "thumb_mood": "thinking",
+ "music_vibe": "lofi",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Lights out, Mae's brain starts reading tomorrow's tasks out loud",
+  "lean": "pain",
+  "snapback": "The fix isn't emptying your head. It's a LIST."
+ },
+ "relate": "barnum",
+ "question": "Same?",
+ "share": "Send this to the friend who plans tomorrow at midnight.",
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "MBBed",
+   "chunks": [
+    [
+     "Lights out."
+    ],
+    [
+     "Mae's brain"
+    ],
+    [
+     "starts reading"
+    ],
+    [
+     "TOMORROW.",
+     {
+      "emph": "TOMORROW"
+     }
+    ]
+   ],
+   "text": "Lights out. Mae's brain starts reading TOMORROW.",
+   "tone": "softly, tired",
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Lean",
+   "art": "MBItems",
+   "chunks": [
+    [
+     "You know this."
+    ],
+    [
+     "Email Sam."
+    ],
+    [
+     "Buy milk."
+    ],
+    [
+     "That FORM.",
+     {
+      "emph": "FORM"
+     }
+    ]
+   ],
+   "text": "You know this. Email Sam. Buy milk. That FORM.",
+   "tone": "knowing, then exasperated"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "MBFlip",
+   "chunks": [
+    [
+     "The fix"
+    ],
+    [
+     "isn't emptying"
+    ],
+    [
+     "your head."
+    ],
+    [
+     "It's a LIST.",
+     {
+      "emph": "LIST"
+     }
+    ]
+   ],
+   "text": "The fix isn't emptying your head. It's a LIST.",
+   "tone": "whispers, then sure",
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "MBLab",
+   "chunks": [
+    [
+     "In 2018,"
+    ],
+    [
+     "Scullin's team"
+    ],
+    [
+     "put 57"
+    ],
+    [
+     "young adults"
+    ],
+    [
+     "in a"
+    ],
+    [
+     "sleep LAB.",
+     {
+      "emph": "LAB"
+     }
+    ]
+   ],
+   "text": "In 2018, Scullin's team put 57 young adults in a sleep LAB.",
+   "say": "In twenty eighteen, Scullin's team put fifty-seven young adults in a sleep LAB.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd",
+   "scene": "Split",
+   "art": "MBSplit",
+   "chunks": [
+    [
+     "Half wrote"
+    ],
+    [
+     "what they'd done."
+    ],
+    [
+     "Half, a"
+    ],
+    [
+     "TO-DO list.",
+     {
+      "emph": "TODO"
+     }
+    ]
+   ],
+   "text": "Half wrote what they'd done. Half, a TO-DO list.",
+   "tone": "matter-of-fact"
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "MBResult",
+   "chunks": [
+    [
+     "The list writers"
+    ],
+    [
+     "fell asleep"
+    ],
+    [
+     "about nine"
+    ],
+    [
+     "minutes FASTER.",
+     {
+      "emph": "FASTER"
+     }
+    ]
+   ],
+   "text": "The list writers fell asleep about nine minutes FASTER.",
+   "tone": "impressed"
+  },
+  {
+   "sec": "cd",
+   "scene": "Specific",
+   "art": "MBSpecific",
+   "chunks": [
+    [
+     "More specific"
+    ],
+    [
+     "list,"
+    ],
+    [
+     "faster SLEEP.",
+     {
+      "emph": "SLEEP"
+     }
+    ]
+   ],
+   "text": "More specific list, faster SLEEP.",
+   "tone": "playful, certain"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "MBPayoff",
+   "chunks": [
+    [
+     "Mae wrote"
+    ],
+    [
+     "it down."
+    ],
+    [
+     "The Doubt"
+    ],
+    [
+     "had nothing"
+    ],
+    [
+     "left to READ.",
+     {
+      "emph": "READ"
+     }
+    ]
+   ],
+   "text": "Mae wrote it down. The Doubt had nothing left to READ.",
+   "tone": "warmly, amused"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "MBEnd",
+   "chunks": [
+    [
+     "Same?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who plans tomorrow"
+    ],
+    [
+     "at MIDNIGHT.",
+     {
+      "emph": "MIDNIGHT"
+     }
+    ]
+   ],
+   "text": "Same? Send this to the friend who plans tomorrow at MIDNIGHT.",
+   "tone": "warmly, mischievously"
+  }
+ ]
+}
