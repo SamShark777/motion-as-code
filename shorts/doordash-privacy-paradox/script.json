@@ -1,0 +1,29 @@
+{
+ "slug": "doordash-privacy-paradox",
+ "no": 277,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "note": "Daily news Short 2026-12-06. Confirmed by BleepingComputer (Dec 3 2026) and CNN (Dec 4 2026, via ABC7): DoorDash disclosed Dec 3 a breach it found in November; per DoorDash, attackers used 'automated AI tools' to exploit a vulnerability; exposed names, emails, phone numbers, delivery addresses/drop-off locations; no passwords or payment card info; number affected not disclosed; attackers' identity/motive unknown; DoorDash warns of phishing. 'AI tools' is attributed to DoorDash (CNN says 'apparent hackers'). Privacy paradox: Norberg, Horne & Horne 2007, Journal of Consumer Affairs 41(1):100-126. Not political.",
+ "post": {
+  "title": "DoorDash Got Hacked. You'll Still Order Tonight. Here's Why. #shorts",
+  "description": "DoorDash says hackers used automated AI tools to access its systems, exposing names, emails, phone numbers and delivery addresses; it says no passwords or payment cards were taken and hasn't said how many people were affected. Gus and Nell talk about the privacy paradox: Norberg, Horne & Horne (2007) found people say they guard their personal data, then hand it over anyway, because the risk feels vague and far away while the convenience is right now. Be honest: delete the app, lock it down, or order anyway? Comment below. Sources: BleepingComputer (Dec 3, 2026); CNN (Dec 4, 2026). Music: \"Casa Bossa Nova\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #doordash #privacy #databreach #news #shorts",
+  "tags": [
+   "DoorDash",
+   "data breach",
+   "privacy paradox",
+   "cybersecurity",
+   "psychology",
+   "news"
+  ]
+ }
+}
