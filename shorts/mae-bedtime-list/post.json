@@ -1,0 +1,17 @@
+{
+ "no": 243,
+ "slug": "mae-bedtime-list",
+ "date": "2026-12-07",
+ "slot": "19:00",
+ "due": "2026-12-08T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-07/mae-bedtime-list.mp4",
+ "buffer": {
+  "youtube": "6b15eae8e73672f5f7cbd313",
+  "instagram": "6b15eae9ae5ec0475a74b572",
+  "tiktok": "6b15eaeae154bdb5d42b9387"
+ },
+ "errors": {},
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Brian",
+ "duration": 36.0
+}

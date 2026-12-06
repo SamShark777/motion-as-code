@@ -1,0 +1,17 @@
+{
+ "no": 242,
+ "slug": "rosa-worry-slot",
+ "date": "2026-12-07",
+ "slot": "14:00",
+ "due": "2026-12-07T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-07/rosa-worry-slot.mp4",
+ "buffer": {
+  "youtube": "6b15eae4e73672f5f7cbcc8d",
+  "instagram": "6b15eae5e154bdb5d42b925c",
+  "tiktok": "6b15eae6ae5ec0475a74b43f"
+ },
+ "errors": {},
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 44.4
+}
