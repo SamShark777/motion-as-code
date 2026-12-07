@@ -1,0 +1,294 @@
+{
+ "slug": "ivy-ugly-mug",
+ "no": 249,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Ivy",
+ "episode": 9,
+ "cast": [
+  "ivy",
+  "finn"
+ ],
+ "title": [
+  "Ugly",
+  "Mug"
+ ],
+ "credit": "Beggan · 1992",
+ "handle": "@aroundthestrangeai",
+ "hud": {
+  "clock_label": "OWNED FOR",
+  "count_label": "MUG RATING",
+  "count_total": 10,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "post": {
+  "title": "Why Your Ugly Mug Is Suddenly Your Favourite #shorts",
+  "description": "Got one of these? Tell me in the comments.\nSend this to the friend still using their ugliest mug.\n\nYou get a free mug. It's kind of ugly. A week later Finn calls it ugly and you defend it. In 1992, psychologist James Beggan ran what participants thought was a consumer survey. Some of them were given one of the items to keep, and those owners rated it more favourably than people who didn't own it. He called it the mere ownership effect: owning something makes it look better to you, because it's yours. The mug never got prettier.\n\nStudy: Beggan (1992), 'On the social nature of nonsocial perception: The mere ownership effect', Journal of Personality and Social Psychology 62(2), 229-237.\n\n#psychology #ownership #overthinking #cognitivebias #shorts",
+  "tags": [
+   "mere ownership effect",
+   "endowment",
+   "cognitive bias",
+   "psychology",
+   "psychology facts",
+   "why we love our stuff",
+   "overthinking",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "thumb_text": "Why Your Ugly Mug Is Your Favourite",
+ "thumb_emph": "Ugly Mug",
+ "thumb_mood": "smug",
+ "music_vibe": "playful",
+ "pattern": "Experiment log",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "You get a free mug and it's kind of ugly; a week later Finn calls it ugly",
+  "lean": "pain",
+  "snapback": "Nope. You defend it. It's YOUR mug."
+ },
+ "relate": "barnum",
+ "question": "Got one of these?",
+ "share": "Send this to the friend still using their ugliest mug.",
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "XMOMug",
+   "chunks": [
+    [
+     "You get"
+    ],
+    [
+     "a free mug."
+    ],
+    [
+     "Honestly?"
+    ],
+    [
+     "It's kind of"
+    ],
+    [
+     "UGLY.",
+     {
+      "emph": "UGLY"
+     }
+    ]
+   ],
+   "text": "You get a free mug. Honestly? It's kind of UGLY.",
+   "tone": "casual, wincing",
+   "hud": {
+    "title": "DAY 1",
+    "clock": 0,
+    "count": 3
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "XMOFinn",
+   "chunks": [
+    [
+     "A week later,"
+    ],
+    [
+     "Finn calls"
+    ],
+    [
+     "it ugly."
+    ],
+    [
+     "You'd AGREE,",
+     {
+      "emph": "AGREE"
+     }
+    ],
+    [
+     "right?"
+    ]
+   ],
+   "text": "A week later, Finn calls it ugly. You'd AGREE, right?",
+   "tone": "leading, reasonable",
+   "hud": {
+    "title": "DAY 7",
+    "clock": 604800,
+    "count": 6
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Twist",
+   "art": "XMOTwist",
+   "chunks": [
+    [
+     "Nope."
+    ],
+    [
+     "You defend it."
+    ],
+    [
+     "It's YOUR mug.",
+     {
+      "emph": "YOUR"
+     }
+    ]
+   ],
+   "text": "Nope. You defend it. It's YOUR mug.",
+   "tone": "surprised, then indignant",
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ],
+   "hud": {
+    "title": "THE TWIST",
+    "count": 8
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "XMOSurvey",
+   "chunks": [
+    [
+     "1992:"
+    ],
+    [
+     "people did"
+    ],
+    [
+     "a product survey."
+    ],
+    [
+     "Some got"
+    ],
+    [
+     "to KEEP",
+     {
+      "emph": "KEEP"
+     }
+    ],
+    [
+     "an item."
+    ]
+   ],
+   "text": "1992: people did a product survey. Some got to KEEP an item.",
+   "say": "Nineteen ninety-two: people did a product survey. Some got to KEEP an item.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "XMORating",
+   "chunks": [
+    [
+     "Those owners"
+    ],
+    [
+     "rated it"
+    ],
+    [
+     "HIGHER.",
+     {
+      "emph": "HIGHER"
+     }
+    ]
+   ],
+   "text": "Those owners rated it HIGHER.",
+   "tone": "matter-of-fact, amused",
+   "hud": {
+    "title": "THE RESULT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "XMOMine",
+   "chunks": [
+    [
+     "The mere"
+    ],
+    [
+     "ownership effect:"
+    ],
+    [
+     "MINE",
+     {
+      "emph": "MINE"
+     }
+    ],
+    [
+     "looks better."
+    ]
+   ],
+   "text": "The mere ownership effect: MINE looks better.",
+   "tone": "confident, warm",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "XMOSame",
+   "chunks": [
+    [
+     "The mug"
+    ],
+    [
+     "never got prettier."
+    ],
+    [
+     "It became YOURS.",
+     {
+      "emph": "YOURS"
+     }
+    ],
+    [
+     "Got one?"
+    ]
+   ],
+   "text": "The mug never got prettier. It became YOURS. Got one?",
+   "tone": "warmly, knowing",
+   "hud": {
+    "title": "DAY 30",
+    "clock": 2592000,
+    "run": true,
+    "count": 9
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "XMOShare",
+   "chunks": [
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "still using"
+    ],
+    [
+     "their ugliest MUG.",
+     {
+      "emph": "MUG"
+     }
+    ]
+   ],
+   "text": "Send this to the friend still using their ugliest MUG.",
+   "tone": "warmly, mischievously",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ]
+}

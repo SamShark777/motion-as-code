@@ -1,0 +1,316 @@
+{
+ "slug": "gus-shared-chocolate",
+ "no": 246,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Gus",
+ "episode": 8,
+ "cast": [
+  "gus",
+  "finn"
+ ],
+ "title": [
+  "Shared",
+  "Chocolate"
+ ],
+ "credit": "Boothby, Clark & Bargh · 2014",
+ "handle": "@aroundthestrangeai",
+ "hud": {
+  "clock_label": "CHOCOLATE TEST",
+  "count_label": "SQUARES",
+  "count_total": 5,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "post": {
+  "title": "Same Chocolate. Why Does It Taste Better With a Friend? #shorts",
+  "description": "Who's yours? Tell me in the comments.\nSend this to the friend who makes snacks taste better.\n\nYou eat a square of chocolate alone: fine. Then a friend eats the same chocolate next to you, without a word, and it tastes better. In a Yale study, people tasted chocolate while another participant (secretly part of the study) either tasted the same chocolate at the same time or looked at something else. They never talked. When the tasting was shared, people liked the chocolate more and rated it as more flavourful, even though every piece was identical. In a second study with bitter chocolate, sharing made it taste worse. Sharing an experience seems to turn up its volume, good or bad.\n\nStudy: Boothby, Clark & Bargh (2014), 'Shared experiences are amplified', Psychological Science 25(12), 2209-2216.\n\n#psychology #friendship #chocolate #overthinking #shorts",
+  "tags": [
+   "shared experience",
+   "chocolate",
+   "friendship",
+   "psychology",
+   "psychology facts",
+   "yale study",
+   "social psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "thumb_text": "Why Chocolate Tastes Better Shared",
+ "thumb_emph": "Better",
+ "thumb_mood": "happy",
+ "music_vibe": "playful",
+ "pattern": "Experiment log",
+ "thumb_scene": 2,
+ "hook": {
+  "context": "You eat a square of chocolate alone and it's fine; then Finn eats the same one beside you",
+  "lean": "shock",
+  "snapback": "Nope. It tastes BETTER."
+ },
+ "relate": "barnum",
+ "question": "Who's yours?",
+ "share": "Send this to the friend who makes snacks taste better.",
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "XCHAlone",
+   "chunks": [
+    [
+     "You eat"
+    ],
+    [
+     "a square"
+    ],
+    [
+     "of chocolate."
+    ],
+    [
+     "Alone."
+    ],
+    [
+     "It's... FINE.",
+     {
+      "emph": "FINE"
+     }
+    ]
+   ],
+   "text": "You eat a square of chocolate. Alone. It's... FINE.",
+   "tone": "casual, a little flat",
+   "hud": {
+    "title": "MINUTE 1",
+    "clock": 60,
+    "count": 1
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "XCHBeside",
+   "chunks": [
+    [
+     "Now Finn"
+    ],
+    [
+     "eats one"
+    ],
+    [
+     "beside you."
+    ],
+    [
+     "Silent."
+    ],
+    [
+     "Same TASTE,",
+     {
+      "emph": "TASTE"
+     }
+    ],
+    [
+     "right?"
+    ]
+   ],
+   "text": "Now Finn eats one beside you. Silent. Same TASTE, right?",
+   "tone": "curious, leading",
+   "hud": {
+    "title": "MINUTE 2",
+    "clock": 120,
+    "count": 2
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Twist",
+   "art": "XCHTwist",
+   "chunks": [
+    [
+     "Nope."
+    ],
+    [
+     "It tastes"
+    ],
+    [
+     "BETTER.",
+     {
+      "emph": "BETTER"
+     }
+    ]
+   ],
+   "text": "Nope. It tastes BETTER.",
+   "tone": "surprised, firm",
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ],
+   "hud": {
+    "title": "THE TWIST",
+    "count": 3
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "XCHStudy",
+   "chunks": [
+    [
+     "Yale, 2014:"
+    ],
+    [
+     "people tasted chocolate"
+    ],
+    [
+     "beside a stranger"
+    ],
+    [
+     "doing the SAME.",
+     {
+      "emph": "SAME"
+     }
+    ]
+   ],
+   "text": "Yale, 2014: people tasted chocolate beside a stranger doing the SAME.",
+   "say": "Yale, twenty fourteen: people tasted chocolate beside a stranger doing the SAME.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "XCHMore",
+   "chunks": [
+    [
+     "Nobody talked."
+    ],
+    [
+     "They still"
+    ],
+    [
+     "liked it MORE.",
+     {
+      "emph": "MORE"
+     }
+    ]
+   ],
+   "text": "Nobody talked. They still liked it MORE.",
+   "tone": "matter-of-fact, then amused",
+   "hud": {
+    "title": "THE RESULT",
+    "count": 4
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Bitter",
+   "art": "XCHBitter",
+   "chunks": [
+    [
+     "Bitter chocolate?"
+    ],
+    [
+     "Shared, it tasted"
+    ],
+    [
+     "even WORSE.",
+     {
+      "emph": "WORSE"
+     }
+    ]
+   ],
+   "text": "Bitter chocolate? Shared, it tasted even WORSE.",
+   "tone": "dry, laughs",
+   "hud": {
+    "title": "BITTER TEST"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "XCHVolume",
+   "chunks": [
+    [
+     "Sharing doesn't"
+    ],
+    [
+     "sweeten things."
+    ],
+    [
+     "It turns"
+    ],
+    [
+     "the VOLUME up.",
+     {
+      "emph": "VOLUME"
+     }
+    ]
+   ],
+   "text": "Sharing doesn't sweeten things. It turns the VOLUME up.",
+   "tone": "confident, warm",
+   "hud": {
+    "title": "THE TRUTH"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "XCHCompany",
+   "chunks": [
+    [
+     "That 'fine' chocolate"
+    ],
+    [
+     "just needed"
+    ],
+    [
+     "COMPANY.",
+     {
+      "emph": "COMPANY"
+     }
+    ],
+    [
+     "Who's yours?"
+    ]
+   ],
+   "text": "That 'fine' chocolate just needed COMPANY. Who's yours?",
+   "tone": "warmly, thoughtfully",
+   "hud": {
+    "title": "MINUTE 9",
+    "clock": 540,
+    "run": true,
+    "count": 5
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "XCHShare",
+   "chunks": [
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who makes snacks"
+    ],
+    [
+     "TASTE better.",
+     {
+      "emph": "TASTE"
+     }
+    ]
+   ],
+   "text": "Send this to the friend who makes snacks TASTE better.",
+   "tone": "warmly, mischievously",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ]
+}

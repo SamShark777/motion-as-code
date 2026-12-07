@@ -1,0 +1,262 @@
+{
+ "slug": "nia-big-spoon",
+ "no": 247,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Nia",
+ "episode": 6,
+ "cast": [
+  "nia",
+  "theo"
+ ],
+ "title": [
+  "Big",
+  "Spoon"
+ ],
+ "credit": "Geier, Rozin & Doros · 2006",
+ "handle": "@aroundthestrangeai",
+ "thumb_text": "The Spoon Decides How Much You Eat",
+ "thumb_emph": "Spoon",
+ "thumb_mood": "shocked",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Nia passes a bowl of M&Ms and takes one scoop",
+  "lean": "proof",
+  "snapback": "Feels like A, right? It's B."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who grabs the big spoon.",
+ "post": {
+  "title": "A Bigger Spoon Makes You Eat More. You Won't Notice. #shorts",
+  "description": "A or B: with a bigger spoon, do you take the same or more? Tell me in the comments.\nSend this to the friend who grabs the big spoon.\n\nNia walks past a bowl of M&Ms and takes one scoop. She thinks she chose how much. Researchers at the University of Pennsylvania left a bowl of M&Ms in an apartment building lobby and changed the size of the serving spoon. People tended to take one spoonful, whatever its size, so a bigger spoon meant more M&Ms. The researchers called it unit bias: one unit, one portion, one scoop feels like the right amount.\n\nStudy: Geier, Rozin & Doros (2006), 'Unit bias: A new heuristic that helps explain the effect of portion size on food intake', Psychological Science 17(6), 521-525.\n\n#psychology #unitbias #snacks #portionsize #shorts",
+  "tags": [
+   "unit bias",
+   "portion size",
+   "psychology",
+   "psychology facts",
+   "snacks",
+   "m&ms",
+   "behavioural science",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "NSBowl",
+   "chunks": [
+    [
+     "Nia passes"
+    ],
+    [
+     "a bowl"
+    ],
+    [
+     "of M&Ms."
+    ],
+    [
+     "She takes"
+    ],
+    [
+     "ONE scoop.",
+     {
+      "emph": "ONE"
+     }
+    ]
+   ],
+   "text": "Nia passes a bowl of M&Ms. She takes ONE scoop.",
+   "say": "Nia passes a bowl of M and Ms. She takes ONE scoop.",
+   "tone": "casual, playful",
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "NSPick",
+   "chunks": [
+    [
+     "Pause and pick."
+    ],
+    [
+     "Bigger spoon."
+    ],
+    [
+     "A: you take"
+    ],
+    [
+     "the same."
+    ],
+    [
+     "B: MORE.",
+     {
+      "emph": "MORE"
+     }
+    ]
+   ],
+   "text": "Pause and pick. Bigger spoon. A: you take the same. B: MORE.",
+   "tone": "curious, playfully"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "NSTwist",
+   "chunks": [
+    [
+     "Feels like"
+    ],
+    [
+     "A, right?"
+    ],
+    [
+     "It's B.",
+     {
+      "emph": "B"
+     }
+    ]
+   ],
+   "text": "Feels like A, right? It's B.",
+   "say": "Feels like A, right? It's B.",
+   "tone": "whispers, then firm",
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "NSLobby",
+   "chunks": [
+    [
+     "Penn, 2006:"
+    ],
+    [
+     "M&Ms in"
+    ],
+    [
+     "an apartment"
+    ],
+    [
+     "LOBBY.",
+     {
+      "emph": "LOBBY"
+     }
+    ]
+   ],
+   "text": "Penn, 2006: M&Ms in an apartment LOBBY.",
+   "say": "Penn, twenty oh six: M and Ms in an apartment LOBBY.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "NSScoops",
+   "chunks": [
+    [
+     "Bigger scoop?"
+    ],
+    [
+     "People took"
+    ],
+    [
+     "MORE.",
+     {
+      "emph": "MORE"
+     }
+    ]
+   ],
+   "text": "Bigger scoop? People took MORE.",
+   "tone": "surprised, amused"
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "NSUnit",
+   "chunks": [
+    [
+     "Unit BIAS:",
+     {
+      "emph": "BIAS"
+     }
+    ],
+    [
+     "one serving"
+    ],
+    [
+     "feels right,"
+    ],
+    [
+     "whatever its size."
+    ]
+   ],
+   "text": "Unit BIAS: one serving feels right, whatever its size.",
+   "tone": "confident, explaining"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "NSChose",
+   "chunks": [
+    [
+     "Nia didn't"
+    ],
+    [
+     "choose how much."
+    ],
+    [
+     "Just ONE.",
+     {
+      "emph": "ONE"
+     }
+    ],
+    [
+     "The spoon"
+    ],
+    [
+     "did the rest."
+    ]
+   ],
+   "text": "Nia didn't choose how much. Just ONE. The spoon did the rest.",
+   "tone": "thoughtfully, wry"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "NSEnd",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who grabs"
+    ],
+    [
+     "the BIG spoon.",
+     {
+      "emph": "BIG"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who grabs the BIG spoon.",
+   "tone": "warmly, mischievously"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "slug": "finn-free-stamps",
+ "no": 248,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Finn",
+ "episode": 5,
+ "cast": [
+  "finn",
+  "ivy"
+ ],
+ "title": [
+  "Two Free",
+  "Stamps"
+ ],
+ "credit": "Nunes & Drèze · 2006",
+ "handle": "@aroundthestrangeai",
+ "hud": {
+  "clock_label": "COFFEE RUN",
+  "count_label": "STAMPS",
+  "count_total": 10,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "post": {
+  "title": "Why a Card With 2 Free Stamps Gets You Hooked #shorts",
+  "description": "Got a card like this? Tell me in the comments.\nSend this to the friend with ten loyalty cards.\n\nThe coffee shop gives you a ten-stamp card with two stamps already on it. Eight to go, exactly like a blank eight-stamp card, so it shouldn't matter. It does. In a field study at a car wash, 300 customers got one of two loyalty cards: a blank card needing 8 stamps, or a card needing 10 with 2 already stamped. Over the next nine months, 19% of the blank-card group finished, against 34% of the head-start group. Same effort, but feeling already started kept people going. The researchers called it the endowed progress effect.\n\nStudy: Nunes & Drèze (2006), 'The endowed progress effect: How artificial advancement increases effort', Journal of Consumer Research 32(4), 504-512.\n\n#psychology #loyaltycards #motivation #behavioraleconomics #shorts",
+  "tags": [
+   "endowed progress effect",
+   "loyalty card",
+   "motivation",
+   "psychology",
+   "psychology facts",
+   "behavioral economics",
+   "marketing psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "thumb_text": "2 Free Stamps Hook You",
+ "thumb_emph": "2 Free",
+ "thumb_mood": "smug",
+ "music_vibe": "playful",
+ "pattern": "Experiment log",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "The coffee shop hands you a card with two stamps already on it",
+  "lean": "proof",
+  "snapback": "Wrong. Finishing almost DOUBLES."
+ },
+ "relate": "barnum",
+ "question": "Got one?",
+ "share": "Send this to the friend with ten loyalty cards.",
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "XEPCard",
+   "chunks": [
+    [
+     "The coffee shop"
+    ],
+    [
+     "hands you"
+    ],
+    [
+     "a card."
+    ],
+    [
+     "Two stamps"
+    ],
+    [
+     "ALREADY on it.",
+     {
+      "emph": "ALREADY"
+     }
+    ]
+   ],
+   "text": "The coffee shop hands you a card. Two stamps ALREADY on it.",
+   "tone": "casual, curious",
+   "hud": {
+    "title": "VISIT 1",
+    "clock": 0,
+    "count": 2
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "XEPMath",
+   "chunks": [
+    [
+     "Eight to go."
+    ],
+    [
+     "Same as"
+    ],
+    [
+     "a blank eight."
+    ],
+    [
+     "No DIFFERENCE,",
+     {
+      "emph": "DIFFERENCE"
+     }
+    ],
+    [
+     "right?"
+    ]
+   ],
+   "text": "Eight to go. Same as a blank eight. No DIFFERENCE, right?",
+   "tone": "leading, reasonable",
+   "hud": {
+    "title": "THE MATH"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Twist",
+   "art": "XEPTwist",
+   "chunks": [
+    [
+     "Wrong."
+    ],
+    [
+     "Finishing almost"
+    ],
+    [
+     "DOUBLES.",
+     {
+      "emph": "DOUBLES"
+     }
+    ]
+   ],
+   "text": "Wrong. Finishing almost DOUBLES.",
+   "tone": "surprised, firm",
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ],
+   "hud": {
+    "title": "THE TWIST"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "XEPWash",
+   "chunks": [
+    [
+     "2006:"
+    ],
+    [
+     "a car wash"
+    ],
+    [
+     "handed out 300"
+    ],
+    [
+     "loyalty CARDS.",
+     {
+      "emph": "CARDS"
+     }
+    ]
+   ],
+   "text": "2006: a car wash handed out 300 loyalty CARDS.",
+   "say": "Twenty oh six: a car wash handed out three hundred loyalty CARDS.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "XEPBars",
+   "chunks": [
+    [
+     "Blank eight:"
+    ],
+    [
+     "19% finished."
+    ],
+    [
+     "Ten with"
+    ],
+    [
+     "two FREE:",
+     {
+      "emph": "FREE"
+     }
+    ],
+    [
+     "34%."
+    ]
+   ],
+   "text": "Blank eight: 19% finished. Ten with two FREE: 34%.",
+   "say": "Blank eight: nineteen percent finished. Ten with two FREE: thirty-four percent.",
+   "tone": "matter-of-fact, then impressed",
+   "hud": {
+    "title": "9 MONTHS LATER"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "XEPHead",
+   "chunks": [
+    [
+     "A head START",
+     {
+      "emph": "START"
+     }
+    ],
+    [
+     "keeps you going."
+    ],
+    [
+     "The endowed"
+    ],
+    [
+     "progress effect."
+    ]
+   ],
+   "text": "A head START keeps you going. The endowed progress effect.",
+   "tone": "confident, warm",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "XEPFinn",
+   "chunks": [
+    [
+     "Finn's card"
+    ],
+    [
+     "says"
+    ],
+    [
+     "two of ten."
+    ],
+    [
+     "His brain says"
+    ],
+    [
+     "ALREADY started.",
+     {
+      "emph": "ALREADY"
+     }
+    ]
+   ],
+   "text": "Finn's card says two of ten. His brain says ALREADY started.",
+   "tone": "amused, knowing",
+   "hud": {
+    "title": "VISIT 6",
+    "clock": 0,
+    "run": true,
+    "count": 7
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "XEPShare",
+   "chunks": [
+    [
+     "Got one?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "with ten"
+    ],
+    [
+     "loyalty CARDS.",
+     {
+      "emph": "CARDS"
+     }
+    ]
+   ],
+   "text": "Got one? Send this to the friend with ten loyalty CARDS.",
+   "tone": "warmly, mischievously",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ]
+}

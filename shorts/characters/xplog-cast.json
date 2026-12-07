@@ -18,7 +18,10 @@
     "ep 2 (finn-cant-hang-up, with Ivy): wants to end a call with Ivy for ten minutes, 5 exit attempts (anyway, yawn, let you go, the time, okay bye); conversations rarely end when both want (Mastroianni, Gilbert, Cooney & Wilson 2021: about 2%); says \"I've got to go\", Ivy is relieved",
     "ep 3 (finn-wrong-list, with Ivy cameo): lies awake at 11:48 PM listing what went wrong (the typo, the weird wave, a 2014 'you too' to a waiter); counting blessings (Emmons & McCullough 2003: ten weeks of weekly lists, the gratitude group felt better about life, more optimistic, fewer symptoms, more exercise); writes three things that went right",
     "ep 2 cameo (gus-old-song): passenger seat, singing along to Gus's old song",
-    "ep 4 (finn-scroll-meh, with Ivy cameo): 20 minutes of scrolling perfect faces, then a normal profile looks 'meh'; contrast effect (Kenrick & Gutierres 1980: after Charlie's Angels, men rated an average-looking woman's photo less attractive); puts the phone face down"
+    "ep 4 (finn-scroll-meh, with Ivy cameo): 20 minutes of scrolling perfect faces, then a normal profile looks 'meh'; contrast effect (Kenrick & Gutierres 1980: after Charlie's Angels, men rated an average-looking woman's photo less attractive); puts the phone face down",
+    "ep 8 cameo (gus-shared-chocolate): eats the same chocolate beside Gus, no talking",
+    "ep 5 (finn-free-stamps, Ivy cameo): coffee card with two stamps already on it; endowed progress effect (Nunes & Drèze 2006: car wash, 300 customers, blank 8-stamp card 19% finished vs 10-stamp with 2 free 34%); his brain says 'already started'",
+    "ep 9 cameo (ivy-ugly-mug): 'THAT MUG IS UGLY.'"
    ]
   },
   "ivy": {
@@ -39,7 +42,9 @@
     "ep 5 cameo (finn-wrong-list): on Finn's 'went right' list ('Ivy laughed'); he hands her the list",
     "ep 6 (ivy-hold-hand, with Gus): waiting room, a jab in ten minutes, three what-ifs (hurts, faint, they call her name); hand-holding calms the brain's threat response (Coan, Schaefer & Davidson 2006: husband's hand most, a stranger's a little, more in happier marriages); grabs Gus's hand, 'easier than the waiting'",
     "ep 7 cameo (finn-scroll-meh): leans over Finn's shoulder: 'seems nice!'",
-    "ep 8 (ivy-ok-period, with Gus; pattern: test): texts Gus 'pizza tonight?', gets 'ok.' with a full stop; periods make one-word texts read less sincere (Gunraj et al. 2016: 126 students; no difference on handwritten notes); Gus adds 'bring garlic bread!!'"
+    "ep 8 (ivy-ok-period, with Gus; pattern: test): texts Gus 'pizza tonight?', gets 'ok.' with a full stop; periods make one-word texts read less sincere (Gunraj et al. 2016: 126 students; no difference on handwritten notes); Gus adds 'bring garlic bread!!'",
+    "ep 5 cameo (finn-free-stamps): pops in with her own loyalty card",
+    "ep 9 (ivy-ugly-mug, with Finn): wins an ugly frog mug at the office raffle; a week later Finn calls it ugly and she defends it; mere ownership effect (Beggan 1992: owners rated an item more favourably than non-owners); the mug never got prettier"
    ]
   },
   "gus": {
@@ -59,7 +64,8 @@
     "ep 4 (gus-name-letters, with Ivy): picks G because 'it just looks nice', then G, U, S in three letter-pair rounds; name-letter effect (Nuttin 1985, 1987: 12 languages, 2,047 students); hugs his G",
     "ep 5 (ivy-hold-hand): sits with Ivy in the clinic waiting room and holds her hand for the jab",
     "ep 6 (gus-old-song, with Finn cameo): driving, an old song from age 16 comes on and he knows every word; memories bunch up between ten and thirty (reminiscence bump, Rubin, Wetzler & Nebes 1986); the song is a bookmark in those years; Finn sings along",
-    "ep 7 (ivy-ok-period, Ivy leads): replies 'ok.' with a full stop, then 'BRING GARLIC BREAD!!' — same Gus, different dots"
+    "ep 7 (ivy-ok-period, Ivy leads): replies 'ok.' with a full stop, then 'BRING GARLIC BREAD!!' — same Gus, different dots",
+    "ep 8 (gus-shared-chocolate, with Finn): eats a square of chocolate alone, 'it's fine'; then Finn eats one beside him in silence and it tastes better; shared experiences are amplified (Boothby, Clark & Bargh 2014: shared tasting = chocolate liked more and rated more flavourful; bitter chocolate tasted worse); 'it just needed company'"
    ]
   }
  }
