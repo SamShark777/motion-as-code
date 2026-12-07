@@ -1,0 +1,152 @@
+{
+ "slug": "tesla-spacex-reference",
+ "masthead": "MON · DEC 7",
+ "music": "cac981c69f.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just watched Tesla lose a merger it never actually had.",
+   "board": {
+    "headline": "TESLA ✕\nSPACEX",
+    "chips": [
+     {
+      "text": "MERGER TALKS",
+      "color": "paper",
+      "at": 0.6
+     },
+     {
+      "text": "NEVER HAD IT",
+      "color": "red",
+      "at": 2.2
+     }
+    ],
+    "stamp": {
+     "text": "OFF",
+     "at": 1.5
+    }
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Tesla filed Monday: SpaceX merger talks are off over valuation. Shares fell over 8% early.",
+   "say": "Tesla filed Monday: SpaceX merger talks are off, over valuation. Shares fell over eight percent early.",
+   "board": {
+    "card": {
+     "title": "TESLA SEC FILING · DEC 7",
+     "body": "Talks ended. No deal on terms, including valuation."
+    },
+    "chips": [
+     {
+      "text": "COMMITTEE DISSOLVED",
+      "color": "paper",
+      "at": 1.2
+     },
+     {
+      "text": "NO DEAL ON PRICE",
+      "color": "mus",
+      "at": 2.6
+     },
+     {
+      "text": "TSLA ▼ 8%+ EARLY",
+      "color": "red",
+      "at": 4.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Huge loss! Tesla just got robbed!",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "ROBBED?!",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "\"IT WAS OURS!\"",
+      "color": "paper",
+      "at": 0.8
+     },
+     {
+      "text": "BIGGEST DEAL EVER… GONE",
+      "color": "mus",
+      "at": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's the reference point. Kahneman and Tversky, 1979: we score gains and losses against what we expected.",
+   "say": "That's the reference point. Kahneman and Tversky, nineteen seventy-nine: we score gains and losses against what we expected.",
+   "brow": "up",
+   "board": {
+    "big": {
+     "text": "REFERENCE\nPOINT",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "KAHNEMAN & TVERSKY · 1979",
+      "color": "mus",
+      "at": 1.5
+     },
+     {
+      "text": "VS. WHAT YOU EXPECTED",
+      "color": "paper",
+      "at": 4.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Months of rumors set the bar. Not getting a deal now feels like losing one.",
+   "board": {
+    "bar": {
+     "label": "MONTHS OF RUMORS",
+     "sub": "your brain: ALREADY BANKED IT",
+     "fill": 0.85
+    },
+    "chips": [
+     {
+      "text": "NO DEAL = \"LOSS\"",
+      "color": "red",
+      "at": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So nothing was taken. I just stopped imagining it?",
+   "board": {
+    "headline": "NOTHING\nTAKEN?",
+    "chips": [
+     {
+      "text": "JUST A DAYDREAM",
+      "color": "teal",
+      "at": 1.3
+     }
+    ],
+    "scrawl": {
+     "text": "? ? ?",
+     "at": 0.5
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Real loss, or a dream that ended? Vote.",
+   "board": {
+    "vote": [
+     "REAL LOSS",
+     "JUST A DREAM",
+     "BOTH?"
+    ]
+   }
+  }
+ ]
+}

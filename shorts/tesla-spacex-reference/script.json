@@ -1,0 +1,17 @@
+{
+ "slug": "tesla-spacex-reference",
+ "no": 279,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {"engine": "kokoro", "kokoro_voice": "am_michael + bf_isabella"},
+ "pattern": "news-psych",
+ "cast": ["gus", "nell"],
+ "question": "Real loss, or a dream that ended?",
+ "note": "Daily news Short 2026-12-07. Confirmed (ABC News, Fox Business, Boston Globe, StockAnalysis, all Dec 7 2026): Tesla said in an SEC filing Monday that Tesla and SpaceX ended talks on a potential business combination after their special committees could not agree on terms, including valuation; Tesla's special committee was dissolved. Tesla shares fell more than 8% in early/premarket trading (ABC >8%, StockAnalysis -9.4% premarket). 'Months of rumors' per Boston Globe. Nothing alleged. Psychology: reference point / reference dependence, Kahneman & Tversky 1979, Prospect Theory, Econometrica.",
+ "post": {
+  "title": "Tesla Lost a Merger It Never Had. Why It Still Hurts. #shorts",
+  "description": "Real loss, or a dream that ended? Comment below. Tesla said in an SEC filing on Dec 7 that its merger talks with SpaceX are over after the two sides couldn't agree on terms, including valuation. Tesla shares fell more than 8% in early trading. Gus and Nell talk about the reference point: we judge gains and losses against what we expected, not against what we had (Kahneman & Tversky, Prospect Theory, 1979). Months of rumors set the bar, so 'no deal' feels like losing one. Sources: ABC News (Dec 7, 2026); Fox Business (Dec 7, 2026); The Boston Globe (Dec 7, 2026). Music: \"Son of a Rocket\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #tesla #spacex #behavioraleconomics #news #shorts",
+  "tags": ["Tesla", "SpaceX", "merger", "prospect theory", "reference point", "psychology", "news"]
+ }
+}
