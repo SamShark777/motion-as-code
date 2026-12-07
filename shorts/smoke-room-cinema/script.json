@@ -1,0 +1,37 @@
+{
+ "slug": "smoke-room-cinema",
+ "no": 278,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "question": "Would you have been the one to speak up?",
+ "music": "Dama-May",
+ "note": "Cinematic story No. 4. Latané & Darley (1968), 'Group inhibition of bystander intervention in emergencies', JPSP 10:215-221; described in Latané & Darley (1969), 'Bystander \"apathy\"', American Scientist 57(2):244-268. Male Columbia students, invited to an interview about life at an urban university, filled out a preliminary questionnaire in a small waiting room; after two pages, whitish smoke (titanium dioxide) puffed in through a wall vent. Alone: 3/4 of 24 reported it (median within 2 min of noticing). With two passive confederates who shrugged and kept filling out their questionnaires: 1 of 10 reported (p < .002). Those subjects coughed, rubbed their eyes and opened the window but did not report. Trial ended 6 min after first noticing; by then vision was obscured. Sources checked: American Scientist 1969 PDF (truthaboutnursing.org copy), opentextbc.ca Principles of Social Psychology 8.3.",
+ "lines": [
+  "Smoke is pouring into the room, and nobody around you moves.",
+  "Columbia, 1968: students fill out a questionnaire, waiting for an interview.",
+  "Then white smoke starts puffing through a wall vent.",
+  "Alone, three out of four got up and reported it.",
+  "But some sat with two actors who just shrugged and kept writing.",
+  "Then only one in ten said a word.",
+  "The rest coughed, rubbed their eyes, opened a window, and stayed put.",
+  "Would you have been the one to speak up? Comment below."
+ ],
+ "post": {
+  "title": "Smoke Filled the Room. They Kept Writing. #shorts",
+  "description": "Would you have been the one to speak up? Comment below.\n\nColumbia, 1968: students filled out a questionnaire in a small waiting room when white smoke started puffing in through a wall vent. Sitting alone, 3 out of 4 got up and reported it. But next to two actors who just shrugged and kept writing, only 1 in 10 said anything. The rest coughed, rubbed their eyes, even opened a window, and stayed put. When nobody else reacts, we decide it can't be an emergency.\n\nSource: Latané & Darley, 1968 (\"Group inhibition of bystander intervention in emergencies\").\nMusic: \"Dama-May\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #bystandereffect #socialpsychology #conformity #shorts",
+  "tags": [
+   "smoke filled room experiment",
+   "Latane and Darley",
+   "bystander effect",
+   "psychology",
+   "social psychology",
+   "pluralistic ignorance"
+  ]
+ }
+}
