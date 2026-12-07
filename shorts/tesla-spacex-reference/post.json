@@ -1,0 +1,18 @@
+{
+ "no": 279,
+ "slug": "tesla-spacex-reference",
+ "date": "2026-12-07",
+ "slot": "09:00",
+ "due": "2026-12-07T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-07/tesla-spacex-reference.mp4",
+ "buffer": {
+  "instagram": "6b16b712ba461ac79e75116a",
+  "tiktok": "6b16b713068eed2d776fcd6f"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 34.4
+}
