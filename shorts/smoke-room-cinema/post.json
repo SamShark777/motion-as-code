@@ -1,0 +1,17 @@
+{
+ "no": 278,
+ "slug": "smoke-room-cinema",
+ "date": "2026-12-07",
+ "slot": "16:30",
+ "due": "2026-12-08T00:30:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-07/smoke-room-cinema.mp4",
+ "buffer": {
+  "youtube": "6b16844940cf23ed6e19bd76",
+  "instagram": "6b16844a12d9c240cd3ac480",
+  "tiktok": "6b16844b40cf23ed6e19be9c"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 29.8
+}

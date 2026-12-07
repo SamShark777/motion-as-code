@@ -13,5 +13,10 @@
  "errors": {},
  "engine": "kokoro",
  "voice_name": null,
- "duration": 30.0
+ "duration": 30.0,
+ "links": {
+  "youtube": "https://www.youtube.com/shorts/vHpCv21_joc",
+  "instagram": "https://www.instagram.com/reel/DgoauU5s9BM/",
+  "tiktok": "https://tiktok.com/@shivam.sharma85/video/7716391679237967118"
+ }
 }
