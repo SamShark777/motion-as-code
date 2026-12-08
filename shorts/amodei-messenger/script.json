@@ -1,0 +1,30 @@
+{
+ "slug": "amodei-messenger",
+ "no": 280,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "question": "Brave warning, or bad for business?",
+ "note": "Confirmed (Investing.com Dec 7, Invezz Dec 7, Crypto Briefing Dec 7, Motley Fool Dec 7): Anthropic CEO Dario Amodei posted on X on Sunday Dec 6 that Anthropic and the US AI industry should not pause unilaterally, but 'if there was a truly global, verifiable pause that included China, then yes, we should do it', rating the odds 'very low'. ANT shares fell Monday Dec 7: ~2.5-3% premarket, $119.14 (~-5.4% vs $126) by 11:30 ET (Invezz says -7.2%), Motley Fool close -8.19%; script says conservatively 'over five percent'. Nothing alleged. Psychology: shooting the messenger, John, Blunden & Liu 2019, Journal of Experimental Psychology: General (doi 10.1037/xge0000586). Political/policy angle kept neutral; both-sides vote ending.",
+ "post": {
+  "title": "Anthropic's CEO Said \"Slow Down.\" His Stock Fell. Here's Your Brain. #shorts",
+  "description": "Brave warning, or bad for business? Comment below.\n\nAnthropic CEO Dario Amodei posted on Sunday, Dec 6 that he'd back a truly global, verifiable pause in AI development that includes China, but not a pause by the US alone, and called the odds \"very low.\" On Monday, Dec 7, Anthropic shares fell more than 5%. Gus and Nell talk about \"shooting the messenger\": we dislike whoever brings bad news, even when it's not their fault (John, Blunden & Liu, 2019, Journal of Experimental Psychology: General).\n\nSources: Investing.com (Dec 7, 2026); Invezz via TradingView (Dec 7, 2026); Motley Fool (Dec 7, 2026).\nMusic: \"Phantom from Space\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n#psychology #anthropic #ai #news #shootthemessenger #shorts",
+  "tags": [
+   "Anthropic",
+   "Dario Amodei",
+   "AI pause",
+   "shooting the messenger",
+   "psychology",
+   "news"
+  ]
+ }
+}

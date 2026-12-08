@@ -1,0 +1,141 @@
+{
+ "slug": "amodei-messenger",
+ "masthead": "TUE · DEC 8",
+ "music": "95e0bca9cf.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just watched an AI boss say slow down, and his own stock fell.",
+   "board": {
+    "headline": "AI BOSS SAYS\nSLOW DOWN",
+    "chips": [
+     {
+      "text": "ANTHROPIC CEO",
+      "color": "mus",
+      "at": 1.0
+     },
+     {
+      "text": "HIS OWN STOCK ▼",
+      "color": "red",
+      "at": 2.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Anthropic's Dario Amodei: a global pause with China? Yes. America alone? No. Shares fell over five percent.",
+   "say": "Anthropic's Dario Amodei: a global pause with China? Yes. America alone? No. Shares fell over five percent.",
+   "board": {
+    "card": {
+     "title": "SUNDAY POST ON X",
+     "body": "Global, verifiable pause incl. China: yes. U.S. alone: no."
+    },
+    "chips": [
+     {
+      "text": "ODDS: \"VERY LOW\"",
+      "color": "paper",
+      "at": 2.4
+     },
+     {
+      "text": "WITH CHINA ✓",
+      "color": "teal",
+      "at": 1.6
+     },
+     {
+      "text": "ANT ▼ 5%+ MONDAY",
+      "color": "red",
+      "at": 4.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Yeah, never trust the guy with bad news!",
+   "brow": "down",
+   "board": {
+    "figure": {
+     "mark": "none"
+    },
+    "scrawl": {
+     "text": "\"BUZZKILL!\"",
+     "at": 0.8
+    },
+    "chips": [
+     {
+      "text": "SELL! SELL!",
+      "color": "red",
+      "at": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's shooting the messenger. A 2019 study: we dislike whoever brings bad news, even when it's not their fault.",
+   "say": "That's shooting the messenger. A twenty nineteen study: we dislike whoever brings bad news, even when it's not their fault.",
+   "brow": "up",
+   "board": {
+    "big": {
+     "text": "SHOOT THE\nMESSENGER",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "JOHN · 2019",
+      "color": "mus",
+      "at": 2.0
+     },
+     {
+      "text": "BAD NEWS = BAD GUY",
+      "color": "paper",
+      "at": 3.6
+     },
+     {
+      "text": "NOT THEIR FAULT",
+      "color": "teal",
+      "at": 5.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "The warning didn't make the risk. It just gave it a face.",
+   "board": {
+    "figure": {
+     "mark": "horns"
+    },
+    "chips": [
+     {
+      "text": "RISK ≠ MESSENGER",
+      "color": "mus",
+      "at": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So I'm mad at the weatherman?",
+   "board": {
+    "big": {
+     "text": "MAD AT THE\nWEATHERMAN?",
+     "color": "teal"
+    }
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Brave warning, or bad for business? Vote below.",
+   "board": {
+    "vote": [
+     "BRAVE",
+     "BAD BIZ",
+     "BOTH?"
+    ]
+   }
+  }
+ ]
+}
