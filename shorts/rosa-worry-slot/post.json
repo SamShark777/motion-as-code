@@ -13,5 +13,10 @@
  "errors": {},
  "engine": "elevenlabs",
  "voice_name": "ElevenLabs Jessica",
- "duration": 44.4
+ "duration": 44.4,
+ "links": {
+  "youtube": "https://www.youtube.com/shorts/_Lcxw7D-yRA",
+  "instagram": "https://www.instagram.com/reel/DgqdMsOODkn/",
+  "tiktok": "https://www.tiktok.com/@theoverthink.club/video/7716685708575968526?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+ }
 }

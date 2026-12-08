@@ -1,0 +1,17 @@
+{
+ "no": 245,
+ "slug": "ivy-ok-period",
+ "date": "2026-12-08",
+ "slot": "19:00",
+ "due": "2026-12-09T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-08/ivy-ok-period.mp4",
+ "buffer": {
+  "youtube": "6b1793088f7a00e624f93d06",
+  "instagram": "6b179309fefd84487b460702",
+  "tiktok": "6b17930a2b7208a7614c4fdb"
+ },
+ "errors": {},
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 50.9
+}
