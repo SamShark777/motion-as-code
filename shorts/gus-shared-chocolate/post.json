@@ -1,0 +1,17 @@
+{
+ "no": 246,
+ "slug": "gus-shared-chocolate",
+ "date": "2026-12-09",
+ "slot": "14:00",
+ "due": "2026-12-09T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-09/gus-shared-chocolate.mp4",
+ "buffer": {
+  "youtube": "6b18b7e0ee4647a4ea494beb",
+  "instagram": "6b18b7e06c8b830c75eb1508",
+  "tiktok": "6b18b7e1ee4647a4ea494c90"
+ },
+ "errors": {},
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 43.1
+}
