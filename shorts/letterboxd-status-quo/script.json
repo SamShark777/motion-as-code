@@ -1,0 +1,31 @@
+{
+ "slug": "letterboxd-status-quo",
+ "no": 281,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "question": "Rescue or sellout?",
+ "note": "Confirmed (TechCrunch Dec 7, Gizmodo Dec 7; also AV Club Dec 7, Semafor/Yahoo Finance Dec 8): NYT Co. announced Mon Dec 7 it is acquiring Letterboxd for $330M (all cash per TechCrunch/Forbes) from Tiny; >35M members; stays free with paid tiers; stand-alone in Auckland with current leadership incl. founders; close expected Q1/early 2027. User fears of ads/paywall/overcommercialization reported by Gizmodo and Semafor; no product changes announced (script: 'nothing has changed yet'). Nothing alleged. Psychology: status quo bias, Samuelson & Zeckhauser 1988, Journal of Risk and Uncertainty 1(1):7-59. Both-sides vote ending.",
+ "post": {
+  "title": "The NYT Bought Letterboxd. You Hate It Already. Here's Why. #shorts",
+  "description": "Rescue or sellout? Comment below.\n\nOn Monday, Dec 7, The New York Times Company agreed to buy the film-logging app Letterboxd for $330 million. Letterboxd has about 35 million members; the Times says it will stay free, stand-alone, and run by its current team in Auckland, with the deal expected to close in early 2027. Many users say they fear ads or paywalls, but nothing has changed yet. Gus and Nell talk about status quo bias: we disproportionately stick with what we have and treat change as a loss (Samuelson & Zeckhauser, 1988, Journal of Risk and Uncertainty).\n\nSources: TechCrunch (Dec 7, 2026); Gizmodo (Dec 7, 2026); Semafor via Yahoo Finance (Dec 8, 2026); AV Club (Dec 7, 2026).\nMusic: \"Court of the Queen\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n#psychology #letterboxd #movies #news #statusquobias #shorts",
+  "tags": [
+   "Letterboxd",
+   "New York Times",
+   "NYT Letterboxd",
+   "status quo bias",
+   "psychology",
+   "movies",
+   "news"
+  ]
+ }
+}

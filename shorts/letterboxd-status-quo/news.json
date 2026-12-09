@@ -1,0 +1,161 @@
+{
+ "slug": "letterboxd-status-quo",
+ "masthead": "WED · DEC 9",
+ "music": "cfec986756.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just heard the New York Times bought your movie app, and you already hate it.",
+   "say": "You just heard the New York Times bought your movie app, and you already hate it.",
+   "board": {
+    "headline": "NYT BUYS\nLETTERBOXD",
+    "chips": [
+     {
+      "text": "YOUR MOVIE APP",
+      "color": "mus",
+      "at": 1.6
+     },
+     {
+      "text": "ALREADY MAD ▼",
+      "color": "red",
+      "at": 3.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Monday, the Times agreed to buy Letterboxd: $330 million, about 35 million members. It stays free.",
+   "say": "Monday, the Times agreed to buy Letterboxd: three hundred thirty million dollars, about thirty-five million members. It stays free.",
+   "board": {
+    "card": {
+     "title": "ANNOUNCED DEC 7",
+     "body": "Deal expected to close early 2027. Same team, still in Auckland."
+    },
+    "chips": [
+     {
+      "text": "$330M",
+      "color": "mus",
+      "at": 2.2
+     },
+     {
+      "text": "~35M MEMBERS",
+      "color": "paper",
+      "at": 4.2
+     },
+     {
+      "text": "STAYS FREE ✓",
+      "color": "teal",
+      "at": 6.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Ads everywhere. Paywall by Friday. Delete my account!",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "RUINED?!",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "ADS?!",
+      "color": "red",
+      "at": 0.6
+     },
+     {
+      "text": "PAYWALL?!",
+      "color": "red",
+      "at": 1.5
+     },
+     {
+      "text": "DELETE ✕",
+      "color": "paper",
+      "at": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's status quo bias. Samuelson and Zeckhauser, 1988: we cling to what we have.",
+   "say": "That's status quo bias. Samuelson and Zeckhauser, nineteen eighty-eight: we cling to what we have.",
+   "brow": "up",
+   "board": {
+    "big": {
+     "text": "STATUS QUO\nBIAS",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "SAMUELSON & ZECKHAUSER · 1988",
+      "color": "mus",
+      "at": 1.8
+     },
+     {
+      "text": "CHANGE = LOSS",
+      "color": "paper",
+      "at": 4.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Nothing has changed yet. Your brain is grieving a future that hasn't happened.",
+   "board": {
+    "bar": {
+     "label": "CHANGES SO FAR",
+     "sub": "your brain: ALREADY GRIEVING",
+     "fill": 0.04
+    },
+    "stamp": {
+     "text": "NOT CHANGED YET",
+     "at": 1.2
+    },
+    "chips": [
+     {
+      "text": "FUTURE ≠ FACT",
+      "color": "teal",
+      "at": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So I'm mourning a paywall that doesn't exist?",
+   "board": {
+    "big": {
+     "text": "GHOST\nPAYWALL?",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "★½ FOR MY BRAIN",
+      "color": "mus",
+      "at": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Rescue or sellout? Vote below.",
+   "board": {
+    "big": {
+     "text": "YOUR CALL?",
+     "color": "ink"
+    },
+    "vote": [
+     "RESCUE",
+     "SELLOUT",
+     "TOO EARLY?"
+    ]
+   }
+  }
+ ]
+}
