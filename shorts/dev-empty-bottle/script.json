@@ -1,0 +1,290 @@
+{
+ "slug": "dev-empty-bottle",
+ "no": 250,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Dev",
+ "episode": 13,
+ "cast": [
+  "dev",
+  "june"
+ ],
+ "title": [
+  "Empty",
+  "Bottle"
+ ],
+ "credit": "Van Boven & Loewenstein · 2003",
+ "handle": "@aroundthestrangeai",
+ "thumb_text": "Your Body Answered For You",
+ "thumb_emph": "Body",
+ "thumb_mood": "shocked",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "You just worked out and your bottle is empty",
+  "lean": "proof",
+  "snapback": "Here's the catch: it depends on your body, not theirs."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who food-shops hungry.",
+ "post": {
+  "title": "Just Worked Out? Don't Trust Your Answer to This. #shorts",
+  "description": "A or B: three hikers are lost with no food and no water. What's worse, hunger or thirst? Tell me in the comments.\nSend this to the friend who food-shops hungry.\n\nYou just worked out and your bottle is empty. In 2003, Leaf Van Boven and George Loewenstein asked 47 people at a campus gym about three hikers lost in Colorado with no food and no water: which would bother the hikers more, hunger or thirst? People asked right after exercising were more likely to say thirst, for the hikers and for themselves. It's the hot-cold empathy gap: we assume other people feel what our body feels right now.\n\nStudy: Van Boven & Loewenstein (2003), 'Social projection of transient drive states', Personality and Social Psychology Bulletin 29(9), 1159-1168.\n\n#psychology #empathygap #projection #gym #shorts",
+  "tags": [
+   "hot-cold empathy gap",
+   "empathy gap",
+   "projection bias",
+   "psychology",
+   "psychology facts",
+   "gym",
+   "Loewenstein",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "DBGym",
+   "chunks": [
+    [
+     "You just"
+    ],
+    [
+     "worked out."
+    ],
+    [
+     "Your bottle's"
+    ],
+    [
+     "EMPTY.",
+     {
+      "emph": "EMPTY"
+     }
+    ]
+   ],
+   "text": "You just worked out. Your bottle's EMPTY.",
+   "tone": "breathless, casual",
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "DBPick",
+   "chunks": [
+    [
+     "Pause and pick."
+    ],
+    [
+     "Lost hikers,"
+    ],
+    [
+     "no food,"
+    ],
+    [
+     "no water."
+    ],
+    [
+     "A: hunger."
+    ],
+    [
+     "B: THIRST?",
+     {
+      "emph": "THIRST"
+     }
+    ]
+   ],
+   "text": "Pause and pick. Lost hikers, no food, no water. A: hunger. B: THIRST?",
+   "tone": "curious, playfully"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "DBTwist",
+   "chunks": [
+    [
+     "Here's the catch:"
+    ],
+    [
+     "it depends"
+    ],
+    [
+     "on your"
+    ],
+    [
+     "BODY,",
+     {
+      "emph": "BODY"
+     }
+    ],
+    [
+     "not theirs."
+    ]
+   ],
+   "text": "Here's the catch: it depends on your BODY, not theirs.",
+   "tone": "whispers, then firm",
+   "cam": [
+    540,
+    760,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "DBStudy",
+   "chunks": [
+    [
+     "2003:"
+    ],
+    [
+     "47 people"
+    ],
+    [
+     "at a campus"
+    ],
+    [
+     "GYM,",
+     {
+      "emph": "GYM"
+     }
+    ],
+    [
+     "before or after"
+    ],
+    [
+     "working out."
+    ]
+   ],
+   "text": "2003: 47 people at a campus GYM, before or after working out.",
+   "tone": "storytelling",
+   "say": "Twenty oh three: forty-seven people at a campus GYM, before or after working out."
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "DBResult",
+   "chunks": [
+    [
+     "Right after"
+    ],
+    [
+     "exercising,"
+    ],
+    [
+     "more said"
+    ],
+    [
+     "THIRST,",
+     {
+      "emph": "THIRST"
+     }
+    ],
+    [
+     "for the hikers"
+    ],
+    [
+     "and themselves."
+    ]
+   ],
+   "text": "Right after exercising, more said THIRST, for the hikers and themselves.",
+   "tone": "surprised, amused"
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "DBGap",
+   "chunks": [
+    [
+     "Hot-cold"
+    ],
+    [
+     "empathy"
+    ],
+    [
+     "GAP:",
+     {
+      "emph": "GAP"
+     }
+    ],
+    [
+     "what you"
+    ],
+    [
+     "feel now,"
+    ],
+    [
+     "you assume"
+    ],
+    [
+     "everyone feels."
+    ]
+   ],
+   "text": "Hot-cold empathy GAP: what you feel now, you assume everyone feels.",
+   "tone": "confident, explaining"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "DBAnswer",
+   "chunks": [
+    [
+     "That empty"
+    ],
+    [
+     "bottle answered"
+    ],
+    [
+     "FOR you.",
+     {
+      "emph": "FOR"
+     }
+    ]
+   ],
+   "text": "That empty bottle answered FOR you.",
+   "tone": "thoughtfully, wry",
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "DBEnd",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who food-shops"
+    ],
+    [
+     "HUNGRY.",
+     {
+      "emph": "HUNGRY"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who food-shops HUNGRY.",
+   "tone": "warmly, mischievously"
+  }
+ ]
+}

@@ -28,7 +28,8 @@
     "ep 12 (milo-dont-open, with Nia + Theo): Theo's box says DON'T OPEN, Milo says 'don't care' then stares for ten minutes; reactance (Brehm 1966; Pennebaker & Sanders 1976: stricter no-graffiti signs drew more graffiti); Nia opens it: Theo's socks, Milo stops caring",
     "ep 13 (milo-weather-talk, with Nia): third weather chat at a party, too scared to ask anything real ('they'll think I'm weird'); deep talk with strangers (Kardas, Kumar & Epley 2021: 12 experiments, 1,800+ people, deep talks less awkward and more connecting than expected); asks 'what are you proud of?' and they talk till the music stops",
     "ep 14 (theo-midnight-photos, Theo leads): peeks in at midnight; stand-in for the viewer, lonely at night until his old photos fly in as backup; grins in the doorway when Theo's student replies",
-    "ep 15 (dev-four-seconds, Dev leads): the silent friend at lunch; snorts, then laughs too hard to breathe; 'SO ANYWAY—'"
+    "ep 15 (dev-four-seconds, Dev leads): the silent friend at lunch; snorts, then laughs too hard to breathe; 'SO ANYWAY—'",
+    "ep 16 cameo (june-shock-button): the friend who can't sit still, leg jiggling on a waiting-room chair"
    ]
   },
   "nia": {
@@ -135,7 +136,8 @@
     "ep 9 (dev-five-text-signs, with Milo; signs-list): texts Milo 'nice job, genius' as a joke; '5 signs your texts sound meaner than you think'; egocentrism over email (Kruger et al. 2005: 78% guessed vs 56%); adds a laugh-face",
     "ep 10 (dev-zipper-explain, with Theo): 'easy, I know exactly how a zipper works', goes blank when asked to explain; illusion of explanatory depth (Rozenblit & Keil 2002); laughs: 'I know how to USE one'",
     "ep 11 (dev-new-watch, with Nia): buys a smart watch, 'this'll make me happy for years', by week three it's just a watch; experiential vs material purchases (Van Boven & Gilovich 2003: most of 12,000+ surveyed Americans named an experience as their happier buy); Nia drags him to a gig he still talks about",
-    "ep 12 (dev-four-seconds, with Milo): tells his best joke at lunch, then four seconds of silence; brief silences feel like rejection (Koudenburg, Postmes & Gordijn 2011: one 4-second pause in a 6-min chat made viewers feel more rejected, without noticing it); Milo was laughing too hard to breathe"
+    "ep 12 (dev-four-seconds, with Milo): tells his best joke at lunch, then four seconds of silence; brief silences feel like rejection (Koudenburg, Postmes & Gordijn 2011: one 4-second pause in a 6-min chat made viewers feel more rejected, without noticing it); Milo was laughing too hard to breathe",
+    "ep 13 (dev-empty-bottle, with June; pattern: test): just worked out, bottle empty; 'lost hikers, hunger or thirst?'; hot-cold empathy gap (Van Boven & Loewenstein 2003: 47 people at a campus gym, those asked right after exercising more likely to say thirst, for the hikers and themselves); the empty bottle answered for him"
    ]
   },
   "june": {
@@ -158,7 +160,9 @@
     "ep 7 (june-five-excuses, with Theo; signs-list): exam tomorrow, organizing her desk at 2 AM; '5 signs you're quietly building your excuse'; self-handicapping (Berglas & Jones 1978: unsure students chose a pill said to impair performance); goes to bed",
     "ep 8 (rosa-mirror-photo, with Rosa): tells her sister the group photo is fine, 'that's just your face'",
     "ep 9 (june-day-22, with Theo; signs-list): day 22 of a running habit, 'it should be automatic by now'; '5 signs your new habit is working'; habit formation (Lally et al. 2010: about 66 days on average, one missed day had little effect; the 21-day rule came from a 1960 self-help book); laces up on day 23",
-    "ep 10 (june-ask-advice, with Nia; pattern: test): two hours stuck on one task, won't ask for help ('they'll think I'm clueless'); asking for advice boosts perceived competence (Brooks, Gino & Schweitzer 2015: more so on hard tasks and when the evaluator is the one asked); asks Nia, done in five minutes"
+    "ep 10 (june-ask-advice, with Nia; pattern: test): two hours stuck on one task, won't ask for help ('they'll think I'm clueless'); asking for advice boosts perceived competence (Brooks, Gino & Schweitzer 2015: more so on hard tasks and when the evaluator is the one asked); asks Nia, done in five minutes",
+    "ep 10 cameo (dev-empty-bottle): runs the gym questionnaire with a clipboard; the friend who food-shops hungry",
+    "ep 11 (june-shock-button, with Milo): phone dies in a waiting room, 15 minutes with her thoughts; 'Just think' (Wilson et al. 2014: across 11 studies people mostly disliked 6-15 min alone thinking; 67% of men (12/18) and 25% of women (6/24) gave themselves a shock they'd said they'd pay to avoid); grabbing the phone in every queue is very human"
    ]
   }
  }

@@ -1,0 +1,321 @@
+{
+ "slug": "gus-good-news",
+ "no": 251,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Gus",
+ "episode": 9,
+ "cast": [
+  "gus",
+  "ivy"
+ ],
+ "title": [
+  "Good",
+  "News"
+ ],
+ "credit": "Gable, Reis, Impett & Asher · 2004",
+ "handle": "@aroundthestrangeai",
+ "hud": {
+  "clock_label": "REPLYING FOR",
+  "count_label": "DRAFTS",
+  "count_total": 2,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "'Congrats' Isn't Enough",
+ "thumb_emph": "Congrats",
+ "thumb_mood": "worried",
+ "music_vibe": "playful",
+ "pattern": "Experiment log",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Your friend texts 'I got the job!' and you type 'congrats.'",
+  "lean": "pain",
+  "snapback": "Not quite. How you answer GOOD news counts too."
+ },
+ "relate": "barnum",
+ "question": "Who's your hype person?",
+ "share": "Send this to the friend who says 'nice.'",
+ "post": {
+  "title": "Your Reply to Good News Matters More Than You Think #shorts",
+  "description": "Who's your hype person? Tell me in the comments.\nSend this to the friend who says 'nice.'\n\nYour friend texts 'I got the job!' and you type 'congrats.' Good news feels like the easy part, but how you answer it counts too. In 2004, Shelly Gable, Harry Reis, Emily Impett and Evan Asher studied how people respond when someone shares good news, including 59 dating couples. Responding actively and constructively (excited, curious, asking questions) went with more commitment, satisfaction, intimacy and trust; enthusiastic responses were linked to higher relationship well-being. So skip the flat 'congrats': 'No way! When do you start?'\n\nStudy: Gable, Reis, Impett & Asher (2004), 'What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events', Journal of Personality and Social Psychology 87(2), 228-245.\n\n#psychology #relationships #friendship #goodnews #shorts",
+  "tags": [
+   "active constructive responding",
+   "capitalization",
+   "good news",
+   "relationships",
+   "friendship",
+   "psychology",
+   "Shelly Gable",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "XGNews",
+   "chunks": [
+    [
+     "Your friend texts:"
+    ],
+    [
+     "'I got"
+    ],
+    [
+     "the JOB!'",
+     {
+      "emph": "JOB"
+     }
+    ],
+    [
+     "You type"
+    ],
+    [
+     "'congrats.'"
+    ]
+   ],
+   "text": "Your friend texts: 'I got the JOB!' You type 'congrats.'",
+   "tone": "casual, a little flat",
+   "hud": {
+    "title": "MINUTE 0",
+    "clock": 0,
+    "count": 1,
+    "count_beat": 4
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "XGEasy",
+   "chunks": [
+    [
+     "Good news"
+    ],
+    [
+     "is easy,"
+    ],
+    [
+     "right?"
+    ],
+    [
+     "Bad news"
+    ],
+    [
+     "is the real"
+    ],
+    [
+     "TEST.",
+     {
+      "emph": "TEST"
+     }
+    ]
+   ],
+   "text": "Good news is easy, right? Bad news is the real TEST.",
+   "tone": "reasonable, leading",
+   "hud": {
+    "title": "MINUTE 1",
+    "clock": 60
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "XGTwist",
+   "chunks": [
+    [
+     "Not quite."
+    ],
+    [
+     "How you answer"
+    ],
+    [
+     "GOOD news",
+     {
+      "emph": "GOOD"
+     }
+    ],
+    [
+     "counts too."
+    ]
+   ],
+   "text": "Not quite. How you answer GOOD news counts too.",
+   "tone": "surprised, firm",
+   "hud": {
+    "title": "THE TWIST"
+   },
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "XGStudy",
+   "chunks": [
+    [
+     "2004:"
+    ],
+    [
+     "59 dating"
+    ],
+    [
+     "COUPLES,",
+     {
+      "emph": "COUPLES"
+     }
+    ],
+    [
+     "and how"
+    ],
+    [
+     "they answer"
+    ],
+    [
+     "good news."
+    ]
+   ],
+   "text": "2004: 59 dating COUPLES, and how they answer good news.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   },
+   "say": "Twenty oh four: fifty-nine dating COUPLES, and how they answer good news."
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "XGFour",
+   "chunks": [
+    [
+     "Only EXCITED,",
+     {
+      "emph": "EXCITED"
+     }
+    ],
+    [
+     "curious replies"
+    ],
+    [
+     "went with"
+    ],
+    [
+     "more trust"
+    ],
+    [
+     "and satisfaction."
+    ]
+   ],
+   "text": "Only EXCITED, curious replies went with more trust and satisfaction.",
+   "tone": "matter-of-fact, then warm",
+   "hud": {
+    "title": "THE RESULT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "XGName",
+   "chunks": [
+    [
+     "It's called"
+    ],
+    [
+     "active-constructive"
+    ],
+    [
+     "RESPONDING.",
+     {
+      "emph": "RESPONDING"
+     }
+    ],
+    [
+     "Their win,"
+    ],
+    [
+     "your excitement."
+    ]
+   ],
+   "text": "It's called active-constructive RESPONDING. Their win, your excitement.",
+   "tone": "confident, explaining",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "XGRewrite",
+   "chunks": [
+    [
+     "You delete"
+    ],
+    [
+     "'congrats.'"
+    ],
+    [
+     "You type:"
+    ],
+    [
+     "'NO WAY!",
+     {
+      "emph": "NO WAY"
+     }
+    ],
+    [
+     "When do"
+    ],
+    [
+     "you start?'"
+    ]
+   ],
+   "text": "You delete 'congrats.' You type: 'NO WAY! When do you start?'",
+   "tone": "playful, then excited",
+   "hud": {
+    "title": "MINUTE 2",
+    "clock": 120,
+    "run": true,
+    "count": 2,
+    "count_beat": 3
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "XGShare",
+   "chunks": [
+    [
+     "Who's your"
+    ],
+    [
+     "hype person?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who says"
+    ],
+    [
+     "'NICE.'",
+     {
+      "emph": "NICE"
+     }
+    ]
+   ],
+   "text": "Who's your hype person? Send this to the friend who says 'NICE.'",
+   "tone": "warmly, mischievously",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ]
+}
