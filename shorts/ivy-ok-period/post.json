@@ -13,5 +13,10 @@
  "errors": {},
  "engine": "elevenlabs",
  "voice_name": "ElevenLabs Jessica",
- "duration": 50.9
+ "duration": 50.9,
+ "links": {
+  "youtube": "https://www.youtube.com/shorts/UTFmKHUrOGo",
+  "instagram": "https://www.instagram.com/reel/DgtkKzaRR-Y/",
+  "tiktok": "https://tiktok.com/@shivam.sharma85/video/7717133958898584863"
+ }
 }

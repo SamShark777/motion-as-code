@@ -1,0 +1,17 @@
+{
+ "no": 281,
+ "slug": "letterboxd-status-quo",
+ "date": "2026-12-09",
+ "slot": "09:00",
+ "due": "2026-12-09T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-09/letterboxd-status-quo.mp4",
+ "buffer": {
+  "youtube": "6b195ab239b2f95cd67f1b19",
+  "instagram": "6b195ab3413e1cefeb0eb05d",
+  "tiktok": "6b195ab3413e1cefeb0eb0a1"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 34.1
+}
