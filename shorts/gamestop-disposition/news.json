@@ -1,0 +1,162 @@
+{
+ "slug": "gamestop-disposition",
+ "masthead": "THU · DEC 10",
+ "music": "1ec6b9c6c5.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just watched GameStop dump all its Bitcoin at a loss, and you're laughing.",
+   "board": {
+    "headline": "GAMESTOP\nSELLS BTC",
+    "chips": [
+     {
+      "text": "ALL OF IT",
+      "color": "mus",
+      "at": 1.5
+     },
+     {
+      "text": "AT A LOSS ▼",
+      "color": "red",
+      "at": 2.6
+     },
+     {
+      "text": "LOL ↑",
+      "color": "paper",
+      "at": 3.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Filing: 4,710 Bitcoin bought for $500 million. About 3,858 sold for $329 million.",
+   "say": "Filing: forty-seven hundred Bitcoin bought for five hundred million. About thirty-eight hundred sold for three twenty-nine million.",
+   "board": {
+    "card": {
+     "title": "10-Q · FILED DEC 8",
+     "body": "Now holds zero. No reason given."
+    },
+    "chips": [
+     {
+      "text": "BOUGHT: $500M",
+      "color": "paper",
+      "at": 1.0
+     },
+     {
+      "text": "SOLD: ~$329M",
+      "color": "red",
+      "at": 4.0
+     },
+     {
+      "text": "0 BTC LEFT",
+      "color": "mus",
+      "at": 6.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "brow": "down",
+   "text": "Paper hands! I'd never sell at a loss.",
+   "board": {
+    "big": {
+     "text": "PAPER\nHANDS?!",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "DIAMOND HANDS 💎",
+      "color": "teal",
+      "at": 1.1
+     },
+     {
+      "text": "NEVER SELLING!",
+      "color": "paper",
+      "at": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "brow": "up",
+   "text": "That's the disposition effect. Shefrin and Statman, 1985: we sell winners too early and ride losers too long.",
+   "say": "That's the disposition effect. Shefrin and Statman, nineteen eighty-five: we sell winners too early and ride losers too long.",
+   "board": {
+    "big": {
+     "text": "DISPOSITION\nEFFECT",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "SHEFRIN & STATMAN · 1985",
+      "color": "mus",
+      "at": 1.7
+     },
+     {
+      "text": "WINNERS: SOLD",
+      "color": "teal",
+      "at": 4.0
+     },
+     {
+      "text": "LOSERS: HELD",
+      "color": "red",
+      "at": 5.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Selling makes the loss real, so most of us never do.",
+   "board": {
+    "bar": {
+     "label": "SELLING A LOSER",
+     "sub": "your brain: OUCH. HOLD.",
+     "fill": 0.12
+    },
+    "stamp": {
+     "text": "LOSS = REAL",
+     "at": 1.0
+    },
+    "chips": [
+     {
+      "text": "MOST OF US: NEVER",
+      "color": "paper",
+      "at": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So the joke's on me and my 2021 meme coins?",
+   "say": "So the joke's on me and my twenty twenty-one meme coins?",
+   "board": {
+    "big": {
+     "text": "WHO'S\nLAUGHING?",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "MY MEME COINS ▼",
+      "color": "red",
+      "at": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Smart exit or panic sell? Vote below.",
+   "board": {
+    "vote": [
+     "SMART EXIT",
+     "PANIC SELL",
+     "TOO EARLY?"
+    ]
+   }
+  }
+ ]
+}

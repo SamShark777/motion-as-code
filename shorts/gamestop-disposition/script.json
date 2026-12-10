@@ -1,0 +1,30 @@
+{
+ "slug": "gamestop-disposition",
+ "no": 283,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "note": "Confirmed (GameStop 10-Q for quarter ended Oct 31 2026, filed Dec 8; Investing.com/Yahoo Dec 8; Unchained Dec 9): bought 4,710 BTC for $500M in Q2 fiscal 2025; in the quarter sold ~3,858.0 BTC for $328.7M cash, delivered ~863.6 BTC to settle covered calls; held no bitcoin at quarter-end; no reason given. 'At a loss' = cash proceeds avg ~$85.2K/BTC vs ~$106K avg cost (~20% below; own arithmetic). Nothing alleged. Disposition effect: Shefrin & Statman 1985, Journal of Finance 40(3). Gus's meme coins are a joke, no figure.",
+ "post": {
+  "title": "GameStop Dumped Its Bitcoin. Why You Never Would. #shorts",
+  "description": "GameStop's quarterly filing (Dec 8) shows it bought 4,710 Bitcoin for $500 million in 2025 and sold about 3,858 of them for about $329 million last quarter; the rest went to settle options and it now holds none. The company gave no reason for the sale. Gus and Nell talk about the disposition effect: we sell winners too early and ride losers too long, because selling makes the loss real (Shefrin & Statman, 1985). Smart exit or panic sell? Comment below. Sources: GameStop SEC 10-Q (quarter ended Oct 31, 2026, filed Dec 8); Investing.com via Yahoo Finance (Dec 8, 2026); Unchained (Dec 9, 2026). Music: \"Itty Bitty 8 Bit\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #gamestop #bitcoin #investing #shorts",
+  "tags": [
+   "GameStop",
+   "Bitcoin",
+   "disposition effect",
+   "loss aversion",
+   "investing psychology",
+   "psychology",
+   "news"
+  ]
+ }
+}
