@@ -1,0 +1,17 @@
+{
+ "no": 249,
+ "slug": "ivy-ugly-mug",
+ "date": "2026-12-10",
+ "slot": "19:00",
+ "due": "2026-12-11T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-10/ivy-ugly-mug.mp4",
+ "buffer": {
+  "youtube": "6b1a45ab263843d08b45426b",
+  "instagram": "6b1a45abea9a707d3949ca30",
+  "tiktok": "6b1a45acea9a707d3949ca32"
+ },
+ "errors": {},
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 35.7
+}
