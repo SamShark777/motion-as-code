@@ -1,0 +1,17 @@
+{
+ "no": 282,
+ "slug": "night-call-cinema",
+ "date": "2026-12-10",
+ "slot": "16:30",
+ "due": "2026-12-11T00:30:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-10/night-call-cinema.mp4",
+ "buffer": {
+  "youtube": "6b1a7895ededef7c06f21b84",
+  "instagram": "6b1a789665cd15da0356daec",
+  "tiktok": "6b1a78979e60d6d5f6968dfa"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 31.4
+}
