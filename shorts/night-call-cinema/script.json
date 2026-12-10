@@ -1,0 +1,38 @@
+{
+ "slug": "night-call-cinema",
+ "no": 282,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "question": "Would you have hung up?",
+ "music": "Mysterioso March",
+ "note": "Cinematic story No. 5. Hofling, Brotzman, Dalrymple, Graves & Pierce (1966), 'An experimental study in nurse-physician relationships', J. Nervous and Mental Disease 143(2):171-180. A caller calling himself 'Dr. Smith' (psychiatry dept, unknown to the nurses) phoned 22 night-duty nurses and ordered 20 mg of 'Astroten' (fictional placebo, not on the ward list) for 'Mr. Jones'; label stated max daily dose 10 mg; hospital rules forbade telephone orders; he'd sign later. 21 of 22 began to give it; an observer stopped each before the drug reached a patient. Comparison group asked hypothetically: 10 of 12 graduate nurses and all 21 student nurses said they would refuse. Caveat: Rank & Jacobson (1977) with a familiar drug (Valium), a real doctor's name and colleagues to consult found 2 of 18. Sources checked: en.wikipedia.org/wiki/Hofling_hospital_experiment, simplypsychology.org/hofling-obedience.html, psnet.ahrq.gov (AHRQ PSNet summary).",
+ "lines": [
+  "Imagine it's night on your ward, and a doctor you've never met is calling.",
+  "He orders twenty milligrams of Astroten, right now.",
+  "The label says ten is the maximum.",
+  "And phone orders are against the rules.",
+  "In 1966, Charles Hofling tested this on twenty-two real nurses.",
+  "Asked beforehand, ten of twelve nurses said they'd refuse.",
+  "On the real calls, twenty-one of twenty-two started to give it.",
+  "A hidden observer stopped them every time.",
+  "Would you have hung up? Comment below."
+ ],
+ "post": {
+  "title": "A Stranger Phoned an Overdose Order. 21 of 22 Nurses Obeyed. #shorts",
+  "description": "Would you have hung up? Comment below.\n\n1966: a doctor none of them had met phoned 22 nurses on night duty and ordered 20 mg of \"Astroten\", a drug not on the ward list, whose label said the maximum daily dose was 10 mg. Phone orders broke hospital rules. Asked in advance, 10 of 12 nurses said they would refuse. On the real calls, 21 of the 22 started to give it. A hidden observer stopped every one before anything reached a patient.\n\nSource: Hofling et al., 1966 (\"An experimental study in nurse-physician relationships\").\nMusic: \"Mysterioso March\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #obedience #authority #socialpsychology #shorts",
+  "tags": [
+   "Hofling hospital experiment",
+   "obedience to authority",
+   "nurse experiment 1966",
+   "psychology",
+   "social psychology",
+   "Astroten"
+  ]
+ }
+}
