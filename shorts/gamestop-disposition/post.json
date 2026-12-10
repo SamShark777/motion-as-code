@@ -1,0 +1,18 @@
+{
+ "no": 283,
+ "slug": "gamestop-disposition",
+ "date": "2026-12-10",
+ "slot": "09:00",
+ "due": "2026-12-10T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-10/gamestop-disposition.mp4",
+ "buffer": {
+  "instagram": "6b1aab09c25757311ffca2b3",
+  "tiktok": "6b1aab0ac25757311ffca2ce"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (3). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 34.4
+}
