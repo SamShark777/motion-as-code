@@ -1,0 +1,17 @@
+{
+ "no": 284,
+ "slug": "dow-myopic-loss",
+ "date": "2026-12-11",
+ "slot": "09:00",
+ "due": "2026-12-11T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-11/dow-myopic-loss.mp4",
+ "buffer": {
+  "youtube": "6b1bfd51eadb57b0699b63a3",
+  "instagram": "6b1bfd5184fb75f544028cf9",
+  "tiktok": "6b1bfd5284fb75f544028d08"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 35.2
+}
