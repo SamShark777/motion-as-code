@@ -1,0 +1,277 @@
+{
+ "slug": "lila-hot-chocolate",
+ "no": 259,
+ "format": "retro",
+ "look": "retro",
+ "series": "Lila",
+ "episode": 16,
+ "cast": [
+  "lila",
+  "arthur",
+  "doubt"
+ ],
+ "title": [
+  "Hot",
+  "Chocolate"
+ ],
+ "credit": "Kumar & Epley · 2023",
+ "handle": "@aroundthestrangeai",
+ "thumb_text": "It's Not 'Nothing'",
+ "thumb_emph": "Nothing",
+ "thumb_mood": "worried",
+ "music_vibe": "warm",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Cold morning, a spare hot chocolate, and a frozen coworker.",
+  "lean": "pain",
+  "snapback": "Wrong. It lands BIGGER than you think."
+ },
+ "relate": "barnum",
+ "question": "Who'd get yours?",
+ "share": "Send this to the friend who says 'it's nothing.'",
+ "post": {
+  "title": "That Small Kindness Isn't 'Nothing' #shorts",
+  "description": "Who'd get yours? Tell me in the comments.\nSend this to the friend who says 'it's nothing.'\n\nYou almost don't hand over the spare hot chocolate because it's 'nothing'. Amit Kumar and Nicholas Epley tested exactly that: in Chicago's Maggie Daley Park on a cold day, people gave a hot chocolate to a stranger and predicted how the stranger would feel. On a scale from -5 to +5, givers guessed about 2.7; recipients reported about 3.5. Across their studies, people undervalued how much small acts of kindness mean to the person receiving them: givers focus on the thing, recipients feel the warmth.\n\nStudy: Kumar & Epley (2023), 'A little good goes an unexpectedly long way: Underestimating the positive impact of kindness on recipients', Journal of Experimental Psychology: General 152(1) (published online 2022).\n\n#psychology #kindness #randomactsofkindness #overthinking #shorts",
+  "tags": [
+   "kindness",
+   "random acts of kindness",
+   "undervaluing kindness",
+   "hot chocolate study",
+   "overthinking",
+   "psychology",
+   "Nicholas Epley",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "KCHook",
+   "chunks": [
+    [
+     "Cold morning."
+    ],
+    [
+     "You've got"
+    ],
+    [
+     "a spare"
+    ],
+    [
+     "hot CHOCOLATE.",
+     {
+      "emph": "CHOCOLATE"
+     }
+    ],
+    [
+     "Arthur looks"
+    ],
+    [
+     "frozen."
+    ]
+   ],
+   "text": "Cold morning. You've got a spare hot CHOCOLATE. Arthur looks frozen.",
+   "tone": "cosy, observant",
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "KCDoubt",
+   "chunks": [
+    [
+     "It's nothing,"
+    ],
+    [
+     "right?"
+    ],
+    [
+     "Maybe even"
+    ],
+    [
+     "WEIRD.",
+     {
+      "emph": "WEIRD"
+     }
+    ]
+   ],
+   "text": "It's nothing, right? Maybe even WEIRD.",
+   "tone": "whispers, hesitant"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "KCTwist",
+   "chunks": [
+    [
+     "Wrong."
+    ],
+    [
+     "It lands"
+    ],
+    [
+     "BIGGER",
+     {
+      "emph": "BIGGER"
+     }
+    ],
+    [
+     "than you think."
+    ]
+   ],
+   "text": "Wrong. It lands BIGGER than you think.",
+   "tone": "surprised, firm",
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "KCStudy",
+   "chunks": [
+    [
+     "Chicago park:"
+    ],
+    [
+     "givers handed out"
+    ],
+    [
+     "hot chocolate"
+    ],
+    [
+     "and guessed"
+    ],
+    [
+     "the MOOD.",
+     {
+      "emph": "MOOD"
+     }
+    ]
+   ],
+   "text": "Chicago park: givers handed out hot chocolate and guessed the MOOD.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "KCResult",
+   "chunks": [
+    [
+     "Givers guessed"
+    ],
+    [
+     "2.7."
+    ],
+    [
+     "Strangers reported"
+    ],
+    [
+     "3.5.",
+     {
+      "emph": "3.5"
+     }
+    ]
+   ],
+   "text": "Givers guessed 2.7. Strangers reported 3.5.",
+   "say": "Givers guessed two point seven. Strangers reported THREE point five.",
+   "tone": "matter-of-fact, then surprised",
+   "capY": 1600
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "KCName",
+   "chunks": [
+    [
+     "We undervalue"
+    ],
+    [
+     "kindness:"
+    ],
+    [
+     "you judge"
+    ],
+    [
+     "the drink,"
+    ],
+    [
+     "they feel"
+    ],
+    [
+     "the WARMTH.",
+     {
+      "emph": "WARMTH"
+     }
+    ]
+   ],
+   "text": "We undervalue kindness: you judge the drink, they feel the WARMTH.",
+   "tone": "warm, explaining"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "KCPayoff",
+   "chunks": [
+    [
+     "You hand"
+    ],
+    [
+     "it over."
+    ],
+    [
+     "Arthur thaws."
+    ],
+    [
+     "The Doubt"
+    ],
+    [
+     "goes QUIET.",
+     {
+      "emph": "QUIET"
+     }
+    ]
+   ],
+   "text": "You hand it over. Arthur thaws. The Doubt goes QUIET.",
+   "tone": "gentle, satisfied"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "KCEnd",
+   "chunks": [
+    [
+     "Who'd get yours?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who says"
+    ],
+    [
+     "'it's NOTHING.'",
+     {
+      "emph": "NOTHING"
+     }
+    ]
+   ],
+   "text": "Who'd get yours? Send this to the friend who says 'it's NOTHING.'",
+   "tone": "warmly, mischievously"
+  }
+ ]
+}

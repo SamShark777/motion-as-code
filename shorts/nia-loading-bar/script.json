@@ -1,0 +1,270 @@
+{
+ "slug": "nia-loading-bar",
+ "no": 261,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Nia",
+ "episode": 7,
+ "cast": [
+  "nia",
+  "theo"
+ ],
+ "title": [
+  "Loading",
+  "Bar"
+ ],
+ "credit": "Buell & Norton · 2011",
+ "handle": "@aroundthestrangeai",
+ "thumb_text": "Why Slow Sites Feel Better",
+ "thumb_emph": "Slow",
+ "thumb_mood": "surprised",
+ "music_vibe": "playful",
+ "pattern": "Character story",
+ "thumb_scene": 2,
+ "hook": {
+  "context": "You book flights: Site A is instant, Site B makes you wait.",
+  "lean": "proof",
+  "snapback": "Not if B shows its WORK."
+ },
+ "relate": "barnum",
+ "question": "Would you wait?",
+ "share": "Send this to anyone who hates loading bars.",
+ "post": {
+  "title": "Why You Trust the Slow Website More #shorts",
+  "description": "Would you wait? Tell me in the comments.\nSend this to anyone who hates loading bars.\n\nSite A gives you flights instantly; Site B makes you wait. Fast should win. In 2011, Ryan Buell and Michael Norton (Harvard Business School) tested simulated travel websites: when the site showed the work it was doing while people waited, they valued it more. In one study, given a choice between instant results and a 30-second wait with identical results, 62% chose to wait when the site showed its work, versus 42% when it was a blank wait. It's called the labor illusion: we value visible effort. (It has limits: very long waits still hurt.)\n\nStudy: Buell & Norton (2011), 'The labor illusion: How operational transparency increases perceived value', Management Science 57(9), 1564-1579.\n\n#psychology #laborillusion #ux #overthinking #shorts",
+  "tags": [
+   "labor illusion",
+   "operational transparency",
+   "loading bar",
+   "UX psychology",
+   "waiting",
+   "psychology",
+   "Michael Norton",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "LIHook",
+   "chunks": [
+    [
+     "You book"
+    ],
+    [
+     "flights."
+    ],
+    [
+     "Site A"
+    ],
+    [
+     "is INSTANT.",
+     {
+      "emph": "INSTANT"
+     }
+    ],
+    [
+     "Site B"
+    ],
+    [
+     "makes you wait."
+    ]
+   ],
+   "text": "You book flights. Site A is INSTANT. Site B makes you wait.",
+   "tone": "casual, curious",
+   "cam": [
+    540,
+    800,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "LIPredict",
+   "chunks": [
+    [
+     "Fast wins,"
+    ],
+    [
+     "right?"
+    ],
+    [
+     "Nobody loves"
+    ],
+    [
+     "a loading BAR.",
+     {
+      "emph": "BAR"
+     }
+    ]
+   ],
+   "text": "Fast wins, right? Nobody loves a loading BAR.",
+   "tone": "reasonable, leading"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "LITwist",
+   "chunks": [
+    [
+     "Not if B"
+    ],
+    [
+     "shows its"
+    ],
+    [
+     "WORK.",
+     {
+      "emph": "WORK"
+     }
+    ]
+   ],
+   "text": "Not if B shows its WORK.",
+   "tone": "surprised, firm",
+   "cam": [
+    540,
+    760,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "LIStudy",
+   "chunks": [
+    [
+     "2011:"
+    ],
+    [
+     "a travel site"
+    ],
+    [
+     "showed its"
+    ],
+    [
+     "SEARCHES,",
+     {
+      "emph": "SEARCHES"
+     }
+    ],
+    [
+     "or a"
+    ],
+    [
+     "blank wait."
+    ]
+   ],
+   "text": "2011: a travel site showed its SEARCHES, or a blank wait.",
+   "say": "Twenty eleven: a travel site showed its SEARCHES, or a blank wait.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "LIResult",
+   "chunks": [
+    [
+     "Showing the work,"
+    ],
+    [
+     "62% chose"
+    ],
+    [
+     "waiting over"
+    ],
+    [
+     "INSTANT.",
+     {
+      "emph": "INSTANT"
+     }
+    ]
+   ],
+   "text": "Showing the work, 62% chose waiting over INSTANT.",
+   "say": "Showing the work, sixty-two percent chose waiting over INSTANT.",
+   "tone": "matter-of-fact, then surprised"
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "LIName",
+   "chunks": [
+    [
+     "It's the"
+    ],
+    [
+     "labor ILLUSION:",
+     {
+      "emph": "ILLUSION"
+     }
+    ],
+    [
+     "we value"
+    ],
+    [
+     "visible effort."
+    ]
+   ],
+   "text": "It's the labor ILLUSION: we value visible effort.",
+   "tone": "confident, explaining"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "LIPayoff",
+   "chunks": [
+    [
+     "So you"
+    ],
+    [
+     "wait for B."
+    ],
+    [
+     "Same flights."
+    ],
+    [
+     "They feel"
+    ],
+    [
+     "EARNED.",
+     {
+      "emph": "EARNED"
+     }
+    ]
+   ],
+   "text": "So you wait for B. Same flights. They feel EARNED.",
+   "tone": "wry, satisfied"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "LIEnd",
+   "chunks": [
+    [
+     "Would you?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to anyone"
+    ],
+    [
+     "who hates"
+    ],
+    [
+     "loading BARS.",
+     {
+      "emph": "BARS"
+     }
+    ]
+   ],
+   "text": "Would you? Send this to anyone who hates loading BARS.",
+   "tone": "warmly, mischievously"
+  }
+ ]
+}

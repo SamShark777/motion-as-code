@@ -26,7 +26,8 @@
     "ep 11 (mae-meeting-nod): nods along in Otto's jargon meeting",
     "ep 12 (arthur-rainy-trip, with Mae): smiles at a photo of the worst camping trip ever (rain all week, flooded tent); fading affect bias (Walker, Vogl & Thompson 1997); 'Camping again?' 'Obviously.'",
     "ep 13 (arthur-five-replay-signs, with The Critic; signs-list): day three of the same worry; 5 signs your brain is on replay; rumination drops after a 90-minute nature walk vs traffic (Bratman et al. 2015 PNAS); takes the park, the Critic goes quiet",
-    "ep 14 (arthur-half-call, with Otto; pattern: test): Otto takes a phone call beside him and he can't think; halfalogue (Emberson, Lupyan, Goldstein & Spivey 2010, Cornell: hearing one side of a call hurt attention tasks, both sides didn't; the missing half can't be predicted); not the volume"
+    "ep 14 (arthur-half-call, with Otto; pattern: test): Otto takes a phone call beside him and he can't think; halfalogue (Emberson, Lupyan, Goldstein & Spivey 2010, Cornell: hearing one side of a call hurt attention tasks, both sides didn't; the missing half can't be predicted); not the volume",
+    "ep 15 cameo (lila-hot-chocolate): frozen at 7:50 AM, thaws when Lila hands him the spare hot chocolate"
    ]
   },
   "critic": {
@@ -125,7 +126,8 @@
     "ep 12 (lila-payday-coffee, with Otto): payday headphones buzz lasts an hour; prosocial spending (Dunn, Aknin & Norton 2008); buys Otto a coffee, best five bucks all week",
     "ep 13 (lila-next-desk, with Mae): new work best friend is Mae from the next desk; proximity effect (Festinger, Schachter & Back 1950, MIT Westgate: next-door neighbours, stairway flats made friends upstairs); Lila moves desks, Mae walks over anyway",
     "ep 14 (otto-lunch-talker): buried under Otto's monologue at lunch; stays for dessert once he asks a follow-up",
-    "ep 15 (lila-froze-pitch, with Mae + The Doubt; signs-list): froze mid-presentation and replayed it all week; '3 signs you think people judge you harder than they do' (cut to 9 lines, 84 words, 2026-12-01); harsh-judgment illusion (Savitsky, Epley & Gilovich 2001: observers judged mishaps less harshly than people expected); Mae: 'What freeze? Your pitch was good.'"
+    "ep 15 (lila-froze-pitch, with Mae + The Doubt; signs-list): froze mid-presentation and replayed it all week; '3 signs you think people judge you harder than they do' (cut to 9 lines, 84 words, 2026-12-01); harsh-judgment illusion (Savitsky, Epley & Gilovich 2001: observers judged mishaps less harshly than people expected); Mae: 'What freeze? Your pitch was good.'",
+    "ep 16 (lila-hot-chocolate, with Arthur + The Doubt): cold morning, spare hot chocolate, Arthur frozen; The Doubt whispers 'it's nothing, maybe weird'; kindness underestimated (Kumar & Epley 2023: Chicago park, givers guessed recipients' mood ~2.7, recipients reported ~3.5 on -5..+5); hands it over, Arthur thaws"
    ]
   },
   "doubt": {
@@ -144,7 +146,8 @@
     "ep 5 (mae-five-safe-signs, with Mae): rides Mae's shoulder past the audition door, shouts 'WHAT IF?'; shrinks to a pea when she signs up",
     "ep 6 (mae-said-no): whispers 'he's furious, he'll never invite you again' from Mae's shoulder; shrinks to a pea when Otto shrugs",
     "ep 7 (lila-froze-pitch): whispers 'THEY ALL SAW' over the room in your head",
-    "ep 8 (mae-bedtime-list): reads Mae's to-do list aloud from a scroll at 11 PM; once she writes it down the scroll is blank and he dozes off"
+    "ep 8 (mae-bedtime-list): reads Mae's to-do list aloud from a scroll at 11 PM; once she writes it down the scroll is blank and he dozes off",
+    "ep 9 (lila-hot-chocolate): whispers 'IT'S NOTHING… WEIRD?' to Lila about a spare hot chocolate; dozes off once she hands it over"
    ]
   }
  }

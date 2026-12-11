@@ -28,10 +28,10 @@
  },
  "relate": "barnum",
  "question": "A or B?",
- "share": "Send this to the coworker who takes calls at their desk.",
+ "share": "Send this to the coworker who calls at their desk.",
  "post": {
   "title": "Why Half a Phone Call Is So Distracting #shorts",
-  "description": "A or B: what breaks your focus more, a full conversation or half of one? Tell me in the comments.\nSend this to the coworker who takes calls at their desk.\n\nYour boss takes a call beside you and you can't think. It's not the volume. In a Cornell study, Lauren Emberson, Gary Lupyan, Michael Goldstein and Michael Spivey recorded a phone conversation and played it to people doing attention tasks (like tracking a moving dot). Hearing both sides didn't hurt their performance; hearing only one side, a 'halfalogue', made them much worse. As Emberson put it, half a conversation is distracting 'because we are unable to predict the succession of speech.'\n\nStudy: Emberson, Lupyan, Goldstein & Spivey (2010), 'Overheard cell-phone conversations: When less speech is more distracting', Psychological Science (doi:10.1177/0956797610382126).\n\n#psychology #focus #office #halfalogue #shorts",
+  "description": "A or B: what breaks your focus more, a full conversation or half of one? Tell me in the comments.\nSend this to the coworker who calls at their desk.\n\nYour boss takes a call beside you and you can't think. It's not the volume. In a Cornell study, Lauren Emberson, Gary Lupyan, Michael Goldstein and Michael Spivey recorded a phone conversation and played it to people doing attention tasks (like tracking a moving dot). Hearing both sides didn't hurt their performance; hearing only one side, a 'halfalogue', made them much worse. As Emberson put it, half a conversation is distracting 'because we are unable to predict the succession of speech.'\n\nStudy: Emberson, Lupyan, Goldstein & Spivey (2010), 'Overheard cell-phone conversations: When less speech is more distracting', Psychological Science (doi:10.1177/0956797610382126).\n\n#psychology #focus #office #halfalogue #shorts",
   "tags": [
    "halfalogue",
    "phone calls",
@@ -57,7 +57,7 @@
      "takes a call"
     ],
     [
-     "beside you."
+     "nearby."
     ],
     [
      "You can't"
@@ -69,7 +69,7 @@
      }
     ]
    ],
-   "text": "Your boss takes a call beside you. You can't THINK.",
+   "text": "Your boss takes a call nearby. You can't THINK.",
    "tone": "tired, irritated",
    "cam": [
     540,
@@ -87,7 +87,7 @@
      "Pause and pick."
     ],
     [
-     "Worse for focus?"
+     "Worse?"
     ],
     [
      "A: a full"
@@ -105,7 +105,7 @@
      "of one."
     ]
    ],
-   "text": "Pause and pick. Worse for focus? A: a full conversation. B: HALF of one.",
+   "text": "Pause and pick. Worse? A: a full conversation. B: HALF of one.",
    "tone": "curious, playfully"
   },
   {
@@ -178,7 +178,7 @@
      "No drop."
     ],
     [
-     "Just one side?"
+     "One side?"
     ],
     [
      "Much WORSE.",
@@ -187,7 +187,7 @@
      }
     ]
    ],
-   "text": "Both sides? No drop. Just one side? Much WORSE.",
+   "text": "Both sides? No drop. One side? Much WORSE.",
    "tone": "matter-of-fact, then surprised"
   },
   {
@@ -260,7 +260,7 @@
      "to the coworker"
     ],
     [
-     "who takes calls"
+     "who calls"
     ],
     [
      "at their DESK.",
@@ -269,7 +269,7 @@
      }
     ]
    ],
-   "text": "A or B? Send this to the coworker who takes calls at their DESK.",
+   "text": "A or B? Send this to the coworker who calls at their DESK.",
    "tone": "warmly, mischievously"
   }
  ]

@@ -28,10 +28,10 @@
  },
  "relate": "barnum",
  "question": "Would you press it?",
- "share": "Send this to the friend who can't sit still.",
+ "share": "Send this to anyone who can't sit still.",
  "post": {
   "title": "They'd Rather Shock Themselves Than Sit With Their Thoughts #shorts",
-  "description": "Would you press it? Tell me in the comments.\nSend this to the friend who can't sit still.\n\nYour phone dies and it's fifteen minutes with just your thoughts. In 2014, Timothy Wilson and colleagues (University of Virginia and Harvard) found people across 11 studies mostly didn't enjoy 6 to 15 minutes alone with nothing to do but think. In one study, people sat alone for 15 minutes with a button that gave a mild electric shock they had already said they would pay to avoid. 67% of men (12 of 18) and 25% of women (6 of 24) shocked themselves at least once. As the authors put it: 'The untutored mind does not like to be alone with itself.'\n\nStudy: Wilson, Reinhard, Westgate, Gilbert, Ellerbeck, Hahn, Brown & Shaked (2014), 'Just think: The challenges of the disengaged mind', Science 345(6192), 75-77.\n\n#psychology #overthinking #boredom #mindwandering #shorts",
+  "description": "Would you press it? Tell me in the comments.\nSend this to anyone who can't sit still.\n\nYour phone dies and it's fifteen minutes with just your thoughts. In 2014, Timothy Wilson and colleagues (University of Virginia and Harvard) found people across 11 studies mostly didn't enjoy 6 to 15 minutes alone with nothing to do but think. In one study, people sat alone for 15 minutes with a button that gave a mild electric shock they had already said they would pay to avoid. 67% of men (12 of 18) and 25% of women (6 of 24) shocked themselves at least once. As the authors put it: 'The untutored mind does not like to be alone with itself.'\n\nStudy: Wilson, Reinhard, Westgate, Gilbert, Ellerbeck, Hahn, Brown & Shaked (2014), 'Just think: The challenges of the disengaged mind', Science 345(6192), 75-77.\n\n#psychology #overthinking #boredom #mindwandering #shorts",
   "tags": [
    "just think study",
    "alone with your thoughts",
@@ -57,10 +57,10 @@
      "Fifteen minutes."
     ],
     [
-     "Just you"
+     "Just"
     ],
     [
-     "and your"
+     "your"
     ],
     [
      "THOUGHTS.",
@@ -69,7 +69,7 @@
      }
     ]
    ],
-   "text": "Your phone dies. Fifteen minutes. Just you and your THOUGHTS.",
+   "text": "Your phone dies. Fifteen minutes. Just your THOUGHTS.",
    "tone": "flat, a little uneasy",
    "cam": [
     540,
@@ -108,7 +108,7 @@
    "art": "WJShock",
    "chunks": [
     [
-     "Plenty of people"
+     "Plenty"
     ],
     [
      "did."
@@ -123,7 +123,7 @@
      }
     ]
    ],
-   "text": "Plenty of people did. With an electric SHOCK.",
+   "text": "Plenty did. With an electric SHOCK.",
    "tone": "whispers, then punchy",
    "cam": [
     540,
@@ -248,7 +248,7 @@
      "your phone"
     ],
     [
-     "in every queue?"
+     "in queues?"
     ],
     [
      "Very"
@@ -260,7 +260,7 @@
      }
     ]
    ],
-   "text": "That itch to grab your phone in every queue? Very HUMAN.",
+   "text": "That itch to grab your phone in queues? Very HUMAN.",
    "tone": "warm, knowing",
    "cam": [
     540,
@@ -284,7 +284,7 @@
      "Send this"
     ],
     [
-     "to the friend"
+     "to anyone"
     ],
     [
      "who can't"
@@ -296,7 +296,7 @@
      }
     ]
    ],
-   "text": "Would you press it? Send this to the friend who can't sit STILL.",
+   "text": "Would you press it? Send this to anyone who can't sit STILL.",
    "tone": "warmly, mischievously"
   }
  ]

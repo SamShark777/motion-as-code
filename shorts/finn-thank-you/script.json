@@ -1,0 +1,303 @@
+{
+ "slug": "finn-thank-you",
+ "no": 258,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Finn",
+ "episode": 6,
+ "cast": [
+  "finn",
+  "ivy"
+ ],
+ "title": [
+  "Thank",
+  "You"
+ ],
+ "credit": "Kumar & Epley · 2018",
+ "handle": "@aroundthestrangeai",
+ "hud": {
+  "clock_label": "DRAFT OPEN FOR",
+  "count_label": "DRAFTS",
+  "count_total": 2,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "Send the Thank-You Text",
+ "thumb_emph": "Thank-You",
+ "thumb_mood": "worried",
+ "music_vibe": "warm",
+ "pattern": "Experiment log",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "You write a thank-you text to the friend who got you through, then delete it as too cheesy.",
+  "lean": "pain",
+  "snapback": "Wrong. It would've MADE their day."
+ },
+ "relate": "barnum",
+ "question": "Who's your Ivy?",
+ "share": "Send this to the friend you never thanked.",
+ "post": {
+  "title": "Delete the Thank-You Text? Don't. #shorts",
+  "description": "Who's your Ivy? Tell me in the comments.\nSend this to the friend you never thanked.\n\nYou write a thank-you text, then delete it because it feels cheesy. In 2018, Amit Kumar and Nicholas Epley had people write gratitude letters to someone who mattered to them and predict how the reader would react. Writers underestimated how positive the readers would feel and overestimated how awkward they'd feel. Psychologists call it undervaluing gratitude: the cringe is mostly on the sender's side. So send it.\n\nStudy: Kumar & Epley (2018), 'Undervaluing gratitude: Expressers misunderstand the consequences of showing appreciation', Psychological Science 29(9), 1423-1435.\n\n#psychology #gratitude #friendship #overthinking #shorts",
+  "tags": [
+   "undervaluing gratitude",
+   "gratitude",
+   "thank you",
+   "friendship",
+   "overthinking",
+   "psychology",
+   "Nicholas Epley",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "FTDraft",
+   "chunks": [
+    [
+     "You write"
+    ],
+    [
+     "a THANK-you text",
+     {
+      "emph": "THANK"
+     }
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who got"
+    ],
+    [
+     "you through."
+    ]
+   ],
+   "text": "You write a THANK-you text to the friend who got you through.",
+   "tone": "warmly, a little shy",
+   "hud": {
+    "title": "MINUTE 0",
+    "clock": 0,
+    "count": 1,
+    "count_beat": 1
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "FTDelete",
+   "chunks": [
+    [
+     "Then you"
+    ],
+    [
+     "delete it."
+    ],
+    [
+     "Too cheesy."
+    ],
+    [
+     "Too WEIRD.",
+     {
+      "emph": "WEIRD"
+     }
+    ]
+   ],
+   "text": "Then you delete it. Too cheesy. Too WEIRD.",
+   "tone": "embarrassed, quick",
+   "hud": {
+    "title": "MINUTE 4",
+    "clock": 240
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "FTTwist",
+   "chunks": [
+    [
+     "Wrong."
+    ],
+    [
+     "It would've"
+    ],
+    [
+     "MADE their day.",
+     {
+      "emph": "MADE"
+     }
+    ]
+   ],
+   "text": "Wrong. It would've MADE their day.",
+   "tone": "surprised, firm",
+   "hud": {
+    "title": "THE TWIST"
+   },
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "FTStudy",
+   "chunks": [
+    [
+     "2018:"
+    ],
+    [
+     "people wrote"
+    ],
+    [
+     "gratitude LETTERS",
+     {
+      "emph": "LETTERS"
+     }
+    ],
+    [
+     "and guessed"
+    ],
+    [
+     "the reader's reaction."
+    ]
+   ],
+   "text": "2018: people wrote gratitude LETTERS and guessed the reader's reaction.",
+   "say": "Twenty eighteen: people wrote gratitude LETTERS and guessed the reader's reaction.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "FTResult",
+   "chunks": [
+    [
+     "Readers were"
+    ],
+    [
+     "happier,"
+    ],
+    [
+     "and less"
+    ],
+    [
+     "AWKWARD,",
+     {
+      "emph": "AWKWARD"
+     }
+    ],
+    [
+     "than writers"
+    ],
+    [
+     "guessed."
+    ]
+   ],
+   "text": "Readers were happier, and less AWKWARD, than writers guessed.",
+   "tone": "matter-of-fact, then warm",
+   "hud": {
+    "title": "THE RESULT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "FTName",
+   "chunks": [
+    [
+     "It's called"
+    ],
+    [
+     "undervaluing"
+    ],
+    [
+     "GRATITUDE.",
+     {
+      "emph": "GRATITUDE"
+     }
+    ],
+    [
+     "The cringe"
+    ],
+    [
+     "is mostly yours."
+    ]
+   ],
+   "text": "It's called undervaluing GRATITUDE. The cringe is mostly yours.",
+   "tone": "confident, a little teasing",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "FTSend",
+   "chunks": [
+    [
+     "You hit send."
+    ],
+    [
+     "Ivy replies:"
+    ],
+    [
+     "'I'm SCREENSHOTTING",
+     {
+      "emph": "SCREENSHOTTING"
+     }
+    ],
+    [
+     "this.'"
+    ]
+   ],
+   "text": "You hit send. Ivy replies: 'I'm SCREENSHOTTING this.'",
+   "tone": "nervous, then delighted",
+   "hud": {
+    "title": "MINUTE 9",
+    "clock": 540,
+    "run": true,
+    "count": 2,
+    "count_beat": 0
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "FTShare",
+   "chunks": [
+    [
+     "Who's your Ivy?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "you never"
+    ],
+    [
+     "THANKED.",
+     {
+      "emph": "THANKED"
+     }
+    ]
+   ],
+   "text": "Who's your Ivy? Send this to the friend you never THANKED.",
+   "tone": "warmly, mischievously",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ]
+}

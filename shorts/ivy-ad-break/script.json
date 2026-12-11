@@ -1,0 +1,300 @@
+{
+ "slug": "ivy-ad-break",
+ "no": 260,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Ivy",
+ "episode": 10,
+ "cast": [
+  "ivy",
+  "gus"
+ ],
+ "title": [
+  "Ad",
+  "Break"
+ ],
+ "credit": "Nelson, Meyvis & Galak · 2009",
+ "handle": "@aroundthestrangeai",
+ "hud": {
+  "clock_label": "BINGING FOR",
+  "count_label": "EPISODES",
+  "count_total": 4,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "The Ads Were Helping",
+ "thumb_emph": "Helping",
+ "thumb_mood": "squint",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "You're binging a show and an ad cuts in.",
+  "lean": "pain",
+  "snapback": "No ads, obviously? It's B."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who skips every ad.",
+ "post": {
+  "title": "Ads Make Shows More Fun? Pause and Pick #shorts",
+  "description": "A or B? Tell me in the comments before you check.\nSend this to the friend who skips every ad.\n\nYou're binging a show and an ad cuts in. Which is more fun: the show with no ads, or with ads? In 2009, Leif Nelson, Tom Meyvis and Jeff Galak had people watch TV (including an episode of the sitcom Taxi) with or without commercial breaks. People disliked the ads but enjoyed the show more when it was interrupted, even though people predict they'd like uninterrupted shows more. The reason: we adapt to pleasant experiences, so each minute feels a little less enjoyable than the last, and a break resets that. Non-commercial breaks worked the same way; the authors note very fast-paced shows probably don't benefit.\n\nStudy: Nelson, Meyvis & Galak (2009), 'Enhancing the television-viewing experience through commercial interruptions', Journal of Consumer Research 36(2), 160-172.\n\n#psychology #adaptation #tv #binge #shorts",
+  "tags": [
+   "hedonic adaptation",
+   "commercial interruptions",
+   "ads",
+   "binge watching",
+   "pause and pick",
+   "psychology",
+   "Leif Nelson",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "ABHook",
+   "chunks": [
+    [
+     "You're binging"
+    ],
+    [
+     "a show."
+    ],
+    [
+     "An AD",
+     {
+      "emph": "AD"
+     }
+    ],
+    [
+     "cuts in."
+    ],
+    [
+     "You groan."
+    ]
+   ],
+   "text": "You're binging a show. An AD cuts in. You groan.",
+   "tone": "cosy, then annoyed",
+   "hud": {
+    "title": "EPISODE 3",
+    "clock": 7200,
+    "count": 3,
+    "count_beat": 0
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "ABPick",
+   "chunks": [
+    [
+     "Pause and pick."
+    ],
+    [
+     "More fun:"
+    ],
+    [
+     "A, no ads,"
+    ],
+    [
+     "or B,"
+    ],
+    [
+     "WITH ads?",
+     {
+      "emph": "WITH"
+     }
+    ]
+   ],
+   "text": "Pause and pick. More fun: A, no ads, or B, WITH ads?",
+   "tone": "curious, playfully",
+   "hud": {
+    "title": "PAUSE AND PICK",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "ABTwist",
+   "chunks": [
+    [
+     "No ads,"
+    ],
+    [
+     "obviously?"
+    ],
+    [
+     "It's B.",
+     {
+      "emph": "B"
+     }
+    ]
+   ],
+   "text": "No ads, obviously? It's B.",
+   "tone": "whispers, then firm",
+   "hud": {
+    "title": "THE TWIST"
+   },
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "ABStudy",
+   "chunks": [
+    [
+     "2009:"
+    ],
+    [
+     "a sitcom,"
+    ],
+    [
+     "with or without"
+    ],
+    [
+     "ad BREAKS.",
+     {
+      "emph": "BREAKS"
+     }
+    ]
+   ],
+   "text": "2009: a sitcom, with or without ad BREAKS.",
+   "say": "Two thousand nine: a sitcom, with or without ad BREAKS.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "ABResult",
+   "chunks": [
+    [
+     "They hated"
+    ],
+    [
+     "the ads,"
+    ],
+    [
+     "but liked"
+    ],
+    [
+     "the show MORE.",
+     {
+      "emph": "MORE"
+     }
+    ]
+   ],
+   "text": "They hated the ads, but liked the show MORE.",
+   "tone": "matter-of-fact, then surprised",
+   "hud": {
+    "title": "THE RESULT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "ABName",
+   "chunks": [
+    [
+     "You get used"
+    ],
+    [
+     "to anything,"
+    ],
+    [
+     "even fun."
+    ],
+    [
+     "A break"
+    ],
+    [
+     "RESETS it.",
+     {
+      "emph": "RESETS"
+     }
+    ]
+   ],
+   "text": "You get used to anything, even fun. A break RESETS it.",
+   "tone": "confident, explaining",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "ABPayoff",
+   "chunks": [
+    [
+     "That ad"
+    ],
+    [
+     "didn't ruin"
+    ],
+    [
+     "your episode."
+    ],
+    [
+     "It probably"
+    ],
+    [
+     "HELPED.",
+     {
+      "emph": "HELPED"
+     }
+    ]
+   ],
+   "text": "That ad didn't ruin your episode. It probably HELPED.",
+   "tone": "wry, satisfied",
+   "hud": {
+    "title": "EPISODE 4",
+    "clock": 9000,
+    "run": true,
+    "count": 4,
+    "count_beat": 4
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "ABEnd",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who skips"
+    ],
+    [
+     "EVERY ad.",
+     {
+      "emph": "EVERY"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who skips EVERY ad.",
+   "tone": "warmly, mischievously",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ]
+}
