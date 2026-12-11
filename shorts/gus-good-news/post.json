@@ -1,0 +1,17 @@
+{
+ "no": 251,
+ "slug": "gus-good-news",
+ "date": "2026-12-12",
+ "slot": "19:00",
+ "due": "2026-12-13T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-12/gus-good-news.mp4",
+ "buffer": {
+  "youtube": "6b1bb216fed779e34344c723",
+  "instagram": "6b1bb2174e88544f8592ec44",
+  "tiktok": "6b1bb218fed779e34344c724"
+ },
+ "errors": {},
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 42.7
+}
