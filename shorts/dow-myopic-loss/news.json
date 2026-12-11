@@ -1,0 +1,156 @@
+{
+ "slug": "dow-myopic-loss",
+ "masthead": "FRI · DEC 11",
+ "music": "a66d739d53.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just watched the Dow drop over 1,500 points, and you've checked your app ten times.",
+   "say": "You just watched the Dow drop over fifteen hundred points, and you've checked your app ten times.",
+   "board": {
+    "headline": "DOW DROPS\n1,500+ PTS",
+    "chips": [
+     {
+      "text": "THURSDAY",
+      "color": "paper",
+      "at": 0.6
+     },
+     {
+      "text": "▼ ~3%",
+      "color": "red",
+      "at": 1.6
+     },
+     {
+      "text": "CHECK #10",
+      "color": "mus",
+      "at": 3.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Thursday: Dow down about 3%, S&P 2.9%. Inflation 3.7%, the day after a Fed hike.",
+   "say": "Thursday. Dow down about three percent, S and P two point nine. Inflation three point seven, the day after a Fed hike.",
+   "board": {
+    "card": {
+     "title": "CONFIRMED",
+     "body": "Dow −1,587 · S&P −2.9% · Nasdaq −3%"
+    },
+    "chips": [
+     {
+      "text": "CPI 3.7%",
+      "color": "mus",
+      "at": 3.3
+     },
+     {
+      "text": "FED +0.25",
+      "color": "red",
+      "at": 4.8
+     },
+     {
+      "text": "AP · DEC 10",
+      "color": "paper",
+      "at": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So I sell everything before it gets worse, right?",
+   "brow": "down",
+   "board": {
+    "big": {
+     "text": "SELL IT ALL?",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "\"PANIC MODE\"",
+      "color": "mus",
+      "at": 0.5
+     },
+     {
+      "text": "BEFORE IT GETS WORSE",
+      "color": "paper",
+      "at": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "That's myopic loss aversion. Thaler, Tversky and Kahneman, 1997.",
+   "say": "That's myopic loss aversion. Thaler, Tversky and Kahneman, nineteen ninety-seven.",
+   "brow": "up",
+   "board": {
+    "headline": "MYOPIC LOSS\nAVERSION",
+    "chips": [
+     {
+      "text": "THALER · TVERSKY",
+      "color": "teal",
+      "at": 1.8
+     },
+     {
+      "text": "KAHNEMAN · 1997",
+      "color": "mus",
+      "at": 2.8
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Investors who checked results most often took the least risk and earned the least money.",
+   "board": {
+    "bar": {
+     "label": "CHECKED MOST OFTEN",
+     "sub": "least risk · least money",
+     "fill": 0.2
+    },
+    "chips": [
+     {
+      "text": "LEAST RISK",
+      "color": "paper",
+      "at": 2.4
+     },
+     {
+      "text": "LEAST MONEY",
+      "color": "red",
+      "at": 3.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Every check feels like a brand new loss. Zoom out.",
+   "board": {
+    "big": {
+     "text": "ZOOM OUT.",
+     "color": "teal"
+    },
+    "chips": [
+     {
+      "text": "CHECK = FRESH PAIN",
+      "color": "red",
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Be honest. How many times did you check today?",
+   "board": {
+    "vote": [
+     "ZERO",
+     "ONCE",
+     "10+"
+    ],
+    "headline": "TIMES YOU\nCHECKED?"
+   }
+  }
+ ]
+}

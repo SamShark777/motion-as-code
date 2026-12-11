@@ -1,0 +1,31 @@
+{
+ "slug": "dow-myopic-loss",
+ "no": 284,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "note": "Daily news Short 2026-12-11. CONFIRMED by AP (via Spectrum News, Dec 10, 2026) and Benzinga (Dec 11, 2026): Thu Dec 10 Dow -1,586.58 (-3.1%) to 49,148.59; S&P 500 -2.9% to 7,046.57; Nasdaq -3% to 23,334.34; November CPI +3.7% y/y released that morning; Fed raised rates a quarter point the day before (Wed Dec 9) to 4.00-4.25%. Fox Business (Dec 10, intraday) also cites AI-funding worries. Nothing alleged. Not used (single-source): Fear & Greed 'extreme fear' reading (Benzinga only). Psychology: myopic loss aversion, Thaler, Tversky, Kahneman & Schwartz 1997, QJE 112(2):647-661 - investors with the most frequent feedback took the least risk and earned the least money. Not financial advice; no buy/sell call made.",
+ "post": {
+  "title": "The Dow Dropped 1,500 Points. Stop Checking Your App. #shorts",
+  "description": "On Thursday, Dec 10, the Dow fell about 1,587 points (about 3%), the S&P 500 fell 2.9% and the Nasdaq about 3%, after November inflation came in at 3.7% a day after the Fed raised rates a quarter point. Gus wants to sell everything; Nell names myopic loss aversion: in Thaler, Tversky, Kahneman & Schwartz (1997), the investors who checked their results most often took the least risk and earned the least money. Be honest: how many times did you check today? Comment below. Not financial advice. Sources: AP via Spectrum News (Dec 10, 2026); Benzinga (Dec 11, 2026); Fox Business (Dec 10, 2026). Music: \"Gloom Horizon\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #stockmarket #dowjones #lossaversion #news #shorts",
+  "tags": [
+   "Dow Jones",
+   "stock market",
+   "myopic loss aversion",
+   "loss aversion",
+   "behavioral finance",
+   "psychology",
+   "news",
+   "Kahneman"
+  ]
+ }
+}
