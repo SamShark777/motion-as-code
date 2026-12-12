@@ -1,0 +1,461 @@
+{
+ "lines": [
+  {
+   "text": "Your phone dies. Fifteen minutes. Just your THOUGHTS.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 4.08,
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.15,
+     "end": 0.462
+    },
+    {
+     "w": "phone",
+     "start": 0.482,
+     "end": 0.812
+    },
+    {
+     "w": "dies.",
+     "start": 0.833,
+     "end": 1.145
+    },
+    {
+     "w": "Fifteen",
+     "start": 1.316,
+     "end": 1.921
+    },
+    {
+     "w": "minutes.",
+     "start": 1.959,
+     "end": 2.8
+    },
+    {
+     "w": "Just",
+     "start": 3.005,
+     "end": 3.316
+    },
+    {
+     "w": "your",
+     "start": 3.336,
+     "end": 3.648
+    },
+    {
+     "w": "THOUGHTS.",
+     "start": 3.668,
+     "end": 4.055
+    }
+   ]
+  },
+  {
+   "text": "Easy, right? Nobody picks PAIN over that.",
+   "sec": "cd",
+   "start": 4.4,
+   "end": 8.3,
+   "words": [
+    {
+     "w": "Easy,",
+     "start": 4.4,
+     "end": 4.976
+    },
+    {
+     "w": "right?",
+     "start": 5.172,
+     "end": 5.519
+    },
+    {
+     "w": "Nobody",
+     "start": 5.7,
+     "end": 6.564
+    },
+    {
+     "w": "picks",
+     "start": 6.62,
+     "end": 6.967
+    },
+    {
+     "w": "PAIN",
+     "start": 6.989,
+     "end": 7.317
+    },
+    {
+     "w": "over",
+     "start": 7.338,
+     "end": 7.914
+    },
+    {
+     "w": "that.",
+     "start": 7.951,
+     "end": 8.279
+    }
+   ]
+  },
+  {
+   "text": "Plenty did. With an electric SHOCK.",
+   "sec": "cd",
+   "start": 8.62,
+   "end": 11.27,
+   "words": [
+    {
+     "w": "Plenty",
+     "start": 8.62,
+     "end": 9.142
+    },
+    {
+     "w": "did.",
+     "start": 9.175,
+     "end": 9.436
+    },
+    {
+     "w": "With",
+     "start": 9.587,
+     "end": 9.865
+    },
+    {
+     "w": "an",
+     "start": 9.882,
+     "end": 10.126
+    },
+    {
+     "w": "electric",
+     "start": 10.142,
+     "end": 10.908
+    },
+    {
+     "w": "SHOCK.",
+     "start": 10.957,
+     "end": 11.251
+    }
+   ]
+  },
+  {
+   "text": "2014: 15 minutes alone with a shock BUTTON.",
+   "sec": "cd",
+   "start": 11.59,
+   "end": 16.18,
+   "words": [
+    {
+     "w": "2014:",
+     "start": 11.59,
+     "end": 11.881
+    },
+    {
+     "w": "15",
+     "start": 12.085,
+     "end": 12.376
+    },
+    {
+     "w": "minutes",
+     "start": 12.394,
+     "end": 13.429
+    },
+    {
+     "w": "alone",
+     "start": 13.495,
+     "end": 14.193
+    },
+    {
+     "w": "with",
+     "start": 14.238,
+     "end": 14.621
+    },
+    {
+     "w": "a",
+     "start": 14.646,
+     "end": 14.96
+    },
+    {
+     "w": "shock",
+     "start": 14.98,
+     "end": 15.387
+    },
+    {
+     "w": "BUTTON.",
+     "start": 15.413,
+     "end": 16.134
+    }
+   ]
+  },
+  {
+   "text": "They'd already said they'd PAY to avoid it.",
+   "sec": "cd",
+   "start": 16.5,
+   "end": 19.25,
+   "words": [
+    {
+     "w": "They'd",
+     "start": 16.5,
+     "end": 16.765
+    },
+    {
+     "w": "already",
+     "start": 16.782,
+     "end": 17.457
+    },
+    {
+     "w": "said",
+     "start": 17.5,
+     "end": 17.75
+    },
+    {
+     "w": "they'd",
+     "start": 17.766,
+     "end": 18.031
+    },
+    {
+     "w": "PAY",
+     "start": 18.048,
+     "end": 18.283
+    },
+    {
+     "w": "to",
+     "start": 18.298,
+     "end": 18.518
+    },
+    {
+     "w": "avoid",
+     "start": 18.532,
+     "end": 18.987
+    },
+    {
+     "w": "it.",
+     "start": 19.016,
+     "end": 19.236
+    }
+   ]
+  },
+  {
+   "text": "Two in three men pressed it. One in four WOMEN.",
+   "sec": "cd",
+   "start": 19.57,
+   "end": 23.36,
+   "words": [
+    {
+     "w": "Two",
+     "start": 19.57,
+     "end": 19.838
+    },
+    {
+     "w": "in",
+     "start": 19.855,
+     "end": 20.106
+    },
+    {
+     "w": "three",
+     "start": 20.122,
+     "end": 20.425
+    },
+    {
+     "w": "men",
+     "start": 20.444,
+     "end": 20.712
+    },
+    {
+     "w": "pressed",
+     "start": 20.729,
+     "end": 21.282
+    },
+    {
+     "w": "it.",
+     "start": 21.318,
+     "end": 21.569
+    },
+    {
+     "w": "One",
+     "start": 21.723,
+     "end": 22.207
+    },
+    {
+     "w": "in",
+     "start": 22.238,
+     "end": 22.488
+    },
+    {
+     "w": "four",
+     "start": 22.504,
+     "end": 22.79
+    },
+    {
+     "w": "WOMEN.",
+     "start": 22.808,
+     "end": 23.327
+    }
+   ]
+  },
+  {
+   "text": "Just thinking, with nothing to do, felt UNPLEASANT.",
+   "sec": "cd",
+   "start": 23.68,
+   "end": 28.87,
+   "words": [
+    {
+     "w": "Just",
+     "start": 23.68,
+     "end": 24.071
+    },
+    {
+     "w": "thinking,",
+     "start": 24.096,
+     "end": 24.877
+    },
+    {
+     "w": "with",
+     "start": 25.116,
+     "end": 25.507
+    },
+    {
+     "w": "nothing",
+     "start": 25.532,
+     "end": 26.29
+    },
+    {
+     "w": "to",
+     "start": 26.338,
+     "end": 26.681
+    },
+    {
+     "w": "do,",
+     "start": 26.703,
+     "end": 27.047
+    },
+    {
+     "w": "felt",
+     "start": 27.258,
+     "end": 27.648
+    },
+    {
+     "w": "UNPLEASANT.",
+     "start": 27.673,
+     "end": 28.798
+    }
+   ]
+  },
+  {
+   "text": "That itch to grab your phone in queues? Very HUMAN.",
+   "sec": "cd",
+   "start": 29.19,
+   "end": 33.47,
+   "words": [
+    {
+     "w": "That",
+     "start": 29.19,
+     "end": 29.526
+    },
+    {
+     "w": "itch",
+     "start": 29.548,
+     "end": 29.884
+    },
+    {
+     "w": "to",
+     "start": 29.905,
+     "end": 30.201
+    },
+    {
+     "w": "grab",
+     "start": 30.219,
+     "end": 30.555
+    },
+    {
+     "w": "your",
+     "start": 30.577,
+     "end": 30.913
+    },
+    {
+     "w": "phone",
+     "start": 30.935,
+     "end": 31.291
+    },
+    {
+     "w": "in",
+     "start": 31.314,
+     "end": 31.609
+    },
+    {
+     "w": "queues?",
+     "start": 31.628,
+     "end": 32.005
+    },
+    {
+     "w": "Very",
+     "start": 32.191,
+     "end": 32.782
+    },
+    {
+     "w": "HUMAN.",
+     "start": 32.82,
+     "end": 33.431
+    }
+   ]
+  },
+  {
+   "text": "Would you press it? Send this to anyone who can't sit STILL.",
+   "sec": "cd",
+   "start": 33.79,
+   "end": 38.99,
+   "words": [
+    {
+     "w": "Would",
+     "start": 33.79,
+     "end": 34.186
+    },
+    {
+     "w": "you",
+     "start": 34.211,
+     "end": 34.562
+    },
+    {
+     "w": "press",
+     "start": 34.584,
+     "end": 34.98
+    },
+    {
+     "w": "it?",
+     "start": 35.006,
+     "end": 35.334
+    },
+    {
+     "w": "Send",
+     "start": 35.535,
+     "end": 35.909
+    },
+    {
+     "w": "this",
+     "start": 35.933,
+     "end": 36.306
+    },
+    {
+     "w": "to",
+     "start": 36.33,
+     "end": 36.658
+    },
+    {
+     "w": "anyone",
+     "start": 36.679,
+     "end": 37.38
+    },
+    {
+     "w": "who",
+     "start": 37.425,
+     "end": 37.776
+    },
+    {
+     "w": "can't",
+     "start": 37.798,
+     "end": 38.172
+    },
+    {
+     "w": "sit",
+     "start": 38.196,
+     "end": 38.546
+    },
+    {
+     "w": "STILL.",
+     "start": 38.569,
+     "end": 38.965
+    }
+   ]
+  }
+ ]
+}

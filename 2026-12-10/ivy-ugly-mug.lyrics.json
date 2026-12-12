@@ -1,0 +1,423 @@
+{
+ "lines": [
+  {
+   "text": "You get a free mug. Honestly? It's kind of UGLY.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 4.87,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.15,
+     "end": 0.474
+    },
+    {
+     "w": "get",
+     "start": 0.494,
+     "end": 0.818
+    },
+    {
+     "w": "a",
+     "start": 0.839,
+     "end": 1.12
+    },
+    {
+     "w": "free",
+     "start": 1.138,
+     "end": 1.483
+    },
+    {
+     "w": "mug.",
+     "start": 1.505,
+     "end": 1.829
+    },
+    {
+     "w": "Honestly?",
+     "start": 2.016,
+     "end": 2.966
+    },
+    {
+     "w": "It's",
+     "start": 3.193,
+     "end": 3.517
+    },
+    {
+     "w": "kind",
+     "start": 3.537,
+     "end": 3.882
+    },
+    {
+     "w": "of",
+     "start": 3.904,
+     "end": 4.207
+    },
+    {
+     "w": "UGLY.",
+     "start": 4.226,
+     "end": 4.831
+    }
+   ]
+  },
+  {
+   "text": "A week later, Finn calls it ugly. You'd AGREE, right?",
+   "sec": "cd",
+   "start": 5.19,
+   "end": 9.1,
+   "words": [
+    {
+     "w": "A",
+     "start": 5.19,
+     "end": 5.425
+    },
+    {
+     "w": "week",
+     "start": 5.44,
+     "end": 5.726
+    },
+    {
+     "w": "later,",
+     "start": 5.745,
+     "end": 6.266
+    },
+    {
+     "w": "Finn",
+     "start": 6.438,
+     "end": 6.725
+    },
+    {
+     "w": "calls",
+     "start": 6.743,
+     "end": 7.047
+    },
+    {
+     "w": "it",
+     "start": 7.066,
+     "end": 7.318
+    },
+    {
+     "w": "ugly.",
+     "start": 7.334,
+     "end": 7.838
+    },
+    {
+     "w": "You'd",
+     "start": 8.009,
+     "end": 8.296
+    },
+    {
+     "w": "AGREE,",
+     "start": 8.314,
+     "end": 8.618
+    },
+    {
+     "w": "right?",
+     "start": 8.776,
+     "end": 9.081
+    }
+   ]
+  },
+  {
+   "text": "Nope. You defend it. It's YOUR mug.",
+   "sec": "cd",
+   "start": 9.42,
+   "end": 12.82,
+   "words": [
+    {
+     "w": "Nope.",
+     "start": 9.42,
+     "end": 9.797
+    },
+    {
+     "w": "You",
+     "start": 10.003,
+     "end": 10.357
+    },
+    {
+     "w": "defend",
+     "start": 10.379,
+     "end": 11.087
+    },
+    {
+     "w": "it.",
+     "start": 11.132,
+     "end": 11.463
+    },
+    {
+     "w": "It's",
+     "start": 11.666,
+     "end": 12.02
+    },
+    {
+     "w": "YOUR",
+     "start": 12.043,
+     "end": 12.42
+    },
+    {
+     "w": "mug.",
+     "start": 12.444,
+     "end": 12.797
+    }
+   ]
+  },
+  {
+   "text": "1992: people did a product survey. Some got to KEEP an item.",
+   "sec": "cd",
+   "start": 13.14,
+   "end": 18.91,
+   "words": [
+    {
+     "w": "1992:",
+     "start": 13.14,
+     "end": 13.404
+    },
+    {
+     "w": "people",
+     "start": 13.589,
+     "end": 14.243
+    },
+    {
+     "w": "did",
+     "start": 14.285,
+     "end": 14.612
+    },
+    {
+     "w": "a",
+     "start": 14.633,
+     "end": 14.918
+    },
+    {
+     "w": "product",
+     "start": 14.936,
+     "end": 15.611
+    },
+    {
+     "w": "survey.",
+     "start": 15.655,
+     "end": 16.309
+    },
+    {
+     "w": "Some",
+     "start": 16.519,
+     "end": 16.867
+    },
+    {
+     "w": "got",
+     "start": 16.889,
+     "end": 17.216
+    },
+    {
+     "w": "to",
+     "start": 17.237,
+     "end": 17.543
+    },
+    {
+     "w": "KEEP",
+     "start": 17.563,
+     "end": 17.911
+    },
+    {
+     "w": "an",
+     "start": 17.933,
+     "end": 18.239
+    },
+    {
+     "w": "item.",
+     "start": 18.259,
+     "end": 18.871
+    }
+   ]
+  },
+  {
+   "text": "Those owners rated it HIGHER.",
+   "sec": "cd",
+   "start": 19.23,
+   "end": 21.44,
+   "words": [
+    {
+     "w": "Those",
+     "start": 19.23,
+     "end": 19.523
+    },
+    {
+     "w": "owners",
+     "start": 19.542,
+     "end": 20.061
+    },
+    {
+     "w": "rated",
+     "start": 20.094,
+     "end": 20.597
+    },
+    {
+     "w": "it",
+     "start": 20.629,
+     "end": 20.872
+    },
+    {
+     "w": "HIGHER.",
+     "start": 20.887,
+     "end": 21.407
+    }
+   ]
+  },
+  {
+   "text": "The mere ownership effect: MINE looks better.",
+   "sec": "cd",
+   "start": 21.76,
+   "end": 25.2,
+   "words": [
+    {
+     "w": "The",
+     "start": 21.76,
+     "end": 22.035
+    },
+    {
+     "w": "mere",
+     "start": 22.053,
+     "end": 22.346
+    },
+    {
+     "w": "ownership",
+     "start": 22.365,
+     "end": 23.191
+    },
+    {
+     "w": "effect:",
+     "start": 23.244,
+     "end": 23.795
+    },
+    {
+     "w": "MINE",
+     "start": 23.971,
+     "end": 24.265
+    },
+    {
+     "w": "looks",
+     "start": 24.283,
+     "end": 24.594
+    },
+    {
+     "w": "better.",
+     "start": 24.614,
+     "end": 25.165
+    }
+   ]
+  },
+  {
+   "text": "The mug never got prettier. It became YOURS. Got one?",
+   "sec": "cd",
+   "start": 25.52,
+   "end": 31.24,
+   "words": [
+    {
+     "w": "The",
+     "start": 25.52,
+     "end": 25.881
+    },
+    {
+     "w": "mug",
+     "start": 25.904,
+     "end": 26.265
+    },
+    {
+     "w": "never",
+     "start": 26.288,
+     "end": 26.986
+    },
+    {
+     "w": "got",
+     "start": 27.03,
+     "end": 27.391
+    },
+    {
+     "w": "prettier.",
+     "start": 27.414,
+     "end": 28.182
+    },
+    {
+     "w": "It",
+     "start": 28.417,
+     "end": 28.755
+    },
+    {
+     "w": "became",
+     "start": 28.776,
+     "end": 29.498
+    },
+    {
+     "w": "YOURS.",
+     "start": 29.544,
+     "end": 29.951
+    },
+    {
+     "w": "Got",
+     "start": 30.163,
+     "end": 30.524
+    },
+    {
+     "w": "one?",
+     "start": 30.547,
+     "end": 31.198
+    }
+   ]
+  },
+  {
+   "text": "Send this to the friend still using their ugliest MUG.",
+   "sec": "cd",
+   "start": 31.56,
+   "end": 34.66,
+   "words": [
+    {
+     "w": "Send",
+     "start": 31.56,
+     "end": 31.808
+    },
+    {
+     "w": "this",
+     "start": 31.824,
+     "end": 32.071
+    },
+    {
+     "w": "to",
+     "start": 32.087,
+     "end": 32.305
+    },
+    {
+     "w": "the",
+     "start": 32.319,
+     "end": 32.552
+    },
+    {
+     "w": "friend",
+     "start": 32.567,
+     "end": 32.845
+    },
+    {
+     "w": "still",
+     "start": 32.862,
+     "end": 33.125
+    },
+    {
+     "w": "using",
+     "start": 33.142,
+     "end": 33.593
+    },
+    {
+     "w": "their",
+     "start": 33.621,
+     "end": 33.884
+    },
+    {
+     "w": "ugliest",
+     "start": 33.901,
+     "end": 34.382
+    },
+    {
+     "w": "MUG.",
+     "start": 34.412,
+     "end": 34.645
+    }
+   ]
+  }
+ ]
+}

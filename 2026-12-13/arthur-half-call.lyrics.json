@@ -1,0 +1,458 @@
+{
+ "lines": [
+  {
+   "text": "Your boss takes a call nearby. You can't THINK.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 3.14,
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.15,
+     "end": 0.406
+    },
+    {
+     "w": "boss",
+     "start": 0.423,
+     "end": 0.679
+    },
+    {
+     "w": "takes",
+     "start": 0.695,
+     "end": 1.161
+    },
+    {
+     "w": "a",
+     "start": 1.191,
+     "end": 1.4
+    },
+    {
+     "w": "call",
+     "start": 1.414,
+     "end": 1.67
+    },
+    {
+     "w": "nearby.",
+     "start": 1.686,
+     "end": 2.168
+    },
+    {
+     "w": "You",
+     "start": 2.322,
+     "end": 2.563
+    },
+    {
+     "w": "can't",
+     "start": 2.578,
+     "end": 2.835
+    },
+    {
+     "w": "THINK.",
+     "start": 2.851,
+     "end": 3.123
+    }
+   ]
+  },
+  {
+   "text": "Pause and pick. Worse? A: a full conversation. B: HALF of one.",
+   "sec": "cd",
+   "start": 3.46,
+   "end": 11.1,
+   "words": [
+    {
+     "w": "Pause",
+     "start": 3.46,
+     "end": 3.905
+    },
+    {
+     "w": "and",
+     "start": 3.933,
+     "end": 4.327
+    },
+    {
+     "w": "pick.",
+     "start": 4.352,
+     "end": 4.772
+    },
+    {
+     "w": "Worse?",
+     "start": 5.002,
+     "end": 5.446
+    },
+    {
+     "w": "A:",
+     "start": 5.678,
+     "end": 6.021
+    },
+    {
+     "w": "a",
+     "start": 6.246,
+     "end": 6.589
+    },
+    {
+     "w": "full",
+     "start": 6.611,
+     "end": 7.03
+    },
+    {
+     "w": "conversation.",
+     "start": 7.057,
+     "end": 8.633
+    },
+    {
+     "w": "B:",
+     "start": 8.936,
+     "end": 9.28
+    },
+    {
+     "w": "HALF",
+     "start": 9.504,
+     "end": 9.924
+    },
+    {
+     "w": "of",
+     "start": 9.951,
+     "end": 10.319
+    },
+    {
+     "w": "one.",
+     "start": 10.343,
+     "end": 11.055
+    }
+   ]
+  },
+  {
+   "text": "Two voices sound worse, right? It's B.",
+   "sec": "cd",
+   "start": 11.42,
+   "end": 14.2,
+   "words": [
+    {
+     "w": "Two",
+     "start": 11.42,
+     "end": 11.703
+    },
+    {
+     "w": "voices",
+     "start": 11.721,
+     "end": 12.288
+    },
+    {
+     "w": "sound",
+     "start": 12.324,
+     "end": 12.644
+    },
+    {
+     "w": "worse,",
+     "start": 12.664,
+     "end": 12.984
+    },
+    {
+     "w": "right?",
+     "start": 13.15,
+     "end": 13.47
+    },
+    {
+     "w": "It's",
+     "start": 13.636,
+     "end": 13.919
+    },
+    {
+     "w": "B.",
+     "start": 13.938,
+     "end": 14.184
+    }
+   ]
+  },
+  {
+   "text": "2010, Cornell: focus tasks while a phone CALL played.",
+   "sec": "cd",
+   "start": 14.52,
+   "end": 19.38,
+   "words": [
+    {
+     "w": "2010,",
+     "start": 14.52,
+     "end": 14.801
+    },
+    {
+     "w": "Cornell:",
+     "start": 14.999,
+     "end": 15.719
+    },
+    {
+     "w": "focus",
+     "start": 15.944,
+     "end": 16.62
+    },
+    {
+     "w": "tasks",
+     "start": 16.663,
+     "end": 17.057
+    },
+    {
+     "w": "while",
+     "start": 17.082,
+     "end": 17.757
+    },
+    {
+     "w": "a",
+     "start": 17.8,
+     "end": 18.104
+    },
+    {
+     "w": "phone",
+     "start": 18.123,
+     "end": 18.517
+    },
+    {
+     "w": "CALL",
+     "start": 18.542,
+     "end": 18.913
+    },
+    {
+     "w": "played.",
+     "start": 18.937,
+     "end": 19.353
+    }
+   ]
+  },
+  {
+   "text": "Both sides? No drop. One side? Much WORSE.",
+   "sec": "cd",
+   "start": 19.7,
+   "end": 23.76,
+   "words": [
+    {
+     "w": "Both",
+     "start": 19.7,
+     "end": 20.053
+    },
+    {
+     "w": "sides?",
+     "start": 20.075,
+     "end": 20.717
+    },
+    {
+     "w": "No",
+     "start": 20.928,
+     "end": 21.238
+    },
+    {
+     "w": "drop.",
+     "start": 21.258,
+     "end": 21.611
+    },
+    {
+     "w": "One",
+     "start": 21.804,
+     "end": 22.403
+    },
+    {
+     "w": "side?",
+     "start": 22.441,
+     "end": 22.794
+    },
+    {
+     "w": "Much",
+     "start": 22.987,
+     "end": 23.339
+    },
+    {
+     "w": "WORSE.",
+     "start": 23.362,
+     "end": 23.736
+    }
+   ]
+  },
+  {
+   "text": "Your brain can't predict the missing half, so it keeps LISTENING.",
+   "sec": "cd",
+   "start": 24.08,
+   "end": 27.7,
+   "words": [
+    {
+     "w": "Your",
+     "start": 24.08,
+     "end": 24.307
+    },
+    {
+     "w": "brain",
+     "start": 24.322,
+     "end": 24.563
+    },
+    {
+     "w": "can't",
+     "start": 24.578,
+     "end": 24.806
+    },
+    {
+     "w": "predict",
+     "start": 24.82,
+     "end": 25.261
+    },
+    {
+     "w": "the",
+     "start": 25.289,
+     "end": 25.503
+    },
+    {
+     "w": "missing",
+     "start": 25.516,
+     "end": 25.957
+    },
+    {
+     "w": "half,",
+     "start": 25.985,
+     "end": 26.213
+    },
+    {
+     "w": "so",
+     "start": 26.337,
+     "end": 26.537
+    },
+    {
+     "w": "it",
+     "start": 26.55,
+     "end": 26.749
+    },
+    {
+     "w": "keeps",
+     "start": 26.762,
+     "end": 27.003
+    },
+    {
+     "w": "LISTENING.",
+     "start": 27.019,
+     "end": 27.659
+    }
+   ]
+  },
+  {
+   "text": "So it wasn't Otto's volume. It was the HALFALOGUE.",
+   "sec": "cd",
+   "start": 28.02,
+   "end": 31.99,
+   "words": [
+    {
+     "w": "So",
+     "start": 28.02,
+     "end": 28.28
+    },
+    {
+     "w": "it",
+     "start": 28.297,
+     "end": 28.557
+    },
+    {
+     "w": "wasn't",
+     "start": 28.574,
+     "end": 28.887
+    },
+    {
+     "w": "Otto's",
+     "start": 28.908,
+     "end": 29.446
+    },
+    {
+     "w": "volume.",
+     "start": 29.48,
+     "end": 30.036
+    },
+    {
+     "w": "It",
+     "start": 30.215,
+     "end": 30.475
+    },
+    {
+     "w": "was",
+     "start": 30.492,
+     "end": 30.77
+    },
+    {
+     "w": "the",
+     "start": 30.788,
+     "end": 31.066
+    },
+    {
+     "w": "HALFALOGUE.",
+     "start": 31.083,
+     "end": 31.936
+    }
+   ]
+  },
+  {
+   "text": "A or B? Send this to the coworker who calls at their DESK.",
+   "sec": "cd",
+   "start": 32.31,
+   "end": 36.98,
+   "words": [
+    {
+     "w": "A",
+     "start": 32.31,
+     "end": 32.558
+    },
+    {
+     "w": "or",
+     "start": 32.574,
+     "end": 32.84
+    },
+    {
+     "w": "B?",
+     "start": 32.857,
+     "end": 33.105
+    },
+    {
+     "w": "Send",
+     "start": 33.267,
+     "end": 33.571
+    },
+    {
+     "w": "this",
+     "start": 33.59,
+     "end": 33.893
+    },
+    {
+     "w": "to",
+     "start": 33.912,
+     "end": 34.179
+    },
+    {
+     "w": "the",
+     "start": 34.196,
+     "end": 34.48
+    },
+    {
+     "w": "coworker",
+     "start": 34.498,
+     "end": 35.334
+    },
+    {
+     "w": "who",
+     "start": 35.388,
+     "end": 35.672
+    },
+    {
+     "w": "calls",
+     "start": 35.69,
+     "end": 36.012
+    },
+    {
+     "w": "at",
+     "start": 36.032,
+     "end": 36.299
+    },
+    {
+     "w": "their",
+     "start": 36.316,
+     "end": 36.637
+    },
+    {
+     "w": "DESK.",
+     "start": 36.658,
+     "end": 36.961
+    }
+   ]
+  }
+ ]
+}

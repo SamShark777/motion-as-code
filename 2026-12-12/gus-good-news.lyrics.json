@@ -1,0 +1,473 @@
+{
+ "lines": [
+  {
+   "text": "Your friend texts: 'I got the JOB!' You type 'congrats.'",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 5.18,
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.15,
+     "end": 0.572
+    },
+    {
+     "w": "friend",
+     "start": 0.599,
+     "end": 1.071
+    },
+    {
+     "w": "texts:",
+     "start": 1.102,
+     "end": 1.549
+    },
+    {
+     "w": "'I",
+     "start": 1.781,
+     "end": 2.126
+    },
+    {
+     "w": "got",
+     "start": 2.148,
+     "end": 2.545
+    },
+    {
+     "w": "the",
+     "start": 2.57,
+     "end": 2.966
+    },
+    {
+     "w": "JOB!'",
+     "start": 2.991,
+     "end": 3.387
+    },
+    {
+     "w": "You",
+     "start": 3.413,
+     "end": 3.809
+    },
+    {
+     "w": "type",
+     "start": 3.834,
+     "end": 4.256
+    },
+    {
+     "w": "'congrats.'",
+     "start": 4.283,
+     "end": 5.126
+    }
+   ]
+  },
+  {
+   "text": "Good news is easy, right? Bad news is the real TEST.",
+   "sec": "cd",
+   "start": 5.5,
+   "end": 9.64,
+   "words": [
+    {
+     "w": "Good",
+     "start": 5.5,
+     "end": 5.815
+    },
+    {
+     "w": "news",
+     "start": 5.835,
+     "end": 6.15
+    },
+    {
+     "w": "is",
+     "start": 6.17,
+     "end": 6.446
+    },
+    {
+     "w": "easy,",
+     "start": 6.464,
+     "end": 7.017
+    },
+    {
+     "w": "right?",
+     "start": 7.205,
+     "end": 7.539
+    },
+    {
+     "w": "Bad",
+     "start": 7.712,
+     "end": 8.008
+    },
+    {
+     "w": "news",
+     "start": 8.027,
+     "end": 8.341
+    },
+    {
+     "w": "is",
+     "start": 8.361,
+     "end": 8.638
+    },
+    {
+     "w": "the",
+     "start": 8.656,
+     "end": 8.951
+    },
+    {
+     "w": "real",
+     "start": 8.97,
+     "end": 9.285
+    },
+    {
+     "w": "TEST.",
+     "start": 9.305,
+     "end": 9.62
+    }
+   ]
+  },
+  {
+   "text": "Not quite. How you answer GOOD news counts too.",
+   "sec": "cd",
+   "start": 9.96,
+   "end": 13.82,
+   "words": [
+    {
+     "w": "Not",
+     "start": 9.96,
+     "end": 10.292
+    },
+    {
+     "w": "quite.",
+     "start": 10.313,
+     "end": 10.688
+    },
+    {
+     "w": "How",
+     "start": 10.882,
+     "end": 11.214
+    },
+    {
+     "w": "you",
+     "start": 11.235,
+     "end": 11.567
+    },
+    {
+     "w": "answer",
+     "start": 11.588,
+     "end": 12.252
+    },
+    {
+     "w": "GOOD",
+     "start": 12.294,
+     "end": 12.647
+    },
+    {
+     "w": "news",
+     "start": 12.67,
+     "end": 13.023
+    },
+    {
+     "w": "counts",
+     "start": 13.046,
+     "end": 13.442
+    },
+    {
+     "w": "too.",
+     "start": 13.467,
+     "end": 13.799
+    }
+   ]
+  },
+  {
+   "text": "2004: 59 dating COUPLES, and how they answer good news.",
+   "sec": "cd",
+   "start": 14.14,
+   "end": 20.29,
+   "words": [
+    {
+     "w": "2004:",
+     "start": 14.14,
+     "end": 14.477
+    },
+    {
+     "w": "59",
+     "start": 14.713,
+     "end": 15.05
+    },
+    {
+     "w": "dating",
+     "start": 15.072,
+     "end": 15.907
+    },
+    {
+     "w": "COUPLES,",
+     "start": 15.961,
+     "end": 16.823
+    },
+    {
+     "w": "and",
+     "start": 17.093,
+     "end": 17.511
+    },
+    {
+     "w": "how",
+     "start": 17.538,
+     "end": 17.955
+    },
+    {
+     "w": "they",
+     "start": 17.982,
+     "end": 18.427
+    },
+    {
+     "w": "answer",
+     "start": 18.455,
+     "end": 19.29
+    },
+    {
+     "w": "good",
+     "start": 19.344,
+     "end": 19.788
+    },
+    {
+     "w": "news.",
+     "start": 19.817,
+     "end": 20.262
+    }
+   ]
+  },
+  {
+   "text": "Only EXCITED, curious replies went with more trust and satisfaction.",
+   "sec": "cd",
+   "start": 20.61,
+   "end": 25.75,
+   "words": [
+    {
+     "w": "Only",
+     "start": 20.61,
+     "end": 21.094
+    },
+    {
+     "w": "EXCITED,",
+     "start": 21.125,
+     "end": 21.868
+    },
+    {
+     "w": "curious",
+     "start": 22.048,
+     "end": 22.582
+    },
+    {
+     "w": "replies",
+     "start": 22.616,
+     "end": 23.15
+    },
+    {
+     "w": "went",
+     "start": 23.184,
+     "end": 23.46
+    },
+    {
+     "w": "with",
+     "start": 23.477,
+     "end": 23.753
+    },
+    {
+     "w": "more",
+     "start": 23.77,
+     "end": 24.046
+    },
+    {
+     "w": "trust",
+     "start": 24.063,
+     "end": 24.355
+    },
+    {
+     "w": "and",
+     "start": 24.374,
+     "end": 24.633
+    },
+    {
+     "w": "satisfaction.",
+     "start": 24.649,
+     "end": 25.684
+    }
+   ]
+  },
+  {
+   "text": "It's called active-constructive RESPONDING. Their win, your excitement.",
+   "sec": "cd",
+   "start": 26.07,
+   "end": 31.64,
+   "words": [
+    {
+     "w": "It's",
+     "start": 26.07,
+     "end": 26.33
+    },
+    {
+     "w": "called",
+     "start": 26.347,
+     "end": 26.868
+    },
+    {
+     "w": "active-constructive",
+     "start": 26.901,
+     "end": 28.465
+    },
+    {
+     "w": "RESPONDING.",
+     "start": 28.564,
+     "end": 29.363
+    },
+    {
+     "w": "Their",
+     "start": 29.548,
+     "end": 29.842
+    },
+    {
+     "w": "win,",
+     "start": 29.861,
+     "end": 30.121
+    },
+    {
+     "w": "your",
+     "start": 30.272,
+     "end": 30.549
+    },
+    {
+     "w": "excitement.",
+     "start": 30.567,
+     "end": 31.576
+    }
+   ]
+  },
+  {
+   "text": "You delete 'congrats.' You type: 'NO WAY! When do you start?'",
+   "sec": "cd",
+   "start": 31.96,
+   "end": 36.65,
+   "words": [
+    {
+     "w": "You",
+     "start": 31.96,
+     "end": 32.27
+    },
+    {
+     "w": "delete",
+     "start": 32.29,
+     "end": 32.909
+    },
+    {
+     "w": "'congrats.'",
+     "start": 32.949,
+     "end": 33.609
+    },
+    {
+     "w": "You",
+     "start": 33.651,
+     "end": 33.961
+    },
+    {
+     "w": "type:",
+     "start": 33.981,
+     "end": 34.31
+    },
+    {
+     "w": "'NO",
+     "start": 34.491,
+     "end": 34.781
+    },
+    {
+     "w": "WAY!",
+     "start": 34.799,
+     "end": 35.109
+    },
+    {
+     "w": "When",
+     "start": 35.289,
+     "end": 35.619
+    },
+    {
+     "w": "do",
+     "start": 35.64,
+     "end": 35.93
+    },
+    {
+     "w": "you",
+     "start": 35.948,
+     "end": 36.258
+    },
+    {
+     "w": "start?'",
+     "start": 36.278,
+     "end": 36.628
+    }
+   ]
+  },
+  {
+   "text": "Who's your hype person? Send this to the friend who says 'NICE.'",
+   "sec": "cd",
+   "start": 36.97,
+   "end": 41.69,
+   "words": [
+    {
+     "w": "Who's",
+     "start": 36.97,
+     "end": 37.306
+    },
+    {
+     "w": "your",
+     "start": 37.327,
+     "end": 37.663
+    },
+    {
+     "w": "hype",
+     "start": 37.684,
+     "end": 38.02
+    },
+    {
+     "w": "person?",
+     "start": 38.042,
+     "end": 38.673
+    },
+    {
+     "w": "Send",
+     "start": 38.875,
+     "end": 39.211
+    },
+    {
+     "w": "this",
+     "start": 39.233,
+     "end": 39.568
+    },
+    {
+     "w": "to",
+     "start": 39.59,
+     "end": 39.885
+    },
+    {
+     "w": "the",
+     "start": 39.904,
+     "end": 40.219
+    },
+    {
+     "w": "friend",
+     "start": 40.239,
+     "end": 40.616
+    },
+    {
+     "w": "who",
+     "start": 40.64,
+     "end": 40.955
+    },
+    {
+     "w": "says",
+     "start": 40.975,
+     "end": 41.311
+    },
+    {
+     "w": "'NICE.'",
+     "start": 41.333,
+     "end": 41.669
+    }
+   ]
+  }
+ ]
+}

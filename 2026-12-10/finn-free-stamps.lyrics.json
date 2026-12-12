@@ -1,0 +1,453 @@
+{
+ "lines": [
+  {
+   "text": "The coffee shop hands you a card. Two stamps ALREADY on it.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 3.85,
+   "words": [
+    {
+     "w": "The",
+     "start": 0.15,
+     "end": 0.386
+    },
+    {
+     "w": "coffee",
+     "start": 0.401,
+     "end": 0.683
+    },
+    {
+     "w": "shop",
+     "start": 0.701,
+     "end": 0.952
+    },
+    {
+     "w": "hands",
+     "start": 0.968,
+     "end": 1.234
+    },
+    {
+     "w": "you",
+     "start": 1.251,
+     "end": 1.487
+    },
+    {
+     "w": "a",
+     "start": 1.502,
+     "end": 1.708
+    },
+    {
+     "w": "card.",
+     "start": 1.721,
+     "end": 1.972
+    },
+    {
+     "w": "Two",
+     "start": 2.109,
+     "end": 2.345
+    },
+    {
+     "w": "stamps",
+     "start": 2.36,
+     "end": 2.642
+    },
+    {
+     "w": "ALREADY",
+     "start": 2.66,
+     "end": 3.337
+    },
+    {
+     "w": "on",
+     "start": 3.38,
+     "end": 3.601
+    },
+    {
+     "w": "it.",
+     "start": 3.615,
+     "end": 3.836
+    }
+   ]
+  },
+  {
+   "text": "Eight to go. Same as a blank eight. No DIFFERENCE, right?",
+   "sec": "cd",
+   "start": 4.17,
+   "end": 7.69,
+   "words": [
+    {
+     "w": "Eight",
+     "start": 4.17,
+     "end": 4.424
+    },
+    {
+     "w": "to",
+     "start": 4.44,
+     "end": 4.651
+    },
+    {
+     "w": "go.",
+     "start": 4.664,
+     "end": 4.874
+    },
+    {
+     "w": "Same",
+     "start": 5.004,
+     "end": 5.243
+    },
+    {
+     "w": "as",
+     "start": 5.258,
+     "end": 5.469
+    },
+    {
+     "w": "a",
+     "start": 5.482,
+     "end": 5.678
+    },
+    {
+     "w": "blank",
+     "start": 5.691,
+     "end": 5.945
+    },
+    {
+     "w": "eight.",
+     "start": 5.961,
+     "end": 6.215
+    },
+    {
+     "w": "No",
+     "start": 6.347,
+     "end": 6.557
+    },
+    {
+     "w": "DIFFERENCE,",
+     "start": 6.571,
+     "end": 7.26
+    },
+    {
+     "w": "right?",
+     "start": 7.42,
+     "end": 7.674
+    }
+   ]
+  },
+  {
+   "text": "Wrong. Finishing almost DOUBLES.",
+   "sec": "cd",
+   "start": 8.01,
+   "end": 10.47,
+   "words": [
+    {
+     "w": "Wrong.",
+     "start": 8.01,
+     "end": 8.311
+    },
+    {
+     "w": "Finishing",
+     "start": 8.467,
+     "end": 9.267
+    },
+    {
+     "w": "almost",
+     "start": 9.318,
+     "end": 9.851
+    },
+    {
+     "w": "DOUBLES.",
+     "start": 9.885,
+     "end": 10.435
+    }
+   ]
+  },
+  {
+   "text": "2006: a car wash handed out 300 loyalty CARDS.",
+   "sec": "cd",
+   "start": 10.79,
+   "end": 14.96,
+   "words": [
+    {
+     "w": "2006:",
+     "start": 10.79,
+     "end": 11.072
+    },
+    {
+     "w": "a",
+     "start": 11.269,
+     "end": 11.573
+    },
+    {
+     "w": "car",
+     "start": 11.593,
+     "end": 11.942
+    },
+    {
+     "w": "wash",
+     "start": 11.964,
+     "end": 12.336
+    },
+    {
+     "w": "handed",
+     "start": 12.36,
+     "end": 13.058
+    },
+    {
+     "w": "out",
+     "start": 13.103,
+     "end": 13.452
+    },
+    {
+     "w": "300",
+     "start": 13.474,
+     "end": 13.756
+    },
+    {
+     "w": "loyalty",
+     "start": 13.774,
+     "end": 14.495
+    },
+    {
+     "w": "CARDS.",
+     "start": 14.541,
+     "end": 14.935
+    }
+   ]
+  },
+  {
+   "text": "Blank eight: 19% finished. Ten with two FREE: 34%.",
+   "sec": "cd",
+   "start": 15.28,
+   "end": 20.98,
+   "words": [
+    {
+     "w": "Blank",
+     "start": 15.28,
+     "end": 15.768
+    },
+    {
+     "w": "eight:",
+     "start": 15.8,
+     "end": 16.288
+    },
+    {
+     "w": "19%",
+     "start": 16.542,
+     "end": 16.891
+    },
+    {
+     "w": "finished.",
+     "start": 16.913,
+     "end": 18.183
+    },
+    {
+     "w": "Ten",
+     "start": 18.486,
+     "end": 18.919
+    },
+    {
+     "w": "with",
+     "start": 18.946,
+     "end": 19.407
+    },
+    {
+     "w": "two",
+     "start": 19.436,
+     "end": 19.869
+    },
+    {
+     "w": "FREE:",
+     "start": 19.896,
+     "end": 20.357
+    },
+    {
+     "w": "34%.",
+     "start": 20.609,
+     "end": 20.958
+    }
+   ]
+  },
+  {
+   "text": "A head START keeps you going. The endowed progress effect.",
+   "sec": "cd",
+   "start": 21.3,
+   "end": 25.17,
+   "words": [
+    {
+     "w": "A",
+     "start": 21.3,
+     "end": 21.514
+    },
+    {
+     "w": "head",
+     "start": 21.528,
+     "end": 21.789
+    },
+    {
+     "w": "START",
+     "start": 21.806,
+     "end": 22.083
+    },
+    {
+     "w": "keeps",
+     "start": 22.101,
+     "end": 22.378
+    },
+    {
+     "w": "you",
+     "start": 22.396,
+     "end": 22.642
+    },
+    {
+     "w": "going.",
+     "start": 22.657,
+     "end": 22.935
+    },
+    {
+     "w": "The",
+     "start": 23.079,
+     "end": 23.325
+    },
+    {
+     "w": "endowed",
+     "start": 23.34,
+     "end": 24.046
+    },
+    {
+     "w": "progress",
+     "start": 24.091,
+     "end": 24.614
+    },
+    {
+     "w": "effect.",
+     "start": 24.647,
+     "end": 25.139
+    }
+   ]
+  },
+  {
+   "text": "Finn's card says two of ten. His brain says ALREADY started.",
+   "sec": "cd",
+   "start": 25.49,
+   "end": 30.18,
+   "words": [
+    {
+     "w": "Finn's",
+     "start": 25.49,
+     "end": 25.826
+    },
+    {
+     "w": "card",
+     "start": 25.848,
+     "end": 26.165
+    },
+    {
+     "w": "says",
+     "start": 26.185,
+     "end": 26.502
+    },
+    {
+     "w": "two",
+     "start": 26.522,
+     "end": 26.82
+    },
+    {
+     "w": "of",
+     "start": 26.839,
+     "end": 27.117
+    },
+    {
+     "w": "ten.",
+     "start": 27.135,
+     "end": 27.433
+    },
+    {
+     "w": "His",
+     "start": 27.605,
+     "end": 27.903
+    },
+    {
+     "w": "brain",
+     "start": 27.922,
+     "end": 28.258
+    },
+    {
+     "w": "says",
+     "start": 28.279,
+     "end": 28.596
+    },
+    {
+     "w": "ALREADY",
+     "start": 28.617,
+     "end": 29.471
+    },
+    {
+     "w": "started.",
+     "start": 29.526,
+     "end": 30.141
+    }
+   ]
+  },
+  {
+   "text": "Got one? Send this to the friend with ten loyalty CARDS.",
+   "sec": "cd",
+   "start": 30.5,
+   "end": 34.14,
+   "words": [
+    {
+     "w": "Got",
+     "start": 30.5,
+     "end": 30.748
+    },
+    {
+     "w": "one?",
+     "start": 30.764,
+     "end": 31.211
+    },
+    {
+     "w": "Send",
+     "start": 31.367,
+     "end": 31.631
+    },
+    {
+     "w": "this",
+     "start": 31.648,
+     "end": 31.912
+    },
+    {
+     "w": "to",
+     "start": 31.929,
+     "end": 32.161
+    },
+    {
+     "w": "the",
+     "start": 32.175,
+     "end": 32.423
+    },
+    {
+     "w": "friend",
+     "start": 32.439,
+     "end": 32.735
+    },
+    {
+     "w": "with",
+     "start": 32.754,
+     "end": 33.018
+    },
+    {
+     "w": "ten",
+     "start": 33.034,
+     "end": 33.282
+    },
+    {
+     "w": "loyalty",
+     "start": 33.298,
+     "end": 33.81
+    },
+    {
+     "w": "CARDS.",
+     "start": 33.842,
+     "end": 34.122
+    }
+   ]
+  }
+ ]
+}

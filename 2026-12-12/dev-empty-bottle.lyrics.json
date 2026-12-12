@@ -1,0 +1,473 @@
+{
+ "lines": [
+  {
+   "text": "You just worked out. Your bottle's EMPTY.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 2.53,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.15,
+     "end": 0.361
+    },
+    {
+     "w": "just",
+     "start": 0.374,
+     "end": 0.599
+    },
+    {
+     "w": "worked",
+     "start": 0.613,
+     "end": 1.035
+    },
+    {
+     "w": "out.",
+     "start": 1.061,
+     "end": 1.272
+    },
+    {
+     "w": "Your",
+     "start": 1.394,
+     "end": 1.619
+    },
+    {
+     "w": "bottle's",
+     "start": 1.633,
+     "end": 2.068
+    },
+    {
+     "w": "EMPTY.",
+     "start": 2.096,
+     "end": 2.504
+    }
+   ]
+  },
+  {
+   "text": "Pause and pick. Lost hikers, no food, no water. A: hunger. B: THIRST?",
+   "sec": "cd",
+   "start": 2.85,
+   "end": 11.26,
+   "words": [
+    {
+     "w": "Pause",
+     "start": 2.85,
+     "end": 3.309
+    },
+    {
+     "w": "and",
+     "start": 3.338,
+     "end": 3.745
+    },
+    {
+     "w": "pick.",
+     "start": 3.77,
+     "end": 4.203
+    },
+    {
+     "w": "Lost",
+     "start": 4.44,
+     "end": 4.873
+    },
+    {
+     "w": "hikers,",
+     "start": 4.9,
+     "end": 5.713
+    },
+    {
+     "w": "no",
+     "start": 5.974,
+     "end": 6.354
+    },
+    {
+     "w": "food,",
+     "start": 6.379,
+     "end": 6.811
+    },
+    {
+     "w": "no",
+     "start": 7.048,
+     "end": 7.428
+    },
+    {
+     "w": "water.",
+     "start": 7.452,
+     "end": 8.239
+    },
+    {
+     "w": "A:",
+     "start": 8.499,
+     "end": 8.852
+    },
+    {
+     "w": "hunger.",
+     "start": 9.084,
+     "end": 9.897
+    },
+    {
+     "w": "B:",
+     "start": 10.158,
+     "end": 10.512
+    },
+    {
+     "w": "THIRST?",
+     "start": 10.744,
+     "end": 11.229
+    }
+   ]
+  },
+  {
+   "text": "Here's the catch: it depends on your BODY, not theirs.",
+   "sec": "cd",
+   "start": 11.58,
+   "end": 15.52,
+   "words": [
+    {
+     "w": "Here's",
+     "start": 11.58,
+     "end": 12.089
+    },
+    {
+     "w": "the",
+     "start": 12.121,
+     "end": 12.384
+    },
+    {
+     "w": "catch:",
+     "start": 12.4,
+     "end": 12.697
+    },
+    {
+     "w": "it",
+     "start": 12.851,
+     "end": 13.097
+    },
+    {
+     "w": "depends",
+     "start": 13.113,
+     "end": 13.655
+    },
+    {
+     "w": "on",
+     "start": 13.69,
+     "end": 13.936
+    },
+    {
+     "w": "your",
+     "start": 13.951,
+     "end": 14.231
+    },
+    {
+     "w": "BODY,",
+     "start": 14.249,
+     "end": 14.74
+    },
+    {
+     "w": "not",
+     "start": 14.907,
+     "end": 15.17
+    },
+    {
+     "w": "theirs.",
+     "start": 15.186,
+     "end": 15.5
+    }
+   ]
+  },
+  {
+   "text": "2003: 47 people at a campus GYM, before or after working out.",
+   "sec": "cd",
+   "start": 15.84,
+   "end": 22.72,
+   "words": [
+    {
+     "w": "2003:",
+     "start": 15.84,
+     "end": 16.141
+    },
+    {
+     "w": "47",
+     "start": 16.352,
+     "end": 16.654
+    },
+    {
+     "w": "people",
+     "start": 16.673,
+     "end": 17.419
+    },
+    {
+     "w": "at",
+     "start": 17.467,
+     "end": 17.816
+    },
+    {
+     "w": "a",
+     "start": 17.839,
+     "end": 18.164
+    },
+    {
+     "w": "campus",
+     "start": 18.185,
+     "end": 18.931
+    },
+    {
+     "w": "GYM,",
+     "start": 18.979,
+     "end": 19.352
+    },
+    {
+     "w": "before",
+     "start": 19.568,
+     "end": 20.315
+    },
+    {
+     "w": "or",
+     "start": 20.363,
+     "end": 20.712
+    },
+    {
+     "w": "after",
+     "start": 20.734,
+     "end": 21.457
+    },
+    {
+     "w": "working",
+     "start": 21.503,
+     "end": 22.274
+    },
+    {
+     "w": "out.",
+     "start": 22.323,
+     "end": 22.696
+    }
+   ]
+  },
+  {
+   "text": "Right after exercising, more said THIRST, for the hikers and themselves.",
+   "sec": "cd",
+   "start": 23.04,
+   "end": 28.57,
+   "words": [
+    {
+     "w": "Right",
+     "start": 23.04,
+     "end": 23.344
+    },
+    {
+     "w": "after",
+     "start": 23.364,
+     "end": 23.885
+    },
+    {
+     "w": "exercising,",
+     "start": 23.919,
+     "end": 24.962
+    },
+    {
+     "w": "more",
+     "start": 25.167,
+     "end": 25.454
+    },
+    {
+     "w": "said",
+     "start": 25.472,
+     "end": 25.759
+    },
+    {
+     "w": "THIRST,",
+     "start": 25.777,
+     "end": 26.099
+    },
+    {
+     "w": "for",
+     "start": 26.258,
+     "end": 26.528
+    },
+    {
+     "w": "the",
+     "start": 26.545,
+     "end": 26.814
+    },
+    {
+     "w": "hikers",
+     "start": 26.831,
+     "end": 27.37
+    },
+    {
+     "w": "and",
+     "start": 27.405,
+     "end": 27.674
+    },
+    {
+     "w": "themselves.",
+     "start": 27.691,
+     "end": 28.517
+    }
+   ]
+  },
+  {
+   "text": "Hot-cold empathy GAP: what you feel now, you assume everyone feels.",
+   "sec": "cd",
+   "start": 28.89,
+   "end": 33.64,
+   "words": [
+    {
+     "w": "Hot-cold",
+     "start": 28.89,
+     "end": 29.399
+    },
+    {
+     "w": "empathy",
+     "start": 29.432,
+     "end": 30.14
+    },
+    {
+     "w": "GAP:",
+     "start": 30.185,
+     "end": 30.432
+    },
+    {
+     "w": "what",
+     "start": 30.575,
+     "end": 30.838
+    },
+    {
+     "w": "you",
+     "start": 30.854,
+     "end": 31.101
+    },
+    {
+     "w": "feel",
+     "start": 31.117,
+     "end": 31.379
+    },
+    {
+     "w": "now,",
+     "start": 31.396,
+     "end": 31.643
+    },
+    {
+     "w": "you",
+     "start": 31.786,
+     "end": 32.032
+    },
+    {
+     "w": "assume",
+     "start": 32.048,
+     "end": 32.542
+    },
+    {
+     "w": "everyone",
+     "start": 32.573,
+     "end": 33.297
+    },
+    {
+     "w": "feels.",
+     "start": 33.344,
+     "end": 33.622
+    }
+   ]
+  },
+  {
+   "text": "That empty bottle answered FOR you.",
+   "sec": "cd",
+   "start": 33.96,
+   "end": 36.22,
+   "words": [
+    {
+     "w": "That",
+     "start": 33.96,
+     "end": 34.188
+    },
+    {
+     "w": "empty",
+     "start": 34.202,
+     "end": 34.616
+    },
+    {
+     "w": "bottle",
+     "start": 34.642,
+     "end": 35.07
+    },
+    {
+     "w": "answered",
+     "start": 35.097,
+     "end": 35.725
+    },
+    {
+     "w": "FOR",
+     "start": 35.765,
+     "end": 35.979
+    },
+    {
+     "w": "you.",
+     "start": 35.993,
+     "end": 36.206
+    }
+   ]
+  },
+  {
+   "text": "A or B? Send this to the friend who food-shops HUNGRY.",
+   "sec": "cd",
+   "start": 36.54,
+   "end": 40.87,
+   "words": [
+    {
+     "w": "A",
+     "start": 36.54,
+     "end": 36.8
+    },
+    {
+     "w": "or",
+     "start": 36.817,
+     "end": 37.097
+    },
+    {
+     "w": "B?",
+     "start": 37.115,
+     "end": 37.375
+    },
+    {
+     "w": "Send",
+     "start": 37.546,
+     "end": 37.864
+    },
+    {
+     "w": "this",
+     "start": 37.884,
+     "end": 38.202
+    },
+    {
+     "w": "to",
+     "start": 38.223,
+     "end": 38.502
+    },
+    {
+     "w": "the",
+     "start": 38.52,
+     "end": 38.819
+    },
+    {
+     "w": "friend",
+     "start": 38.838,
+     "end": 39.195
+    },
+    {
+     "w": "who",
+     "start": 39.218,
+     "end": 39.517
+    },
+    {
+     "w": "food-shops",
+     "start": 39.536,
+     "end": 40.192
+    },
+    {
+     "w": "HUNGRY.",
+     "start": 40.234,
+     "end": 40.832
+    }
+   ]
+  }
+ ]
+}
