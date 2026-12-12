@@ -1,0 +1,17 @@
+{
+ "no": 257,
+ "slug": "arthur-half-call",
+ "date": "2026-12-13",
+ "slot": "19:00",
+ "due": "2026-12-14T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-13/arthur-half-call.mp4",
+ "buffer": {
+  "youtube": "6b1d0727f30f22d706b581ff",
+  "instagram": "6b1d0727669944ad5fc1a3ae",
+  "tiktok": "6b1d0728eb81417f37fa70a8"
+ },
+ "errors": {},
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Brian",
+ "duration": 38.0
+}

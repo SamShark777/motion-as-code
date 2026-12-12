@@ -1,0 +1,17 @@
+{
+ "no": 256,
+ "slug": "june-shock-button",
+ "date": "2026-12-13",
+ "slot": "14:00",
+ "due": "2026-12-13T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-13/june-shock-button.mp4",
+ "buffer": {
+  "youtube": "6b1d0724669944ad5fc1a39b",
+  "instagram": "6b1d0725f30f22d706b5814d",
+  "tiktok": "6b1d0725669944ad5fc1a39c"
+ },
+ "errors": {},
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 40.0
+}
