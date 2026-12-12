@@ -1,0 +1,18 @@
+{
+ "no": 285,
+ "slug": "fury-joshua-saw-a-fight",
+ "date": "2026-12-12",
+ "slot": "09:00",
+ "due": "2026-12-12T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-12/fury-joshua-saw-a-fight.mp4",
+ "buffer": {
+  "instagram": "6b1d4ee6bc9ba00e326b4873",
+  "tiktok": "6b1d4ee6eb81417f37100cc2"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 35.0
+}
