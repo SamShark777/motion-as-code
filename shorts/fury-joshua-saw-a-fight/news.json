@@ -1,0 +1,127 @@
+{
+ "slug": "fury-joshua-saw-a-fight",
+ "masthead": "SAT · DEC 12",
+ "music": "9e2e5e26bb.ogg",
+ "lines": [
+  {
+   "who": "gus",
+   "text": "You just watched Joshua beat Fury, and you KNOW who really won.",
+   "board": {
+    "headline": "JOSHUA\nBEATS FURY",
+    "chips": [
+     {
+      "text": "CARDIFF",
+      "color": "mus",
+      "at": 0.9
+     },
+     {
+      "text": "YOU KNOW WHO WON",
+      "color": "red",
+      "at": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "who": "nell",
+   "text": "Majority decision. Two judges had it 116–112 Joshua, one scored a draw. And the crowd booed all the holding.",
+   "say": "Majority decision. Two judges had it one-sixteen, one-twelve Joshua, one scored a draw. And the crowd booed all the holding.",
+   "board": {
+    "card": {
+     "title": "THE SCORECARDS",
+     "body": "116–112, 116–112 for Joshua. One judge: 114–114."
+    },
+    "chips": [
+     {
+      "text": "MAJORITY DECISION",
+      "color": "mus",
+      "at": 0.2
+     },
+     {
+      "text": "ONE JUDGE: DRAW",
+      "color": "paper",
+      "at": 3.4
+     },
+     {
+      "text": "CROWD BOOS",
+      "color": "red",
+      "at": 5.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "gus",
+   "text": "Easy. My guy got robbed, and anyone who disagrees is blind.",
+   "board": {
+    "figure": {
+     "mark": "none"
+    },
+    "scrawl": {
+     "text": "\"ROBBED!\"",
+     "at": 0.9
+    },
+    "stamp": {
+     "text": "BLIND?!",
+     "at": 2.4
+    }
+   },
+   "brow": "down"
+  },
+  {
+   "who": "nell",
+   "text": "That's partisan perception. In 1954, Hastorf and Cantril showed rival fans the same game film. Princeton fans counted about twice the Dartmouth fouls.",
+   "say": "That's partisan perception. In nineteen fifty-four, Hastorf and Cantril showed rival fans the same game film. Princeton fans counted about twice the Dartmouth fouls.",
+   "board": {
+    "big": {
+     "text": "PARTISAN PERCEPTION",
+     "color": "red"
+    },
+    "chips": [
+     {
+      "text": "HASTORF & CANTRIL · 1954",
+      "color": "paper",
+      "at": 2.6
+     },
+     {
+      "text": "SAME FILM",
+      "color": "teal",
+      "at": 5.8
+     },
+     {
+      "text": "~2× THE FOULS",
+      "color": "red",
+      "at": 8.0
+     }
+    ]
+   },
+   "brow": "up"
+  },
+  {
+   "who": "nell",
+   "text": "You didn't watch a fight. You watched YOUR fight.",
+   "board": {
+    "headline": "SAME FIGHT.\nYOUR FIGHT.",
+    "stamp": {
+     "text": "NOT THE SAME",
+     "at": 1.6
+    }
+   }
+  },
+  {
+   "who": "gus",
+   "text": "So who saw it right? Fair win or robbery? Vote below.",
+   "board": {
+    "vote": [
+     "FAIR WIN",
+     "ROBBERY",
+     "BORING DRAW"
+    ],
+    "big": {
+     "text": "WHO WON?",
+     "color": "teal"
+    }
+   }
+  }
+ ]
+}

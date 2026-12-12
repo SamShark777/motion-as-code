@@ -1,0 +1,32 @@
+{
+ "slug": "fury-joshua-saw-a-fight",
+ "no": 285,
+ "format": "prebuilt",
+ "look": "news-collage",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "am_michael + bf_isabella"
+ },
+ "pattern": "news-psych",
+ "cast": [
+  "gus",
+  "nell"
+ ],
+ "question": "Fair win, robbery, or boring draw?",
+ "note": "Confirmed by Al Jazeera (Dec 12 2026, Reuters/AP copy) and Sherdog (Dec 11 2026): Joshua beat Fury by majority decision at Principality Stadium, Cardiff; scorecards 116-112, 116-112 Joshua, 114-114; crowd booed/jeered through a fight marred by holding, referee warned both. No allegations involved; 'robbed' is Gus's fan opinion, not a claim. Not used (single-source): 74,074 attendance, media scorecards. Psychology: Hastorf & Cantril 1954, 'They saw a game', J Abnormal & Social Psych 49(1):129-134 (DOI 10.1037/h0057880); Princeton students saw Dartmouth commit about twice / ~2.5x the infractions Dartmouth students saw (Dartmouth Rauner Library blog; DigNittany summary). Music: Got Funk (9e2e5e26bb.ogg); previous news Short used Gloom Horizon.",
+ "post": {
+  "title": "Joshua Beat Fury. You Didn't See the Same Fight. #shorts",
+  "description": "Anthony Joshua beat Tyson Fury by majority decision in Cardiff: two judges scored it 116-112 for Joshua and one scored it a 114-114 draw, while the crowd booed repeated holding through the fight. Same fight, very different verdicts. Gus and Nell talk about partisan perception: in 1954, Hastorf and Cantril showed Princeton and Dartmouth students the same film of a rough football game, and Princeton fans counted about twice as many Dartmouth fouls as Dartmouth fans did. Fair win, robbery, or boring draw? Comment below. Sources: Al Jazeera (Dec 12, 2026); Sherdog (Dec 11, 2026); Hastorf & Cantril, Journal of Abnormal and Social Psychology 49(1), 1954. Music: \"Got Funk\" by Kevin MacLeod (incompetech.com), CC BY 4.0. #psychology #boxing #joshuafury #news #shorts",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Joshua vs Fury",
+   "boxing",
+   "partisan perception",
+   "They Saw a Game",
+   "psychology",
+   "news"
+  ]
+ }
+}
