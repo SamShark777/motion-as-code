@@ -1,0 +1,303 @@
+{
+ "slug": "gus-buy-time",
+ "no": 262,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Gus",
+ "episode": 11,
+ "cast": [
+  "gus",
+  "finn"
+ ],
+ "title": [
+  "Buy",
+  "Time"
+ ],
+ "credit": "Whillans, Dunn et al. · 2017",
+ "handle": "@aroundthestrangeai",
+ "hud": {
+  "clock_label": "SATURDAY SO FAR",
+  "count_label": "HOURS WON BACK",
+  "count_total": 2,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "Pay to Skip the Chore",
+ "thumb_emph": "Skip",
+ "thumb_mood": "thinking",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "You've got forty bucks and a sink full of dishes.",
+  "lean": "proof",
+  "snapback": "The treat? NOPE. It's B."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who never skips a chore.",
+ "post": {
+  "title": "$40: A Treat or Skip a Chore? Pause and Pick #shorts",
+  "description": "A or B? Tell me in the comments before you check.\nSend this to the friend who never skips a chore.\n\nYou've got $40 and a sink full of dishes. What makes you happier: a treat for yourself, or paying to skip a chore? In 2017, Ashley Whillans, Elizabeth Dunn and colleagues gave 60 working adults in Vancouver $40 on two weekends in a row: one weekend they bought something material, the other something that saved them time. After the time-saving purchase they reported more positive mood and less time pressure at the end of the day. Across surveys of more than 6,000 people in the US, Canada, Denmark and the Netherlands, spending on time-saving services was linked to greater life satisfaction. Yet when 98 working adults were asked how they'd spend a $40 windfall, only 2% mentioned buying time.\n\nStudy: Whillans, Dunn, Smeets, Bekkers & Norton (2017), 'Buying time promotes happiness', PNAS 114(32), 8523-8527.\n\n#psychology #happiness #money #chores #shorts",
+  "tags": [
+   "buying time",
+   "time poverty",
+   "happiness",
+   "money and happiness",
+   "chores",
+   "pause and pick",
+   "psychology",
+   "Ashley Whillans",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "GTHook",
+   "chunks": [
+    [
+     "You've got"
+    ],
+    [
+     "forty bucks."
+    ],
+    [
+     "And a SINK",
+     {
+      "emph": "SINK"
+     }
+    ],
+    [
+     "full of dishes."
+    ]
+   ],
+   "text": "You've got forty bucks. And a SINK full of dishes.",
+   "tone": "wry, a little tired",
+   "hud": {
+    "title": "SATURDAY 9 AM",
+    "clock": 0,
+    "run": true,
+    "count": 0
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "GTPick",
+   "chunks": [
+    [
+     "Pause and pick."
+    ],
+    [
+     "Happier:"
+    ],
+    [
+     "A, a treat,"
+    ],
+    [
+     "or B, paying"
+    ],
+    [
+     "to SKIP",
+     {
+      "emph": "SKIP"
+     }
+    ],
+    [
+     "a chore?"
+    ]
+   ],
+   "text": "Pause and pick. Happier: A, a treat, or B, paying to SKIP a chore?",
+   "tone": "curious, playfully",
+   "hud": {
+    "title": "PAUSE AND PICK",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "GTTwist",
+   "chunks": [
+    [
+     "The treat?"
+    ],
+    [
+     "NOPE.",
+     {
+      "emph": "NOPE"
+     }
+    ],
+    [
+     "It's B."
+    ]
+   ],
+   "text": "The treat? NOPE. It's B.",
+   "tone": "surprised, firm",
+   "hud": {
+    "title": "THE TWIST"
+   },
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "GTStudy",
+   "chunks": [
+    [
+     "2017:"
+    ],
+    [
+     "sixty workers"
+    ],
+    [
+     "got forty DOLLARS,",
+     {
+      "emph": "DOLLARS"
+     }
+    ],
+    [
+     "two weekends"
+    ],
+    [
+     "running."
+    ]
+   ],
+   "text": "2017: sixty workers got forty DOLLARS, two weekends running.",
+   "tone": "storytelling",
+   "say": "Twenty seventeen: sixty workers got forty DOLLARS, two weekends running.",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "GTResult",
+   "chunks": [
+    [
+     "Buying time"
+    ],
+    [
+     "beat buying stuff:"
+    ],
+    [
+     "happier,"
+    ],
+    [
+     "and less RUSHED.",
+     {
+      "emph": "RUSHED"
+     }
+    ]
+   ],
+   "text": "Buying time beat buying stuff: happier, and less RUSHED.",
+   "tone": "matter-of-fact, then warm",
+   "hud": {
+    "title": "THE RESULT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "GTName",
+   "chunks": [
+    [
+     "It's called"
+    ],
+    [
+     "buying TIME.",
+     {
+      "emph": "TIME"
+     }
+    ],
+    [
+     "Yet just"
+    ],
+    [
+     "two percent"
+    ],
+    [
+     "think of it."
+    ]
+   ],
+   "text": "It's called buying TIME. Yet just two percent think of it.",
+   "tone": "confident, a little teasing",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "GTPayoff",
+   "chunks": [
+    [
+     "So you pay"
+    ],
+    [
+     "for the dishes."
+    ],
+    [
+     "Finn texts:"
+    ],
+    [
+     "quiz night?"
+    ],
+    [
+     "You actually GO.",
+     {
+      "emph": "GO"
+     }
+    ]
+   ],
+   "text": "So you pay for the dishes. Finn texts: quiz night? You actually GO.",
+   "tone": "relieved, delighted",
+   "hud": {
+    "title": "SATURDAY 7 PM",
+    "clock": 36000,
+    "run": true,
+    "count": 2
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "GTEnd",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who never skips"
+    ],
+    [
+     "a CHORE.",
+     {
+      "emph": "CHORE"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who never skips a CHORE.",
+   "tone": "warmly, mischievously",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "slug": "otto-humblebrag",
+ "no": 264,
+ "format": "retro",
+ "look": "retro",
+ "series": "Otto",
+ "episode": 16,
+ "cast": [
+  "otto",
+  "mae"
+ ],
+ "title": [
+  "Humble",
+  "Brag"
+ ],
+ "credit": "Sezer, Gino & Norton · 2018",
+ "handle": "@aroundthestrangeai",
+ "thumb_text": "The Humblebrag Backfires",
+ "thumb_emph": "Backfires",
+ "thumb_mood": "smug",
+ "music_vibe": "playful",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Otto posts: 'So tired of being asked to give keynotes.' You've posted one too.",
+  "lean": "pain",
+  "snapback": "Feels modest? It's the LEAST liked."
+ },
+ "relate": "barnum",
+ "question": "Worst humblebrag you've seen?",
+ "share": "Send this to the friend who's 'so blessed.'",
+ "post": {
+  "title": "Why Humblebrags Backfire #shorts",
+  "description": "Worst humblebrag you've seen? Tell me in the comments.\nSend this to the friend who's 'so blessed.'\n\n'So tired of being asked to give keynotes.' A brag dressed up as a complaint. In 2018, Ovul Sezer, Francesca Gino and Michael Norton studied humblebragging across seven studies: about 70% of people in one study could recall a recent humblebrag they'd heard. When people rated plain brags, plain complaints and humblebrags, the humblebraggers were liked less and seen as less sincere than people who simply bragged or simply complained. The cause was sincerity: people hear the brag and the fake modesty. If you have good news, just share it.\n\nStudy: Sezer, Gino & Norton (2018), 'Humblebragging: A distinct - and ineffective - self-presentation strategy', Journal of Personality and Social Psychology 114(1), 52-74.\n\n#psychology #humblebrag #socialmedia #overthinking #shorts",
+  "tags": [
+   "humblebrag",
+   "humblebragging",
+   "bragging",
+   "self-presentation",
+   "social media",
+   "psychology",
+   "Michael Norton",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "Hook",
+   "art": "HBHook",
+   "chunks": [
+    [
+     "Otto posts:"
+    ],
+    [
+     "'So TIRED",
+     {
+      "emph": "TIRED"
+     }
+    ],
+    [
+     "of being asked"
+    ],
+    [
+     "to give keynotes.'"
+    ]
+   ],
+   "text": "Otto posts: 'So TIRED of being asked to give keynotes.'",
+   "tone": "smug, mock-weary",
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "scene": "You",
+   "art": "HBYou",
+   "chunks": [
+    [
+     "You've posted"
+    ],
+    [
+     "one too:"
+    ],
+    [
+     "a brag dressed"
+    ],
+    [
+     "as a COMPLAINT.",
+     {
+      "emph": "COMPLAINT"
+     }
+    ]
+   ],
+   "text": "You've posted one too: a brag dressed as a COMPLAINT.",
+   "tone": "knowing, teasing"
+  },
+  {
+   "scene": "Snapback",
+   "art": "HBTwist",
+   "chunks": [
+    [
+     "Feels modest?"
+    ],
+    [
+     "It's the"
+    ],
+    [
+     "LEAST liked.",
+     {
+      "emph": "LEAST"
+     }
+    ]
+   ],
+   "text": "Feels modest? It's the LEAST liked.",
+   "tone": "surprised, firm",
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "scene": "Study",
+   "art": "HBStudy",
+   "chunks": [
+    [
+     "2018:"
+    ],
+    [
+     "people rated"
+    ],
+    [
+     "plain brags,"
+    ],
+    [
+     "plain complaints"
+    ],
+    [
+     "and HUMBLEBRAGS.",
+     {
+      "emph": "HUMBLEBRAGS"
+     }
+    ]
+   ],
+   "text": "2018: people rated plain brags, plain complaints and HUMBLEBRAGS.",
+   "tone": "storytelling",
+   "say": "Twenty eighteen: people rated plain brags, plain complaints and HUMBLEBRAGS."
+  },
+  {
+   "scene": "Result",
+   "art": "HBResult",
+   "chunks": [
+    [
+     "Humblebraggers were"
+    ],
+    [
+     "liked less,"
+    ],
+    [
+     "and seen as"
+    ],
+    [
+     "less SINCERE,",
+     {
+      "emph": "SINCERE"
+     }
+    ],
+    [
+     "than both."
+    ]
+   ],
+   "text": "Humblebraggers were liked less, and seen as less SINCERE, than both.",
+   "tone": "matter-of-fact, a little amused"
+  },
+  {
+   "scene": "Name",
+   "art": "HBName",
+   "chunks": [
+    [
+     "Called a"
+    ],
+    [
+     "HUMBLEBRAG.",
+     {
+      "emph": "HUMBLEBRAG"
+     }
+    ],
+    [
+     "People hear"
+    ],
+    [
+     "the brag,"
+    ],
+    [
+     "and the fake."
+    ]
+   ],
+   "text": "Called a HUMBLEBRAG. People hear the brag, and the fake.",
+   "tone": "confident, dry"
+  },
+  {
+   "scene": "Payoff",
+   "art": "HBPayoff",
+   "chunks": [
+    [
+     "Otto deletes it."
+    ],
+    [
+     "Posts: 'Giving"
+    ],
+    [
+     "a keynote. Proud!'"
+    ],
+    [
+     "Mae CLAPS.",
+     {
+      "emph": "CLAPS"
+     }
+    ]
+   ],
+   "text": "Otto deletes it. Posts: 'Giving a keynote. Proud!' Mae CLAPS.",
+   "tone": "warm, relieved"
+  },
+  {
+   "scene": "End",
+   "art": "HBEnd",
+   "chunks": [
+    [
+     "Worst humblebrag"
+    ],
+    [
+     "you've seen?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who's 'so BLESSED.'",
+     {
+      "emph": "BLESSED"
+     }
+    ]
+   ],
+   "text": "Worst humblebrag you've seen? Send this to the friend who's 'so BLESSED.'",
+   "tone": "warmly, mischievously"
+  }
+ ]
+}
