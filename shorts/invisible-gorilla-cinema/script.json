@@ -1,0 +1,37 @@
+{
+ "slug": "invisible-gorilla-cinema",
+ "no": 286,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "question": "Would you have spotted the gorilla?",
+ "music": "Thief in the Night",
+ "note": "Cinematic story No. 6. Simons & Chabris (1999), 'Gorillas in our midst: sustained inattentional blindness for dynamic events', Perception 28:1059-1074 (Harvard). Viewers watched a video of two teams (white shirts / black shirts) passing basketballs and counted the passes of one team. A person in a gorilla suit walked into the middle of the game, stopped, faced the camera, thumped its chest and walked off, on screen for a total of nine seconds. About half of the observers failed to notice the gorilla; noticing was more likely when counting the black team. Story chosen instead of Festinger's 'When Prophecy Fails' (1956) because Wikipedia now reports archival work (Kelly, 2025) disputing that book's core claims. Sources checked: apa.org/monitor/apr01/blindness (APA Monitor, Apr 2001: 'half of the observers failed to notice', 'a total of nine seconds on screen'), gsas.harvard.edu/news/paying-attention (Harvard GSAS interview with Chabris, 2017: 'visible for nine seconds'). Real researchers are not drawn; all characters are an original cast.",
+ "lines": [
+  "Imagine a gorilla walks past you… and you never even see it.",
+  "In 1999, psychologists at Harvard filmed students passing basketballs.",
+  "Viewers had one job: count the passes by the team in white.",
+  "Then someone in a gorilla suit walks into the middle of the game.",
+  "It stops, faces the camera, and pounds its chest. Nine whole seconds.",
+  "Half the viewers never noticed it.",
+  "Your focus doesn't just choose what you see. It chooses what you miss.",
+  "Would you have spotted the gorilla? Comment below."
+ ],
+ "post": {
+  "title": "A Gorilla Walked Through the Game. Half Never Saw It. #shorts",
+  "description": "Would you have spotted the gorilla? Comment below.\n\n1999: psychologists at Harvard asked viewers to count the passes made by the team in white. Halfway through, a person in a gorilla suit walked into the middle of the game, faced the camera and thumped its chest - nine seconds on screen. About half of the viewers never noticed it. That's inattentional blindness: focus decides what you miss.\n\nSource: Simons & Chabris, 1999 (\"Gorillas in our midst\").\nMusic: \"Thief in the Night\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #invisiblegorilla #attention #inattentionalblindness #shorts",
+  "tags": [
+   "invisible gorilla",
+   "selective attention test",
+   "inattentional blindness",
+   "Simons and Chabris",
+   "psychology",
+   "attention"
+  ]
+ }
+}
