@@ -1,6 +1,7 @@
 {
- "enabled": true,
+ "enabled": false,
  "slot": "09:00",
  "from": "2026-11-17",
- "note": "Shivam 2026-11-16: daily news + psychology Short (Gus + Nell, HyperFrames news collage) takes the 09:00 slot; the regular pipeline posts 14:00 + 19:00. Set enabled false to give 09:00 back."
+ "note": "Shivam 2026-11-16: daily news + psychology Short (Gus + Nell, HyperFrames news collage) takes the 09:00 slot; the regular pipeline posts 14:00 + 19:00. Set enabled false to give 09:00 back.",
+ "note_2026_12_13": "Shivam: news Short removed permanently (last on every platform since Nov 17: YT median 26, IG 118 / 15% retention). 09:00 now belongs to the Toon3D explainer Short."
 }

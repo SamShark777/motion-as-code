@@ -1,3 +1,8 @@
+> **2026-12-13 BRAND STYLE + LINEUP CUT (Shivam).** "Save this style and use it more prominently … look at our stats, remove what has been consistently performing poor permanently, keep what's working."
+> 1. **Toon3D explainer (`toon3d`) is the brand style** — shorts/styles/STYLES.md section + tools/toon3d/README.md. It gets the **09:00 slot every day** via the "Toon3D explainer Short" scheduled task (format `prebuilt`, look `toon3d`, voice Kokoro Heart).
+> 2. **Removed permanently:** the daily news Short (news-psych / news-collage — last on every platform since Nov 17: YouTube median 26, Instagram 118 views at 15% retention, 5 of 7 not even reaching YouTube in the Dec 6 week). shorts/news/config.json `enabled: false`; its scheduled task is off. Ted type 2 and German Expressionism are `retired` in styles.json (pick_style.py skips retired styles). Never re-enable any of them.
+> 3. **Kept:** tedmg, retro and xplog stay at weight 2 in the 14:00/19:00 rotation (all three still make 500+ YouTube Shorts — milo-weather-talk 1,026, otto-lunch-talker 998, mae-said-no 930, gus-name-letters 533); the 16:30 cinematic story every 3 days stays (one-dollar-lie 1,006 YT, asch 84% TikTok retention).
+
 > **2026-11-30 RETENTION RESET (Shivam, from the Nov 29 review). Applies to every script not yet built, all styles; overrides older length/hook rules where they conflict.**
 > 1. **Open with "you", inside the moment, and make the viewer predict** ("You've wanted to END this call for ten minutes…"), then the snapback proves the prediction wrong. Character stories: line 1 = the character's moment, line 2 turns it to "you" within 3 s.
 > 2. **Length 30–35 s: 65–85 spoken words, 7–9 lines.** No Short over 40 s.

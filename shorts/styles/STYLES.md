@@ -17,6 +17,20 @@ our pipeline actually rendered — that is the quality bar.
 | kit / engine | `design_kit/tedmg-kit.jsx` / `tedmg-engine.jsx` | `design_kit/retro-kit.jsx` / `retro-engine.jsx` |
 | cast | `characters/tedmg-cast.json`: Milo, Nia, Theo, Rosa, Dev, June — `tedmg/cast-sheet.jpg` | `characters/retro-cast.json`: Arthur, Mae, Otto, Lila, The Critic, The Doubt — `retro/cast-sheet.jpg` |
 
+
+## Toon3D explainer (`toon3d`, Shivam 2026-12-13) — THE BRAND STYLE
+
+The channel's main look from now on, used more than any other style: a daily 09:00 Short of its own (it replaced the
+news Short). Cel-shaded 3D cutaways in a warm beige pegboard room, thick ink outlines, hatched cut faces, Lilita One
+kinetic labels with count-up numbers, one-word captions, flat 2D arrows/gauges/bursts on top, a camera that never stops.
+Engine, rules and example: `tools/toon3d/README.md` and `tools/toon3d/example-pistol/` (the original reference Shivam
+picked, a mechanical explainer). Pictures: `shorts/styles/toon3d/`.
+For psychology it shows the **mechanism inside**: a sliced-open 3D brain/body/object with the effect playing out in it
+(the amygdala lighting up before the cortex catches up, a dopamine "slot machine" in a phone, a memory being re-written,
+adenosine piling up while caffeine blocks it). One clear mechanism per Short, labels name each part as it appears,
+a number that counts up, and a payoff that ties it back to "you". Same script rules as everything else (RUNBOOK
+2026-11-30 box: "you" opener, 30–40 s, a new picture every 1–1.5 s, comment question at the end, real studies only).
+
 ## ted-MG motion graphics
 - **Look:** flat-vector cartoon, round cream heads with dot eyes and expressive brows, thick ink outlines;
   warm muted sets (party with string lights, bedroom, night street, theatre stage, soft close-up walls, navy data

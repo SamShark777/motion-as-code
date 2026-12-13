@@ -3,6 +3,18 @@
   "max_in_a_row": 2,
   "styles": [
     {
+      "id": "toon3d",
+      "name": "Toon3D explainer (brand style)",
+      "format": "prebuilt",
+      "look": "toon3d",
+      "example": "tools/toon3d/example-pistol",
+      "engine": "tools/toon3d/build.py",
+      "brand": true,
+      "auto": false,
+      "build": "own daily 09:00 slot via the 'Toon3D explainer Short' scheduled task (tools/toon3d/README.md); not picked by pick_style.py",
+      "note_2026_12_13": "Shivam: the channel's brand look from now on \u2014 beige pegboard room, cel-shaded 3D cutaways with thick ink outlines, Lilita One kinetic labels, one-word Poppins captions. Used more than any other style."
+    },
+    {
       "id": "ted2",
       "name": "Ted type 2",
       "format": "cdesign",
@@ -11,7 +23,9 @@
       "example": "shorts/rename-nerves",
       "min_gap": 2,
       "auto": false,
-      "note_2026_11_30": "Shivam: removed from rotation (weakest on YouTube for weeks)."
+      "note_2026_11_30": "Shivam: removed from rotation (weakest on YouTube for weeks).",
+      "retired": true,
+      "note_2026_12_13": "Shivam: retired permanently (weakest on YouTube for weeks). Do not bring back."
     },
     {
       "id": "tedmg",
@@ -48,9 +62,12 @@
       "cast": "shorts/characters/expressionism-cast.json",
       "example": "shorts/money-evil",
       "build": "manual: Higgsfield art (cast sheet as reference) + HyperFrames (/root/hf/tools/build_money.py pattern), posted as prebuilt",
-      "auto": false
+      "auto": false,
+      "retired": true,
+      "note_2026_12_13": "Shivam: retired permanently (12 YT views). Do not bring back."
     }
   ],
-  "weights_note": "2026-11-30 (Shivam): ted2 out of rotation; xplog, retro, tedmg weight 2 each (xplog made the 2 best Reels since Oct 30).",
-  "rotation_note": "2026-11-08 (Shivam): through the Nov 15 review, retro + tedmg carry the rotation; ted2 limited to at most 1 in any 3 picks (min_gap 2 = not picked if it was one of the last 2), so about one Ted 2 a day. expressionism stays auto:false (paused, 12 views); off-slot topical tests (vox-explainer, hyperframes) paused too. 2026-11-09 (Shivam): experiment log (xplog) added to the rotation at weight 1 (retro/tedmg stay 2x), so roughly 1 pick in 5-6 until the review."
+  "weights_note": "2026-12-13 (Shivam): toon3d is the brand style and gets its own daily 09:00 Short (replacing the news Short). The 14:00/19:00 rotation stays xplog, retro, tedmg at weight 2 each (all three still produce 500+ YouTube hits; Dec 6 review). 2026-11-30 (Shivam): ted2 out of rotation; xplog, retro, tedmg weight 2 each (xplog made the 2 best Reels since Oct 30).",
+  "rotation_note": "2026-11-08 (Shivam): through the Nov 15 review, retro + tedmg carry the rotation; ted2 limited to at most 1 in any 3 picks (min_gap 2 = not picked if it was one of the last 2), so about one Ted 2 a day. expressionism stays auto:false (paused, 12 views); off-slot topical tests (vox-explainer, hyperframes) paused too. 2026-11-09 (Shivam): experiment log (xplog) added to the rotation at weight 1 (retro/tedmg stay 2x), so roughly 1 pick in 5-6 until the review.",
+  "retired_note": "2026-12-13 (Shivam): retired styles and formats are out of the lineup permanently \u2014 ted2, expressionism, stick, game-show, whiteboard, one-line, editorial, vox-explainer, nova, pixel-lab and the daily news Short (news-collage / news-psych). Never re-enable them."
 }
