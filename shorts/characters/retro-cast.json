@@ -27,7 +27,8 @@
     "ep 12 (arthur-rainy-trip, with Mae): smiles at a photo of the worst camping trip ever (rain all week, flooded tent); fading affect bias (Walker, Vogl & Thompson 1997); 'Camping again?' 'Obviously.'",
     "ep 13 (arthur-five-replay-signs, with The Critic; signs-list): day three of the same worry; 5 signs your brain is on replay; rumination drops after a 90-minute nature walk vs traffic (Bratman et al. 2015 PNAS); takes the park, the Critic goes quiet",
     "ep 14 (arthur-half-call, with Otto; pattern: test): Otto takes a phone call beside him and he can't think; halfalogue (Emberson, Lupyan, Goldstein & Spivey 2010, Cornell: hearing one side of a call hurt attention tasks, both sides didn't; the missing half can't be predicted); not the volume",
-    "ep 15 cameo (lila-hot-chocolate): frozen at 7:50 AM, thaws when Lila hands him the spare hot chocolate"
+    "ep 15 cameo (lila-hot-chocolate): frozen at 7:50 AM, thaws when Lila hands him the spare hot chocolate",
+    "ep 16 (arthur-barista-chat, with The Doubt): next in the coffee queue, card ready, eyes on his phone; weak ties (Sandstrom & Dunn 2014: customers told to chat with the barista left in a better mood and felt more belonging than those told to be efficient); looks up, 'Busy morning?', leaves smiling"
    ]
   },
   "critic": {
@@ -71,7 +72,8 @@
     "ep 14 (mae-said-no, with The Doubt + Otto): says no to Otto's barbecue, lies awake sure he's furious; invitation declines (Givi & Kirk 2023: five experiments, 2,000+ people; decliners overestimate the inviter's upset); Monday Otto shrugs 'next month, then'",
     "ep 15 (lila-froze-pitch): her mentee Lila is sure the room wrote her off; sees a good pitch: 'What freeze?'",
     "ep 16 (mae-bedtime-list, with The Doubt): lights out and her brain reads tomorrow out loud; bedtime to-do list (Scullin et al. 2018: 57 young adults in a sleep lab fell asleep ~9 min faster after 5 min writing a to-do list vs a done list; more specific, faster); writes it down, The Doubt has nothing left to read",
-    "ep 17 cameo (otto-humblebrag): claps for Otto's plain, honest post"
+    "ep 17 cameo (otto-humblebrag): claps for Otto's plain, honest post",
+    "ep 18 (mae-secret-replay, with The Doubt + Otto cameo): secretly applied for a new job; thinks the hard part is hiding it in meetings; secrecy (Slepian, Chun & Mason 2017: 13,000+ secrets; minds wandered to secrets about twice as often as people had to hide them, and the mind-wandering, not the hiding, went with lower well-being); the real cost is the 2 AM replay"
    ]
   },
   "otto": {
@@ -100,7 +102,8 @@
     "ep 13 (lila-payday-coffee): speechless for once when Lila hands him a coffee ('For me?!')",
     "ep 14 (otto-lunch-talker, with Lila; signs-list): talks through a whole lunch and calls it a great chat; '3 signs you talk more than you ask'; question-asking increases liking (Huang, Yeomans, Brooks, Minson & Gino 2017: follow-up questions liked more); next lunch asks 'then what happened?' and Lila stays for dessert. Cameo in mae-said-no: shrugs off Mae's no",
     "ep 15 (arthur-half-call): loud phone call at the next desk ('UH-HUH. NO, NO… TUESDAY?'); the desk caller",
-    "ep 16 (otto-humblebrag, with Mae): posts 'So tired of being asked to give keynotes. Ugh. #blessed'; humblebragging (Sezer, Gino & Norton 2018: humblebraggers liked less and seen as less sincere than plain braggers or complainers); deletes it, posts 'Giving a keynote on Friday. Proud!'"
+    "ep 16 (otto-humblebrag, with Mae): posts 'So tired of being asked to give keynotes. Ugh. #blessed'; humblebragging (Sezer, Gino & Norton 2018: humblebraggers liked less and seen as less sincere than plain braggers or complainers); deletes it, posts 'Giving a keynote on Friday. Proud!'",
+    "ep 17 cameo (mae-secret-replay): strolls past Mae's desk and asks 'ANY NEWS?' in the team meeting"
    ]
   },
   "lila": {
@@ -149,7 +152,9 @@
     "ep 6 (mae-said-no): whispers 'he's furious, he'll never invite you again' from Mae's shoulder; shrinks to a pea when Otto shrugs",
     "ep 7 (lila-froze-pitch): whispers 'THEY ALL SAW' over the room in your head",
     "ep 8 (mae-bedtime-list): reads Mae's to-do list aloud from a scroll at 11 PM; once she writes it down the scroll is blank and he dozes off",
-    "ep 9 (lila-hot-chocolate): whispers 'IT'S NOTHING… WEIRD?' to Lila about a spare hot chocolate; dozes off once she hands it over"
+    "ep 9 (lila-hot-chocolate): whispers 'IT'S NOTHING… WEIRD?' to Lila about a spare hot chocolate; dozes off once she hands it over",
+    "ep 10 (arthur-barista-chat): whispers 'GRAB & GO, small talk is a waste of time' to Arthur in the coffee queue",
+    "ep 11 (mae-secret-replay): turns up beside Mae when she's alone; spins 'WHAT IF' rings on the heavy side of the scale"
    ]
   }
  }

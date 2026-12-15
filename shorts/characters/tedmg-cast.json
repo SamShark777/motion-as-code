@@ -29,7 +29,8 @@
     "ep 13 (milo-weather-talk, with Nia): third weather chat at a party, too scared to ask anything real ('they'll think I'm weird'); deep talk with strangers (Kardas, Kumar & Epley 2021: 12 experiments, 1,800+ people, deep talks less awkward and more connecting than expected); asks 'what are you proud of?' and they talk till the music stops",
     "ep 14 (theo-midnight-photos, Theo leads): peeks in at midnight; stand-in for the viewer, lonely at night until his old photos fly in as backup; grins in the doorway when Theo's student replies",
     "ep 15 (dev-four-seconds, Dev leads): the silent friend at lunch; snorts, then laughs too hard to breathe; 'SO ANYWAY—'",
-    "ep 16 cameo (june-shock-button): the friend who can't sit still, leg jiggling on a waiting-room chair"
+    "ep 16 cameo (june-shock-button): the friend who can't sit still, leg jiggling on a waiting-room chair",
+    "ep 17 cameo (rosa-just-ask): at the next desk; says YES! before Rosa finishes asking and takes half her pile"
    ]
   },
   "nia": {
@@ -90,7 +91,8 @@
     "ep 15 (rosa-yellow-pages): covers Rosa's notes and says 'Now tell me.'",
     "ep 16 (theo-midnight-photos, with Milo; pattern: test): scrolling old photos at midnight again, looks like wallowing; nostalgia (Wildschut, Sedikides, Arndt & Routledge 2006: nostalgic memories are full of close others, recalling one raised social connectedness and self-regard; loneliness triggers it); texts an old student 'remember room 12?', gets 'MR. THEO!!'",
     "ep 6 cameo (nia-big-spoon): raises an eyebrow at Nia's scoop; the big-spoon friend at the end",
-    "ep 7 cameo (nia-loading-bar): walks on stage with a SHOW YOUR WORK sign"
+    "ep 7 cameo (nia-loading-bar): walks on stage with a SHOW YOUR WORK sign",
+    "ep 8 cameo (june-time-capsule): walks on stage with a yellowed envelope from an ordinary Tuesday in 1987"
    ]
   },
   "rosa": {
@@ -113,7 +115,8 @@
     "ep 7 (rosa-perfect-birthday, with Nia): her birthday HAS to be the happiest night ever, so she keeps checking 'happy yet?'; valuing happiness backfires (Mauss et al. 2011); laughs for real when Nia drops the cake",
     "ep 8 (rosa-mirror-photo, with June): hates her face in the group photo ('delete it, I look wrong'); mirror image vs true image, mere exposure (Mita, Dermer & Knight 1977); June: 'that's just your face', Rosa keeps it",
     "ep 9 (rosa-yellow-pages, with Theo; signs-list): exam Friday, highlighted the whole book; '5 signs you study the way that feels good'; generation effect (Slamecka & Graf 1978); Theo covers her notes, 'now tell me', she remembers",
-    "ep 10 (rosa-worry-slot, with Nia; pattern: test): at her desk at 3 PM worrying about Friday, again; worry postponement (Borkovec, Wilkinson, Folensbee & Lerman 1983: 4 weeks of saving worry for one set time and place cut daily worry vs no plan); books 5:30, by then Friday feels tiny"
+    "ep 10 (rosa-worry-slot, with Nia; pattern: test): at her desk at 3 PM worrying about Friday, again; worry postponement (Borkovec, Wilkinson, Folensbee & Lerman 1983: 4 weeks of saving worry for one set time and place cut daily worry vs no plan); books 5:30, by then Friday feels tiny",
+    "ep 11 (rosa-just-ask, with Milo; pattern: test): drowning in work, Milo right there, doesn't ask; 'how many would you ask before five say yes?' (Flynn & Lake 2008: people overestimated by about 50% how many they'd have to ask; they forget saying no is awkward too); asks Milo, he says yes before she finishes"
    ]
   },
   "dev": {
@@ -164,7 +167,8 @@
     "ep 9 (june-day-22, with Theo; signs-list): day 22 of a running habit, 'it should be automatic by now'; '5 signs your new habit is working'; habit formation (Lally et al. 2010: about 66 days on average, one missed day had little effect; the 21-day rule came from a 1960 self-help book); laces up on day 23",
     "ep 10 (june-ask-advice, with Nia; pattern: test): two hours stuck on one task, won't ask for help ('they'll think I'm clueless'); asking for advice boosts perceived competence (Brooks, Gino & Schweitzer 2015: more so on hard tasks and when the evaluator is the one asked); asks Nia, done in five minutes",
     "ep 10 cameo (dev-empty-bottle): runs the gym questionnaire with a clipboard; the friend who food-shops hungry",
-    "ep 11 (june-shock-button, with Milo): phone dies in a waiting room, 15 minutes with her thoughts; 'Just think' (Wilson et al. 2014: across 11 studies people mostly disliked 6-15 min alone thinking; 67% of men (12/18) and 25% of women (6/24) gave themselves a shock they'd said they'd pay to avoid); grabbing the phone in every queue is very human"
+    "ep 11 (june-shock-button, with Milo): phone dies in a waiting room, 15 minutes with her thoughts; 'Just think' (Wilson et al. 2014: across 11 studies people mostly disliked 6-15 min alone thinking; 67% of men (12/18) and 25% of women (6/24) gave themselves a shock they'd said they'd pay to avoid); grabbing the phone in every queue is very human",
+    "ep 12 (june-time-capsule, with Theo cameo): would never save an ordinary Tuesday; rediscovery (Zhang, Kim, Brooks, Gino & Norton 2014: 135 students' time capsules, three months later far more curious than they predicted); writes three lines tonight: lunch, a chat, the song"
    ]
   }
  }

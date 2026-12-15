@@ -1,0 +1,282 @@
+{
+ "slug": "arthur-barista-chat",
+ "no": 265,
+ "format": "retro",
+ "look": "retro",
+ "series": "Arthur",
+ "episode": 16,
+ "cast": [
+  "arthur",
+  "doubt"
+ ],
+ "title": [
+  "Talk to",
+  "the Barista"
+ ],
+ "credit": "Sandstrom & Dunn · 2014",
+ "thumb_text": "Talk to the Barista",
+ "thumb_emph": "Barista",
+ "thumb_mood": "worried",
+ "music_vibe": "warm",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "You're next in the coffee queue: card ready, eyes down.",
+  "lean": "pain",
+  "snapback": "Wrong. That tiny chat makes you HAPPIER."
+ },
+ "relate": "barnum",
+ "question": "Chat or rush?",
+ "share": "Send this to the friend who orders without looking up.",
+ "post": {
+  "title": "Why You Should Talk to Your Barista #shorts",
+  "description": "Chat or rush? Tell me in the comments.\nSend this to the friend who orders without looking up.\n\nYou're next in the coffee queue, card ready, eyes on your phone: get in, get out. Gillian Sandstrom and Elizabeth Dunn tested that habit. Coffee-shop customers were asked either to have a genuine interaction with the cashier (smile, make eye contact, have a brief conversation) or to be as efficient as possible and avoid unnecessary conversation. The people who chatted came away in a better mood than the efficient ones, and the effect ran through a stronger feeling of belonging. Small moments with near-strangers (weak ties) still count.\n\nStudy: Sandstrom & Dunn (2014), 'Is efficiency overrated? Minimal social interactions lead to belonging and positive affect', Social Psychological and Personality Science 5(4), 437-442.\n\n#psychology #happiness #smalltalk #overthinking #shorts",
+  "tags": [
+   "weak ties",
+   "small talk",
+   "barista study",
+   "Gillian Sandstrom",
+   "belonging",
+   "happiness",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "BCHook",
+   "chunks": [
+    [
+     "You're next"
+    ],
+    [
+     "in the"
+    ],
+    [
+     "COFFEE queue.",
+     {
+      "emph": "COFFEE"
+     }
+    ],
+    [
+     "Card ready."
+    ],
+    [
+     "Eyes down."
+    ]
+   ],
+   "text": "You're next in the COFFEE queue. Card ready. Eyes down.",
+   "tone": "dry, observant",
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "BCDoubt",
+   "chunks": [
+    [
+     "Just grab it"
+    ],
+    [
+     "and go."
+    ],
+    [
+     "Chatting is"
+    ],
+    [
+     "a waste"
+    ],
+    [
+     "of TIME,",
+     {
+      "emph": "TIME"
+     }
+    ],
+    [
+     "right?"
+    ]
+   ],
+   "text": "Just grab it and go. Chatting is a waste of TIME, right?",
+   "tone": "reasonable, a little smug"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "BCTwist",
+   "chunks": [
+    [
+     "Wrong."
+    ],
+    [
+     "That tiny chat"
+    ],
+    [
+     "makes you"
+    ],
+    [
+     "HAPPIER.",
+     {
+      "emph": "HAPPIER"
+     }
+    ]
+   ],
+   "text": "Wrong. That tiny chat makes you HAPPIER.",
+   "tone": "surprised, firm",
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "BCStudy",
+   "chunks": [
+    [
+     "2014:"
+    ],
+    [
+     "coffee customers"
+    ],
+    [
+     "were told:"
+    ],
+    [
+     "chat with"
+    ],
+    [
+     "the barista,"
+    ],
+    [
+     "or be EFFICIENT.",
+     {
+      "emph": "EFFICIENT"
+     }
+    ]
+   ],
+   "text": "2014: coffee customers were told: chat with the barista, or be EFFICIENT.",
+   "tone": "storytelling",
+   "say": "Twenty fourteen: coffee customers were told: chat with the barista, or be EFFICIENT."
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "BCResult",
+   "chunks": [
+    [
+     "The chatters"
+    ],
+    [
+     "left in"
+    ],
+    [
+     "a better mood,"
+    ],
+    [
+     "and felt"
+    ],
+    [
+     "they BELONGED.",
+     {
+      "emph": "BELONGED"
+     }
+    ]
+   ],
+   "text": "The chatters left in a better mood, and felt they BELONGED.",
+   "tone": "matter-of-fact, then warm"
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "BCName",
+   "chunks": [
+    [
+     "Weak TIES:",
+     {
+      "emph": "TIES"
+     }
+    ],
+    [
+     "tiny moments"
+    ],
+    [
+     "with near-strangers"
+    ],
+    [
+     "still count."
+    ]
+   ],
+   "text": "Weak TIES: tiny moments with near-strangers still count.",
+   "tone": "warm, explaining"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "BCPayoff",
+   "chunks": [
+    [
+     "So you"
+    ],
+    [
+     "look up."
+    ],
+    [
+     "'Busy morning?'"
+    ],
+    [
+     "She laughs."
+    ],
+    [
+     "You leave SMILING.",
+     {
+      "emph": "SMILING"
+     }
+    ]
+   ],
+   "text": "So you look up. 'Busy morning?' She laughs. You leave SMILING.",
+   "tone": "light, pleased"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "BCEnd",
+   "chunks": [
+    [
+     "Chat or rush?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who orders"
+    ],
+    [
+     "without LOOKING",
+     {
+      "emph": "LOOKING"
+     }
+    ],
+    [
+     "up."
+    ]
+   ],
+   "text": "Chat or rush? Send this to the friend who orders without LOOKING up.",
+   "tone": "warmly, mischievously"
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}
