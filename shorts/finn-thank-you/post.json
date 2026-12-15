@@ -1,0 +1,17 @@
+{
+ "no": 258,
+ "slug": "finn-thank-you",
+ "date": "2026-12-15",
+ "slot": "04:00",
+ "due": "2026-12-15T12:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-15/finn-thank-you.mp4",
+ "buffer": {
+  "youtube": "6b212694f070017933bb1dc1",
+  "instagram": "6b212695f7584df732e955f3",
+  "tiktok": "6b2126956e0af5e59f3baf2b"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 26.9
+}
