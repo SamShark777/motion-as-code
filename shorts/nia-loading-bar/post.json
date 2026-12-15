@@ -1,0 +1,17 @@
+{
+ "no": 261,
+ "slug": "nia-loading-bar",
+ "date": "2026-12-16",
+ "slot": "09:00",
+ "due": "2026-12-16T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-16/nia-loading-bar.mp4",
+ "buffer": {
+  "youtube": "6b213ab0ca9abb0f9ab9b5a3",
+  "instagram": "6b213ab1548306933232796d",
+  "tiktok": "6b213ab2ca9abb0f9ab9b650"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 26.4
+}
