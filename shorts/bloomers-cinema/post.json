@@ -1,0 +1,18 @@
+{
+ "no": 292,
+ "slug": "bloomers-cinema",
+ "date": "2026-12-16",
+ "slot": "16:30",
+ "due": "2026-12-17T00:30:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-16/bloomers-cinema.mp4",
+ "buffer": {
+  "instagram": "6b22619a15afc7cfb0abd561",
+  "tiktok": "6b22619b2991220855a07f2a"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 30.6
+}
