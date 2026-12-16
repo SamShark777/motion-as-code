@@ -1,0 +1,37 @@
+{
+ "slug": "bloomers-cinema",
+ "no": 292,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "question": "Who expected you to bloom?",
+ "music": "Secrets of the Schoolyard",
+ "note": "Cinematic story No. 7. Rosenthal & Jacobson, 'Teacher Expectations for the Disadvantaged', Scientific American 218(4), April 1968, and the book 'Pygmalion in the Classroom' (1968). 'Oak School' (pseudonym; Spruce School), South San Francisco Unified School District, California; pretest May 1964 with a test presented as the 'Test of Inflected Acquisition' (really Flanagan's Tests of General Ability) by investigators from Harvard. About 20% of children (~5 per class) were named to teachers as likely academic 'spurters'; the names were chosen with a table of random numbers (Time 1968: 'drawn out of a hat'). Retested during and at the end of the school year: first-graders labelled as bloomers gained 27.4 IQ points, second-graders 16.5 (Time, 20 Sep 1968); whole school 12.22 vs 8.42 for the rest. Caveats: Thorndike (1968) criticised the test data; later replications found smaller effects (Discover 2015) - the video sticks to the original reported result. Sources checked: SA 1968 article PDF (eclass.uowm.gr), time.com/archive/6632846/teachers-blooming-by-deception, discovermagazine.com/being-honest-about-the-pygmalion-effect-1660. Real researchers are not drawn; names on the list and all characters are an original cast.",
+ "lines": [
+  "Imagine your teacher is secretly told you're about to get a lot smarter.",
+  "In 1964, Harvard researchers gave every child at a California school a test.",
+  "Then they told the teachers which kids would soon bloom.",
+  "But those names were picked completely at random.",
+  "By the end of the year, the bloomers really had bloomed.",
+  "First graders on the list jumped twenty-seven IQ points.",
+  "Nothing changed but what their teachers expected.",
+  "Who expected you to bloom? Comment below."
+ ],
+ "post": {
+  "title": "Teachers Were Told Who'd Bloom. The Names Were Random. #shorts",
+  "description": "Who expected you to bloom? Comment below.\n\n1964: Harvard psychologist Robert Rosenthal and principal Lenore Jacobson tested every child at a California elementary school, then told teachers that about 20% of the kids were about to \"spurt ahead\". Those names had been picked at random. By the end of the year, the first graders on the list had gained about 27 IQ points on average. Nothing changed but what their teachers expected - the Pygmalion effect.\n\nSource: Rosenthal & Jacobson, 1968 (\"Pygmalion in the Classroom\").\nMusic: \"Secrets of the Schoolyard\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #pygmalioneffect #expectations #teachers #shorts",
+  "tags": [
+   "pygmalion effect",
+   "Rosenthal and Jacobson",
+   "teacher expectations",
+   "self-fulfilling prophecy",
+   "psychology",
+   "education"
+  ]
+ }
+}
