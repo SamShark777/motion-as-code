@@ -1,0 +1,18 @@
+{
+ "no": 287,
+ "slug": "ivy-gift-price",
+ "date": "2026-12-17",
+ "slot": "14:00",
+ "due": "2026-12-17T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-17/ivy-gift-price.mp4",
+ "buffer": {
+  "instagram": "6b231d015124c03760eaf85e",
+  "tiktok": "6b231d029cdc00899a60d88a"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 43.2
+}
