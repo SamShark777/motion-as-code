@@ -1,0 +1,17 @@
+{
+ "no": 289,
+ "slug": "finn-call-dont-text",
+ "date": "2026-12-18",
+ "slot": "09:00",
+ "due": "2026-12-18T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-18/finn-call-dont-text.mp4",
+ "buffer": {
+  "youtube": "6b244baa2b10a5b8cec24365",
+  "instagram": "6b244babff6fe2967a5b8655",
+  "tiktok": "6b244bab7d760e3e98625e71"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 28.1
+}
