@@ -1,0 +1,312 @@
+{
+ "slug": "ivy-near-bucket",
+ "no": 294,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Ivy",
+ "episode": 15,
+ "cast": [
+  "ivy",
+  "finn"
+ ],
+ "title": [
+  "Near",
+  "Bucket"
+ ],
+ "credit": "Rosenbaum, Gong & Potts · 2014",
+ "hud": {
+  "clock_label": "BUCKET TEST",
+  "count_label": "BUCKETS",
+  "count_total": 2,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "Which Bucket Do You Grab?",
+ "thumb_emph": "Bucket",
+ "thumb_mood": "thinking",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "You must carry one bucket down an alley: A sits by you, B near the end.",
+  "lean": "shock",
+  "snapback": "Most people grab A, and carry it the LONG way."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who does everything instantly.",
+ "post": {
+  "title": "Near Bucket or Far Bucket? Pause and Pick #shorts",
+  "description": "A or B? Tell me in the comments.\nSend this to the friend who does everything instantly.\n\nYou have to carry one bucket to the end of an alley. One sits right next to you, the other near the finish. In 2014, David Rosenbaum, Lanyun Gong and Cory Adam Potts at Penn State ran this with college students across nine experiments, and people overwhelmingly picked up the nearer bucket, carrying it farther. Asked why, they said they wanted to get the task done as soon as they could. The researchers called it pre-crastination: hurrying to finish a subgoal just to get it off your mind, even when it costs extra effort.\n\nStudy: Rosenbaum, Gong & Potts (2014), 'Pre-crastination: Hastening subgoal completion at the expense of extra physical effort', Psychological Science 25(7).\n\n#psychology #precrastination #procrastination #overthinking #shorts",
+  "tags": [
+   "precrastination",
+   "pre-crastination",
+   "procrastination",
+   "bucket experiment",
+   "David Rosenbaum",
+   "Penn State",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "NBHook",
+   "chunks": [
+    [
+     "You must carry"
+    ],
+    [
+     "one BUCKET",
+     {
+      "emph": "BUCKET"
+     }
+    ],
+    [
+     "down an alley."
+    ],
+    [
+     "A sits"
+    ],
+    [
+     "by you."
+    ],
+    [
+     "B,"
+    ],
+    [
+     "near the end."
+    ]
+   ],
+   "text": "You must carry one BUCKET down an alley. A sits by you. B, near the end.",
+   "tone": "curious, setting a puzzle",
+   "hud": {
+    "title": "STEP 0",
+    "clock": 0,
+    "run": true,
+    "count": 2,
+    "count_beat": 5
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "NBPick",
+   "chunks": [
+    [
+     "Pause and PICK:",
+     {
+      "emph": "PICK"
+     }
+    ],
+    [
+     "A"
+    ],
+    [
+     "or B?"
+    ]
+   ],
+   "text": "Pause and PICK: A or B?",
+   "tone": "playful, inviting",
+   "hud": {
+    "title": "PAUSE AND PICK",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "NBTwist",
+   "chunks": [
+    [
+     "Most people"
+    ],
+    [
+     "grab A,"
+    ],
+    [
+     "and carry it"
+    ],
+    [
+     "the LONG way.",
+     {
+      "emph": "LONG"
+     }
+    ]
+   ],
+   "text": "Most people grab A, and carry it the LONG way.",
+   "tone": "knowing, firm",
+   "hud": {
+    "title": "THE TWIST",
+    "run": true
+   },
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "NBStudy",
+   "chunks": [
+    [
+     "In 2014,"
+    ],
+    [
+     "Penn State researchers"
+    ],
+    [
+     "tested this"
+    ],
+    [
+     "on STUDENTS.",
+     {
+      "emph": "STUDENTS"
+     }
+    ]
+   ],
+   "text": "In 2014, Penn State researchers tested this on STUDENTS.",
+   "tone": "storytelling",
+   "say": "In twenty fourteen, Penn State researchers tested this on STUDENTS.",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "NBResult",
+   "chunks": [
+    [
+     "Across"
+    ],
+    [
+     "experiments,"
+    ],
+    [
+     "they overwhelmingly"
+    ],
+    [
+     "took the"
+    ],
+    [
+     "NEAR bucket.",
+     {
+      "emph": "NEAR"
+     }
+    ]
+   ],
+   "text": "Across experiments, they overwhelmingly took the NEAR bucket.",
+   "tone": "matter-of-fact, amused",
+   "hud": {
+    "title": "THE RESULT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "NBName",
+   "chunks": [
+    [
+     "It's"
+    ],
+    [
+     "pre-CRASTINATION:",
+     {
+      "emph": "CRASTINATION"
+     }
+    ],
+    [
+     "starting early"
+    ],
+    [
+     "just to"
+    ],
+    [
+     "get it"
+    ],
+    [
+     "off your mind."
+    ]
+   ],
+   "text": "It's pre-CRASTINATION: starting early just to get it off your mind.",
+   "tone": "gentle, explaining",
+   "say": "It's pre-crastination: starting early just to get it off your mind.",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "NBPayoff",
+   "chunks": [
+    [
+     "B was"
+    ],
+    [
+     "less work."
+    ],
+    [
+     "Your brain"
+    ],
+    [
+     "just hates"
+    ],
+    [
+     "an OPEN task.",
+     {
+      "emph": "OPEN"
+     }
+    ]
+   ],
+   "text": "B was less work. Your brain just hates an OPEN task.",
+   "tone": "warm, a little teasing",
+   "hud": {
+    "title": "THE REASON"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "NBEnd",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who does"
+    ],
+    [
+     "everything"
+    ],
+    [
+     "INSTANTLY.",
+     {
+      "emph": "INSTANTLY"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who does everything INSTANTLY.",
+   "tone": "warmly, playful",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

@@ -1,0 +1,287 @@
+{
+ "slug": "dev-walk-or-wait",
+ "no": 295,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Dev",
+ "episode": 14,
+ "cast": [
+  "dev",
+  "nia"
+ ],
+ "title": [
+  "Walk",
+  "or Wait"
+ ],
+ "credit": "Hsee, Yang & Wang · 2010",
+ "thumb_text": "Sit or Walk? Pick Walk",
+ "thumb_emph": "Walk",
+ "thumb_mood": "curious",
+ "music_vibe": "warm",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "You've got fifteen minutes at the gate: sit, or walk to the far cafe?",
+  "lean": "pain",
+  "snapback": "Catch: the walkers end up HAPPIER."
+ },
+ "relate": "barnum",
+ "question": "Sit or walk?",
+ "share": "Send this to the friend who just sits.",
+ "post": {
+  "title": "Got 15 Minutes to Kill? Don't Sit Still #shorts",
+  "description": "Sit or walk? Tell me in the comments.\nSend this to the friend who just sits.\n\nYou've got fifteen minutes to kill: sit and wait, or walk somewhere for no real reason? Christopher Hsee, Adelle Yang and Liangyan Wang gave 98 students that choice: drop off a questionnaire nearby and wait 15 minutes, or walk it to a far location in the same time. With the same snack at both places, 68% chose to stay idle, but with a different snack at the far place, most chose to walk. The busy students reported feeling happier. The researchers call it idleness aversion: we dislike doing nothing, but we need a reason, even a flimsy one, to get moving.\n\nStudy: Hsee, Yang & Wang (2010), 'Idleness aversion and the need for justifiable busyness', Psychological Science 21(7).\n\n#psychology #idleness #happiness #overthinking #shorts",
+  "tags": [
+   "idleness aversion",
+   "busy and happy",
+   "Christopher Hsee",
+   "waiting",
+   "boredom",
+   "happiness",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "IAHook",
+   "chunks": [
+    [
+     "You've got"
+    ],
+    [
+     "fifteen minutes"
+    ],
+    [
+     "at the gate."
+    ],
+    [
+     "Sit,"
+    ],
+    [
+     "or walk"
+    ],
+    [
+     "to the"
+    ],
+    [
+     "far CAFE?",
+     {
+      "emph": "CAFE"
+     }
+    ]
+   ],
+   "text": "You've got fifteen minutes at the gate. Sit, or walk to the far CAFE?",
+   "tone": "casual, weighing it up",
+   "say": "You've got fifteen minutes at the gate. Sit, or walk to the far cafe?",
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "IAPredict",
+   "chunks": [
+    [
+     "Sitting wins."
+    ],
+    [
+     "Why walk"
+    ],
+    [
+     "for NOTHING?",
+     {
+      "emph": "NOTHING"
+     }
+    ]
+   ],
+   "text": "Sitting wins. Why walk for NOTHING?",
+   "tone": "lazy, reasonable"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "IATwist",
+   "chunks": [
+    [
+     "Catch:"
+    ],
+    [
+     "the walkers"
+    ],
+    [
+     "end up"
+    ],
+    [
+     "HAPPIER.",
+     {
+      "emph": "HAPPIER"
+     }
+    ]
+   ],
+   "text": "Catch: the walkers end up HAPPIER.",
+   "tone": "surprised, firm",
+   "cam": [
+    540,
+    760,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "IAStudy",
+   "chunks": [
+    [
+     "In 2010,"
+    ],
+    [
+     "98 students"
+    ],
+    [
+     "had fifteen minutes:"
+    ],
+    [
+     "wait,"
+    ],
+    [
+     "or walk"
+    ],
+    [
+     "a FORM",
+     {
+      "emph": "FORM"
+     }
+    ],
+    [
+     "somewhere far."
+    ]
+   ],
+   "text": "In 2010, 98 students had fifteen minutes: wait, or walk a FORM somewhere far.",
+   "tone": "storytelling",
+   "say": "In twenty ten, ninety-eight students had fifteen minutes: wait, or walk a FORM somewhere far."
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "IAResult",
+   "chunks": [
+    [
+     "Same snack"
+    ],
+    [
+     "either way?"
+    ],
+    [
+     "68 percent"
+    ],
+    [
+     "SAT.",
+     {
+      "emph": "SAT"
+     }
+    ],
+    [
+     "Walkers felt"
+    ],
+    [
+     "better."
+    ]
+   ],
+   "text": "Same snack either way? 68 percent SAT. Walkers felt better.",
+   "tone": "matter-of-fact, amused",
+   "say": "Same snack either way? Sixty-eight percent SAT. Walkers felt better."
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "IAName",
+   "chunks": [
+    [
+     "It's idleness"
+    ],
+    [
+     "AVERSION:",
+     {
+      "emph": "AVERSION"
+     }
+    ],
+    [
+     "we dread"
+    ],
+    [
+     "doing nothing,"
+    ],
+    [
+     "but need"
+    ],
+    [
+     "a reason"
+    ],
+    [
+     "to move."
+    ]
+   ],
+   "text": "It's idleness AVERSION: we dread doing nothing, but need a reason to move.",
+   "tone": "gentle, explaining"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "IAPayoff",
+   "chunks": [
+    [
+     "So Dev"
+    ],
+    [
+     "gives himself one:"
+    ],
+    [
+     "better COFFEE.",
+     {
+      "emph": "COFFEE"
+     }
+    ],
+    [
+     "He walks."
+    ]
+   ],
+   "text": "So Dev gives himself one: better COFFEE. He walks.",
+   "tone": "warm, pleased"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "IAEnd",
+   "chunks": [
+    [
+     "Sit or walk?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who just SITS.",
+     {
+      "emph": "SITS"
+     }
+    ]
+   ],
+   "text": "Sit or walk? Send this to the friend who just SITS.",
+   "tone": "warmly, playful"
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

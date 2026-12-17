@@ -1,0 +1,311 @@
+{
+ "slug": "gus-phantom-buzz",
+ "no": 293,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Gus",
+ "episode": 14,
+ "cast": [
+  "gus",
+  "ivy"
+ ],
+ "title": [
+  "Phantom",
+  "Buzz"
+ ],
+ "credit": "Drouin, Kaiser & Miller · 2012",
+ "hud": {
+  "clock_label": "WAITING FOR A REPLY",
+  "count_label": "PHANTOM BUZZES",
+  "count_total": 2,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "Your Phone Didn't Buzz",
+ "thumb_emph": "Didn't Buzz",
+ "thumb_mood": "shocked",
+ "music_vibe": "lofi",
+ "pattern": "Experiment log",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "You're waiting on a reply and your pocket buzzes.",
+  "lean": "pain",
+  "snapback": "Not a glitch. It never BUZZED."
+ },
+ "relate": "barnum",
+ "question": "Felt one today?",
+ "share": "Send this to the friend who checks their phone every minute.",
+ "post": {
+  "title": "Your Phone Didn't Buzz. You Felt It Anyway. #shorts",
+  "description": "Felt one today? Tell me in the comments.\nSend this to the friend who checks their phone every minute.\n\nYou're waiting on a reply, your pocket buzzes, and the screen shows nothing. That's a phantom vibration. In a 2012 survey of 290 college smartphone users, Michelle Drouin, Daren Kaiser and Daniel Miller found that 89% had felt one (on average about once every two weeks), and most said it barely bothered them. Nobody knows the exact cause; one leading idea is that when you're expecting a message, your brain reads ordinary sensations, like a muscle twitch or fabric moving, as the buzz.\n\nStudy: Drouin, Kaiser & Miller (2012), 'Phantom vibrations among undergraduates: Prevalence and associated psychological characteristics', Computers in Human Behavior 28(4).\n\n#psychology #phantomvibration #phone #overthinking #shorts",
+  "tags": [
+   "phantom vibration",
+   "phantom vibration syndrome",
+   "phone buzz",
+   "Michelle Drouin",
+   "waiting for a text",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "PBHook",
+   "chunks": [
+    [
+     "You're waiting"
+    ],
+    [
+     "on a reply."
+    ],
+    [
+     "Then your pocket"
+    ],
+    [
+     "BUZZES.",
+     {
+      "emph": "BUZZES"
+     }
+    ]
+   ],
+   "text": "You're waiting on a reply. Then your pocket BUZZES.",
+   "tone": "restless, then alert",
+   "hud": {
+    "title": "MINUTE 2",
+    "clock": 120,
+    "run": true,
+    "count": 1,
+    "count_beat": 3
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "PBGrab",
+   "chunks": [
+    [
+     "You grab it."
+    ],
+    [
+     "Zero"
+    ],
+    [
+     "NOTIFICATIONS.",
+     {
+      "emph": "NOTIFICATIONS"
+     }
+    ],
+    [
+     "A glitch,"
+    ],
+    [
+     "right?"
+    ]
+   ],
+   "text": "You grab it. Zero NOTIFICATIONS. A glitch, right?",
+   "tone": "confused, reasonable"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "PBTwist",
+   "chunks": [
+    [
+     "Not a glitch."
+    ],
+    [
+     "It never"
+    ],
+    [
+     "BUZZED.",
+     {
+      "emph": "BUZZED"
+     }
+    ]
+   ],
+   "text": "Not a glitch. It never BUZZED.",
+   "tone": "surprised, firm",
+   "hud": {
+    "title": "THE TWIST"
+   },
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Again",
+   "art": "PBAgain",
+   "chunks": [
+    [
+     "Minute nine."
+    ],
+    [
+     "Buzz again."
+    ],
+    [
+     "Still"
+    ],
+    [
+     "NOTHING.",
+     {
+      "emph": "NOTHING"
+     }
+    ]
+   ],
+   "text": "Minute nine. Buzz again. Still NOTHING.",
+   "tone": "deadpan, a little rattled",
+   "hud": {
+    "title": "MINUTE 9",
+    "clock": 540,
+    "run": true,
+    "count": 2,
+    "count_beat": 1
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "PBStudy",
+   "chunks": [
+    [
+     "In 2012,"
+    ],
+    [
+     "nearly"
+    ],
+    [
+     "9 in 10"
+    ],
+    [
+     "college students"
+    ],
+    [
+     "said they'd"
+    ],
+    [
+     "felt THIS.",
+     {
+      "emph": "THIS"
+     }
+    ]
+   ],
+   "text": "In 2012, nearly 9 in 10 college students said they'd felt THIS.",
+   "tone": "storytelling",
+   "say": "In twenty twelve, nearly nine in ten college students said they'd felt THIS.",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "PBName",
+   "chunks": [
+    [
+     "It's a"
+    ],
+    [
+     "phantom VIBRATION:",
+     {
+      "emph": "VIBRATION"
+     }
+    ],
+    [
+     "a waiting brain"
+    ],
+    [
+     "can read"
+    ],
+    [
+     "a twitch"
+    ],
+    [
+     "as a buzz."
+    ]
+   ],
+   "text": "It's a phantom VIBRATION: a waiting brain can read a twitch as a buzz.",
+   "tone": "gentle, explaining",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "PBReal",
+   "chunks": [
+    [
+     "Then a"
+    ],
+    [
+     "real buzz."
+    ],
+    [
+     "It's Ivy."
+    ],
+    [
+     "Your phone"
+    ],
+    [
+     "was FINE",
+     {
+      "emph": "FINE"
+     }
+    ],
+    [
+     "all along."
+    ]
+   ],
+   "text": "Then a real buzz. It's Ivy. Your phone was FINE all along.",
+   "tone": "relieved, amused",
+   "hud": {
+    "title": "MINUTE 14",
+    "clock": 840,
+    "run": true
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "PBEnd",
+   "chunks": [
+    [
+     "Felt one today?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who checks"
+    ],
+    [
+     "their phone"
+    ],
+    [
+     "every MINUTE.",
+     {
+      "emph": "MINUTE"
+     }
+    ]
+   ],
+   "text": "Felt one today? Send this to the friend who checks their phone every MINUTE.",
+   "tone": "warmly, playful",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}
