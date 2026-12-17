@@ -1,0 +1,46 @@
+{
+ "slug": "blind-spot-fill-in",
+ "no": 296,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Did you know you had a hole in your vision?",
+ "music": "Clean Soul",
+ "lines": [
+  "Stare at this screen: you'd swear you see all of it.",
+  "Wrong: each eye has a hole.",
+  "Right where your optic nerve exits, there are zero light-sensing cells.",
+  "The hole sits about fifteen degrees from wherever you look.",
+  "So why have you never seen it?",
+  "Your brain copies the colors around it and paints over the gap.",
+  "In 1992, Ramachandran showed it even reconnects broken lines.",
+  "So part of what you see right now is a guess.",
+  "Did you know you had a hole in your vision?"
+ ],
+ "hook": {
+  "context": "Stare at this screen: you'd swear you see all of it.",
+  "lean": "shock",
+  "snapback": "Wrong: each eye has a hole."
+ },
+ "note": "Toon3D explainer No. 1 (cutaway eyeball + phone). Facts: the blind spot is where the optic nerve leaves the eye (optic disc), which has no light-detecting photoreceptor cells; it is roughly 7.5 deg high and 5.5 deg wide, about 12-15 deg temporal to fixation (Wikipedia 'Blind spot (vision)', FAA-derived text); Make Tech Easier (2026) gives ~5x7 deg and 12-15 deg; script says 'about fifteen degrees'. The brain interpolates it from surrounding detail and the other eye, so it is not normally perceived. First documented by Edme Mariotte in the 1660s (c.1668). V. S. Ramachandran, 'Filling in the blind spot', Nature 356:115 (1992) and 'Blind Spots', Scientific American 266(5), May 1992: perceptual completion across the blind spot (lines and patterns). Spoken words: 87.",
+ "post": {
+  "title": "Your Eye Has a Hole Your Brain Paints Over #shorts",
+  "description": "Did you know you had a hole in your vision? Comment below.\n\nEvery eye has a blind spot: the patch where the optic nerve leaves the eye has zero light-sensing cells. It sits about 12-15 degrees off to the side of wherever you look and is roughly 5.5 by 7.5 degrees in size. You never notice it because your brain fills it in from the colors and patterns around it (and from your other eye). In 1992 neuroscientist V. S. Ramachandran showed the brain even completes lines that run through it. First documented by Edme Mariotte in the 1660s.\n\nSource: V. S. Ramachandran, 1992 (\"Filling in the blind spot\", Nature).\nMusic: \"Clean Soul\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #blindspot #perception #shorts",
+  "tags": [
+   "blind spot",
+   "filling in",
+   "optic nerve",
+   "Ramachandran",
+   "perception",
+   "psychology",
+   "vision",
+   "brain"
+  ]
+ }
+}
