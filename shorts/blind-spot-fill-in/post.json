@@ -1,0 +1,17 @@
+{
+ "no": 296,
+ "slug": "blind-spot-fill-in",
+ "date": "2026-12-17",
+ "slot": "13:30",
+ "due": "2026-12-17T21:30:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-17/blind-spot-fill-in.mp4",
+ "buffer": {
+  "youtube": "6b244df995d4454f0413a8a2",
+  "instagram": "6b244df9ea7ebae1f089f9f9",
+  "tiktok": "6b244dfaea7ebae1f089fa0f"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 34.0
+}
