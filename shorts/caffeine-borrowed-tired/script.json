@@ -1,0 +1,46 @@
+{
+ "slug": "caffeine-borrowed-tired",
+ "no": 297,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "What time is your last cup?",
+ "music": "Jazz Brunch",
+ "lines": [
+  "You sip your coffee and feel energy flood in, right?",
+  "Wrong: caffeine adds zero energy.",
+  "All day, your brain piles up a sleepy molecule called adenosine.",
+  "Each one docks in a receptor and says: slow down.",
+  "Caffeine fits those same receptors, so it jams the locks instead.",
+  "In 1997, scientists watched adenosine climb in cats kept awake for six hours.",
+  "Blocking the locks doesn't empty the pile; it keeps growing.",
+  "So coffee never gave you energy; it just hid your tiredness.",
+  "What time is your last cup?"
+ ],
+ "hook": {
+  "context": "You sip your coffee and feel energy flood in, right?",
+  "lean": "shock",
+  "snapback": "Wrong: caffeine adds zero energy."
+ },
+ "note": "Toon3D explainer No. 2 (cutaway head + coffee mug, receptor slab, adenosine gauge tube). Facts: adenosine builds up in the brain the longer you are awake (Sleep Foundation 'Caffeine and Sleep': 'Normally, adenosine builds up in the brain the longer you are awake'; 'Caffeine affects the brain by blocking adenosine receptors'); adenosine accumulates as a by-product of the brain's energy use (Porkka-Heiskanen et al. 2003, 'Adenosine, Energy Metabolism, and Sleep', Sci World J: 'Prolonged wakefulness induces signs of energy depletion in the brain'). Porkka-Heiskanen, Strecker, Thakkar, Bjorkum, Greene & McCarley 1997, 'Adenosine: a mediator of the sleep-inducing effects of prolonged wakefulness', Science 276:1265-1268: extracellular adenosine in the basal forebrain of cats rose during 6 hours of sleep deprivation and fell during recovery sleep (as summarised by McCarley, INABIS 1998). Caffeine is an adenosine-receptor antagonist, so the signal is blocked while adenosine keeps accumulating. 'Zero energy' = caffeine supplies no calories; it masks sleepiness. Deliberately NOT claimed: a specific half-life (sources range 2-12 h) or a rebound 'crash' (only popular blogs, not verified). Spoken words: 87. Length 39.3 s.",
+ "post": {
+  "title": "Coffee Doesn't Give You Energy. It Hides Your Tiredness #shorts",
+  "description": "What time is your last cup? Comment below.\n\nCaffeine doesn't add energy. All day your brain builds up adenosine, a molecule that docks in receptors and signals 'slow down'. Caffeine is shaped enough like it to block those receptors, so you stop feeling the tiredness, but the adenosine keeps building up underneath. In 1997, Tarja Porkka-Heiskanen and colleagues (Science) found adenosine in the basal forebrain of cats rose steadily over 6 hours of enforced wakefulness and fell again during recovery sleep.\n\nSource: Porkka-Heiskanen et al., 1997 (\"Adenosine: a mediator of the sleep-inducing effects of prolonged wakefulness\", Science).\nMusic: \"Jazz Brunch\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #caffeine #sleep #neuroscience #shorts",
+  "tags": [
+   "caffeine",
+   "adenosine",
+   "coffee",
+   "sleep",
+   "tiredness",
+   "brain",
+   "psychology",
+   "neuroscience"
+  ]
+ }
+}
