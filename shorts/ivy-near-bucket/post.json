@@ -1,0 +1,18 @@
+{
+ "no": 294,
+ "slug": "ivy-near-bucket",
+ "date": "2026-12-19",
+ "slot": "14:00",
+ "due": "2026-12-19T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-19/ivy-near-bucket.mp4",
+ "buffer": {
+  "instagram": "6b259dff1b94594abeb2ee47",
+  "tiktok": "6b259dffbbeddcdd504a9d6d"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 39.4
+}
