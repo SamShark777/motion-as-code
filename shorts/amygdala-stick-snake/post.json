@@ -1,0 +1,18 @@
+{
+ "no": 299,
+ "slug": "amygdala-stick-snake",
+ "date": "2026-12-19",
+ "slot": "09:00",
+ "due": "2026-12-19T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-19/amygdala-stick-snake.mp4",
+ "buffer": {
+  "instagram": "6b268ddf7424fca923e12437",
+  "tiktok": "6b268ddfbd21f8f7dd20270d"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 34.7
+}
