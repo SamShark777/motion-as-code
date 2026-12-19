@@ -1,0 +1,259 @@
+{
+ "slug": "theo-twenty-bill",
+ "no": 304,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Theo",
+ "episode": 18,
+ "cast": [
+  "theo",
+  "milo"
+ ],
+ "title": [
+  "The Twenty",
+  "Dollar Test"
+ ],
+ "credit": "Dunn, Aknin & Norton · 2008",
+ "thumb_text": "$20: You or Someone Else?",
+ "thumb_emph": "Someone Else",
+ "thumb_mood": "curious",
+ "music_vibe": "warm",
+ "pattern": "test",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "Theo finds 20 dollars in his cardigan.",
+  "lean": "proof",
+  "snapback": "Most pick A. But B makes you HAPPIER."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who always grabs the bill.",
+ "post": {
+  "title": "Spend $20 on You or Someone Else? Pause and Pick #shorts",
+  "description": "A or B? Tell me in the comments.\nSend this to the friend who always grabs the bill.\n\nYou find $20. Spend it on yourself, or on someone else? In 2008, Elizabeth Dunn, Lara Aknin and Michael Norton gave 46 people an envelope with $5 or $20 to spend by 5 PM that day, either on themselves or on someone else. Those told to spend it on others reported more happiness that evening, and the amount made no real difference. Yet when another 109 students were asked, 69 of them predicted that spending on themselves would make them happier.\n\nStudy: Dunn, Aknin & Norton (2008), 'Spending money on others promotes happiness', Science 319(5870).\n\n#psychology #happiness #money #kindness #shorts",
+  "tags": [
+   "prosocial spending",
+   "money and happiness",
+   "Elizabeth Dunn",
+   "Michael Norton",
+   "kindness",
+   "happiness",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "TBHook",
+   "chunks": [
+    [
+     "Theo finds"
+    ],
+    [
+     "20 dollars"
+    ],
+    [
+     "in his CARDIGAN.",
+     {
+      "emph": "CARDIGAN"
+     }
+    ]
+   ],
+   "text": "Theo finds 20 dollars in his CARDIGAN.",
+   "tone": "delighted, curious",
+   "cam": [
+    540,
+    760,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "TBPick",
+   "chunks": [
+    [
+     "Pause and PICK:",
+     {
+      "emph": "PICK"
+     }
+    ],
+    [
+     "A, on you."
+    ],
+    [
+     "B, on"
+    ],
+    [
+     "someone else."
+    ]
+   ],
+   "text": "Pause and PICK: A, on you. B, on someone else.",
+   "tone": "playful, inviting"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "TBTwist",
+   "chunks": [
+    [
+     "Most pick A."
+    ],
+    [
+     "But B"
+    ],
+    [
+     "makes you"
+    ],
+    [
+     "HAPPIER.",
+     {
+      "emph": "HAPPIER"
+     }
+    ]
+   ],
+   "text": "Most pick A. But B makes you HAPPIER.",
+   "tone": "knowing, firm",
+   "cam": [
+    540,
+    720,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "TBStudy",
+   "chunks": [
+    [
+     "In 2008,"
+    ],
+    [
+     "46 people"
+    ],
+    [
+     "got 5"
+    ],
+    [
+     "or 20 dollars"
+    ],
+    [
+     "to SPEND",
+     {
+      "emph": "SPEND"
+     }
+    ],
+    [
+     "by 5 PM."
+    ]
+   ],
+   "text": "In 2008, 46 people got 5 or 20 dollars to SPEND by 5 PM.",
+   "tone": "storytelling",
+   "say": "In two thousand eight, forty-six people got five or twenty dollars to SPEND by five PM."
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "TBResult",
+   "chunks": [
+    [
+     "Those who"
+    ],
+    [
+     "spent it"
+    ],
+    [
+     "on others"
+    ],
+    [
+     "ended the day"
+    ],
+    [
+     "HAPPIER.",
+     {
+      "emph": "HAPPIER"
+     }
+    ]
+   ],
+   "text": "Those who spent it on others ended the day HAPPIER.",
+   "tone": "matter-of-fact, warm"
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "TBPredict",
+   "chunks": [
+    [
+     "Yet 69"
+    ],
+    [
+     "of 109 students"
+    ],
+    [
+     "bet on THEMSELVES.",
+     {
+      "emph": "THEMSELVES"
+     }
+    ]
+   ],
+   "text": "Yet 69 of 109 students bet on THEMSELVES.",
+   "tone": "amused",
+   "say": "Yet sixty-nine of a hundred and nine students bet on THEMSELVES."
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "TBPayoff",
+   "chunks": [
+    [
+     "So Theo"
+    ],
+    [
+     "buys Milo"
+    ],
+    [
+     "LUNCH.",
+     {
+      "emph": "LUNCH"
+     }
+    ]
+   ],
+   "text": "So Theo buys Milo LUNCH.",
+   "tone": "warm, pleased"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "TBEnd",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who always"
+    ],
+    [
+     "grabs the BILL.",
+     {
+      "emph": "BILL"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who always grabs the BILL.",
+   "tone": "warmly, playful"
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

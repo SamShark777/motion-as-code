@@ -1,0 +1,303 @@
+{
+ "slug": "gus-lost-wallet",
+ "no": 305,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Gus",
+ "episode": 17,
+ "cast": [
+  "gus",
+  "ivy"
+ ],
+ "title": [
+  "The Lost",
+  "Wallet"
+ ],
+ "credit": "Cohn, Maréchal, Tannenbaum & Zünd · 2019",
+ "hud": {
+  "clock_label": "WALLET MISSING FOR",
+  "count_label": "WALLETS TESTED",
+  "count_total": 2,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "Lost Wallet: Cash or No Cash?",
+ "thumb_emph": "Cash",
+ "thumb_mood": "shocked",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "Your wallet's gone, and it had cash in it.",
+  "lean": "shock",
+  "snapback": "Experts picked A. It's B: cash brings it BACK."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who always expects the worst.",
+ "post": {
+  "title": "Lost Wallets With Cash Come Back MORE. Pause and Pick #shorts",
+  "description": "A or B? Tell me in the comments.\nSend this to the friend who always expects the worst.\n\nIf you lose your wallet, does cash inside make it less likely to come back? In 2019, Alain Cohn, Michel André Maréchal, David Tannenbaum and Christian Lukas Zünd turned in 17,303 'lost' wallets at public and private institutions in 355 cities across 40 countries. Wallets with no money were reported 40% of the time, with $13.45 inside 51%, and with $94.15 inside 72%. A survey of 279 economists and experts mostly predicted the opposite. The researchers found that moral concerns, not wanting to see yourself as a thief, outweighed the pull of the money.\n\nStudy: Cohn, Maréchal, Tannenbaum & Zünd (2019), 'Civic honesty around the globe', Science 365(6448).\n\n#psychology #honesty #lostwallet #overthinking #shorts",
+  "tags": [
+   "lost wallet experiment",
+   "civic honesty",
+   "honesty",
+   "Alain Cohn",
+   "Science study",
+   "human nature",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "LWHook",
+   "chunks": [
+    [
+     "Your wallet's"
+    ],
+    [
+     "gone. It had"
+    ],
+    [
+     "CASH in it.",
+     {
+      "emph": "CASH"
+     }
+    ]
+   ],
+   "text": "Your wallet's gone. It had CASH in it.",
+   "tone": "worried, quick",
+   "hud": {
+    "title": "MINUTE 0",
+    "clock": 0,
+    "run": true,
+    "count": 0
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "LWPick",
+   "chunks": [
+    [
+     "Pause and PICK.",
+     {
+      "emph": "PICK"
+     }
+    ],
+    [
+     "A: cash,"
+    ],
+    [
+     "it's gone."
+    ],
+    [
+     "B: cash,"
+    ],
+    [
+     "it comes back."
+    ]
+   ],
+   "text": "Pause and PICK. A: cash, it's gone. B: cash, it comes back.",
+   "tone": "playful, inviting",
+   "hud": {
+    "title": "PAUSE AND PICK",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "LWTwist",
+   "chunks": [
+    [
+     "Experts picked A."
+    ],
+    [
+     "It's B:"
+    ],
+    [
+     "cash brings it"
+    ],
+    [
+     "BACK.",
+     {
+      "emph": "BACK"
+     }
+    ]
+   ],
+   "text": "Experts picked A. It's B: cash brings it BACK.",
+   "tone": "knowing, firm",
+   "hud": {
+    "title": "THE TWIST",
+    "run": true
+   },
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "LWStudy",
+   "chunks": [
+    [
+     "In 2019,"
+    ],
+    [
+     "researchers lost"
+    ],
+    [
+     "over 17,000"
+    ],
+    [
+     "wallets in"
+    ],
+    [
+     "40 COUNTRIES.",
+     {
+      "emph": "COUNTRIES"
+     }
+    ]
+   ],
+   "text": "In 2019, researchers lost over 17,000 wallets in 40 COUNTRIES.",
+   "tone": "storytelling",
+   "say": "In twenty nineteen, researchers lost over seventeen thousand wallets in forty COUNTRIES.",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "LWResult",
+   "chunks": [
+    [
+     "Empty:"
+    ],
+    [
+     "40 percent"
+    ],
+    [
+     "came back."
+    ],
+    [
+     "With 94"
+    ],
+    [
+     "DOLLARS:",
+     {
+      "emph": "DOLLARS"
+     }
+    ],
+    [
+     "72."
+    ]
+   ],
+   "text": "Empty: 40 percent came back. With 94 DOLLARS: 72.",
+   "tone": "matter-of-fact, amused",
+   "say": "Empty: forty percent came back. With ninety-four DOLLARS: seventy-two.",
+   "hud": {
+    "title": "THE RESULT",
+    "count": 2,
+    "count_beat": 4
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "LWName",
+   "chunks": [
+    [
+     "More cash"
+    ],
+    [
+     "made keeping it"
+    ],
+    [
+     "feel like"
+    ],
+    [
+     "STEALING.",
+     {
+      "emph": "STEALING"
+     }
+    ]
+   ],
+   "text": "More cash made keeping it feel like STEALING.",
+   "tone": "gentle, explaining",
+   "hud": {
+    "title": "THE REASON"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "LWPayoff",
+   "chunks": [
+    [
+     "Hour three."
+    ],
+    [
+     "Ivy texts:"
+    ],
+    [
+     "someone"
+    ],
+    [
+     "handed it IN.",
+     {
+      "emph": "IN"
+     }
+    ]
+   ],
+   "text": "Hour three. Ivy texts: someone handed it IN.",
+   "tone": "relieved, warm",
+   "hud": {
+    "title": "HOUR 3",
+    "clock": 10800,
+    "run": true
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "LWEnd",
+   "chunks": [
+    [
+     "A or B?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who expects"
+    ],
+    [
+     "the WORST.",
+     {
+      "emph": "WORST"
+     }
+    ]
+   ],
+   "text": "A or B? Send this to the friend who expects the WORST.",
+   "tone": "warmly, playful",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

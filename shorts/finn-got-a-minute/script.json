@@ -1,0 +1,304 @@
+{
+ "slug": "finn-got-a-minute",
+ "no": 302,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Finn",
+ "episode": 16,
+ "cast": [
+  "finn",
+  "gus"
+ ],
+ "title": [
+  "Got a",
+  "Minute?"
+ ],
+ "credit": "de Berker et al. · 2016",
+ "hud": {
+  "clock_label": "WAITING TO KNOW",
+  "count_label": "WORST CASES",
+  "count_total": 4,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "'Got a Minute?' Explained",
+ "thumb_emph": "Minute",
+ "thumb_mood": "worried",
+ "music_vibe": "tense",
+ "pattern": "Experiment log",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "Your boss texts: 'Got a minute tomorrow?'",
+  "lean": "pain",
+  "snapback": "Knowing bad news would stress you LESS than this."
+ },
+ "relate": "barnum",
+ "question": "Ever got this text?",
+ "share": "Send this to the friend who reads into every text.",
+ "post": {
+  "title": "Why 'Got a Minute Tomorrow?' Ruins Your Night #shorts",
+  "description": "Ever got this text? Tell me in the comments.\nSend this to the friend who reads into every text.\n\nA vague message from your boss can keep you up all night. In 2016, Archy de Berker, Sven Bestmann and colleagues at University College London had 45 volunteers play a game of turning over rocks that might hide snakes; a snake meant a mildly painful electric shock. Stress, measured by pupil size and sweat, was highest when the chance of a shock was 50%, and lowest at 0% and 100%. In their words, it's much worse not knowing you are going to get a shock than knowing you definitely will or won't.\n\nStudy: de Berker et al. (2016), 'Computations of uncertainty mediate acute stress responses in humans', Nature Communications 7.\n\n#psychology #uncertainty #anxiety #overthinking #shorts",
+  "tags": [
+   "uncertainty",
+   "anxiety",
+   "waiting",
+   "boss text",
+   "UCL",
+   "stress",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "GMHook",
+   "chunks": [
+    [
+     "Your boss texts:"
+    ],
+    [
+     "Got a minute"
+    ],
+    [
+     "TOMORROW?",
+     {
+      "emph": "TOMORROW"
+     }
+    ]
+   ],
+   "text": "Your boss texts: Got a minute TOMORROW?",
+   "tone": "uneasy, quiet",
+   "hud": {
+    "title": "MINUTE 0",
+    "clock": 0,
+    "run": true,
+    "count": 0
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Spiral",
+   "art": "GMSpiral",
+   "chunks": [
+    [
+     "Hour one."
+    ],
+    [
+     "Four worst cases."
+    ],
+    [
+     "One says"
+    ],
+    [
+     "FIRED.",
+     {
+      "emph": "FIRED"
+     }
+    ]
+   ],
+   "text": "Hour one. Four worst cases. One says FIRED.",
+   "tone": "anxious, building",
+   "hud": {
+    "title": "HOUR 1",
+    "clock": 3600,
+    "run": true,
+    "count": 4,
+    "count_beat": 1
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "GMTwist",
+   "chunks": [
+    [
+     "Knowing"
+    ],
+    [
+     "bad news"
+    ],
+    [
+     "would stress you"
+    ],
+    [
+     "LESS",
+     {
+      "emph": "LESS"
+     }
+    ],
+    [
+     "than this."
+    ]
+   ],
+   "text": "Knowing bad news would stress you LESS than this.",
+   "tone": "knowing, firm",
+   "hud": {
+    "title": "THE TWIST",
+    "run": true
+   },
+   "cam": [
+    540,
+    304,
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "GMStudy",
+   "chunks": [
+    [
+     "In 2016,"
+    ],
+    [
+     "45 volunteers"
+    ],
+    [
+     "played a game:"
+    ],
+    [
+     "rocks, hidden"
+    ],
+    [
+     "SNAKES.",
+     {
+      "emph": "SNAKES"
+     }
+    ]
+   ],
+   "text": "In 2016, 45 volunteers played a game: rocks, hidden SNAKES.",
+   "tone": "storytelling",
+   "say": "In twenty sixteen, forty-five volunteers played a game: rocks, hidden SNAKES.",
+   "hud": {
+    "title": "THE STUDY",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "GMResult",
+   "chunks": [
+    [
+     "A 50-50"
+    ],
+    [
+     "shock chance"
+    ],
+    [
+     "stressed them"
+    ],
+    [
+     "MORE",
+     {
+      "emph": "MORE"
+     }
+    ],
+    [
+     "than a"
+    ],
+    [
+     "sure shock."
+    ]
+   ],
+   "text": "A 50-50 shock chance stressed them MORE than a sure shock.",
+   "tone": "matter-of-fact, amused",
+   "say": "A fifty-fifty shock chance stressed them MORE than a sure shock.",
+   "hud": {
+    "title": "THE RESULT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "GMName",
+   "chunks": [
+    [
+     "Your brain"
+    ],
+    [
+     "hates not KNOWING",
+     {
+      "emph": "KNOWING"
+     }
+    ],
+    [
+     "more than"
+    ],
+    [
+     "bad news."
+    ]
+   ],
+   "text": "Your brain hates not KNOWING more than bad news.",
+   "tone": "gentle, explaining",
+   "hud": {
+    "title": "THE EFFECT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "GMPayoff",
+   "chunks": [
+    [
+     "So Finn asks:"
+    ],
+    [
+     "good or bad?"
+    ],
+    [
+     "Good."
+    ],
+    [
+     "New PROJECT.",
+     {
+      "emph": "PROJECT"
+     }
+    ]
+   ],
+   "text": "So Finn asks: good or bad? Good. New PROJECT.",
+   "tone": "relieved, warm",
+   "hud": {
+    "title": "HOUR 2",
+    "clock": 7200,
+    "run": true
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "GMEnd",
+   "chunks": [
+    [
+     "Ever got this?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who reads into"
+    ],
+    [
+     "every TEXT.",
+     {
+      "emph": "TEXT"
+     }
+    ]
+   ],
+   "text": "Ever got this? Send this to the friend who reads into every TEXT.",
+   "tone": "warmly, playful",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

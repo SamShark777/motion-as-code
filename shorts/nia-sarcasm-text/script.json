@@ -1,0 +1,260 @@
+{
+ "slug": "nia-sarcasm-text",
+ "no": 303,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Nia",
+ "episode": 17,
+ "cast": [
+  "nia",
+  "milo"
+ ],
+ "title": [
+  "Nice",
+  "Slides."
+ ],
+ "credit": "Kruger, Epley, Parker & Ng · 2005",
+ "thumb_text": "Your Text Sounds Rude",
+ "thumb_emph": "Rude",
+ "thumb_mood": "shocked",
+ "music_vibe": "playful",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Nia texts Milo: 'Nice slides. Really.'",
+  "lean": "proof",
+  "snapback": "In text, tone is barely better than a coin FLIP."
+ },
+ "relate": "barnum",
+ "question": "Misread one lately?",
+ "share": "Send this to the friend whose texts sound angry.",
+ "post": {
+  "title": "Why Your Texts Sound Rude (When You Didn't Mean It) #shorts",
+  "description": "Misread one lately? Tell me in the comments.\nSend this to the friend whose texts sound angry.\n\nYou can hear your own tone when you type. Your reader can't. In 2005, Justin Kruger, Nicholas Epley, Jason Parker and Zhi-Wen Ng had pairs of students send each other statements that were either sarcastic or serious. Senders predicted that about 78% would be read correctly. Over e-mail, only 56% were, barely better than chance; out loud, about 75%. Readers also thought they had got the tone right about 90% of the time. The researchers call it egocentrism over e-mail.\n\nStudy: Kruger, Epley, Parker & Ng (2005), 'Egocentrism over e-mail: Can we communicate as well as we think?', Journal of Personality and Social Psychology 89(6).\n\n#psychology #texting #sarcasm #overthinking #shorts",
+  "tags": [
+   "texting tone",
+   "sarcasm",
+   "email misunderstanding",
+   "Nicholas Epley",
+   "Justin Kruger",
+   "communication",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "STHook",
+   "chunks": [
+    [
+     "Nia texts Milo:"
+    ],
+    [
+     "Nice slides."
+    ],
+    [
+     "REALLY.",
+     {
+      "emph": "REALLY"
+     }
+    ]
+   ],
+   "text": "Nia texts Milo: Nice slides. REALLY.",
+   "tone": "light, then a beat",
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Predict",
+   "art": "STPredict",
+   "chunks": [
+    [
+     "You'd think"
+    ],
+    [
+     "her tone"
+    ],
+    [
+     "is OBVIOUS.",
+     {
+      "emph": "OBVIOUS"
+     }
+    ]
+   ],
+   "text": "You'd think her tone is OBVIOUS.",
+   "tone": "confident"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "STTwist",
+   "chunks": [
+    [
+     "In text,"
+    ],
+    [
+     "tone is barely"
+    ],
+    [
+     "better than"
+    ],
+    [
+     "a coin FLIP.",
+     {
+      "emph": "FLIP"
+     }
+    ]
+   ],
+   "text": "In text, tone is barely better than a coin FLIP.",
+   "tone": "surprised, firm",
+   "cam": [
+    540,
+    700,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "STStudy",
+   "chunks": [
+    [
+     "In 2005,"
+    ],
+    [
+     "pairs of students"
+    ],
+    [
+     "sent sarcastic"
+    ],
+    [
+     "or serious"
+    ],
+    [
+     "LINES.",
+     {
+      "emph": "LINES"
+     }
+    ]
+   ],
+   "text": "In 2005, pairs of students sent sarcastic or serious LINES.",
+   "tone": "storytelling",
+   "say": "In two thousand five, pairs of students sent sarcastic or serious LINES."
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "STResult",
+   "chunks": [
+    [
+     "Senders bet"
+    ],
+    [
+     "78 percent"
+    ],
+    [
+     "would get it."
+    ],
+    [
+     "Over EMAIL,",
+     {
+      "emph": "EMAIL"
+     }
+    ],
+    [
+     "56."
+    ]
+   ],
+   "text": "Senders bet 78 percent would get it. Over EMAIL, 56.",
+   "tone": "matter-of-fact, amused",
+   "say": "Senders bet seventy-eight percent would get it. Over EMAIL, fifty-six."
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "STName",
+   "chunks": [
+    [
+     "Out loud,"
+    ],
+    [
+     "75. Text"
+    ],
+    [
+     "just DROPS",
+     {
+      "emph": "DROPS"
+     }
+    ],
+    [
+     "your voice."
+    ]
+   ],
+   "text": "Out loud, 75. Text just DROPS your voice.",
+   "tone": "gentle, explaining",
+   "say": "Out loud, seventy-five. Text just DROPS your voice."
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "STPayoff",
+   "chunks": [
+    [
+     "So Nia"
+    ],
+    [
+     "sends a"
+    ],
+    [
+     "voice note."
+    ],
+    [
+     "Milo GRINS.",
+     {
+      "emph": "GRINS"
+     }
+    ]
+   ],
+   "text": "So Nia sends a voice note. Milo GRINS.",
+   "tone": "warm, pleased"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "STEnd",
+   "chunks": [
+    [
+     "Misread one?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "whose texts"
+    ],
+    [
+     "sound ANGRY.",
+     {
+      "emph": "ANGRY"
+     }
+    ]
+   ],
+   "text": "Misread one? Send this to the friend whose texts sound ANGRY.",
+   "tone": "warmly, playful"
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

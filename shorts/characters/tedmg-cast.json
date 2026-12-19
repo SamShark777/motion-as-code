@@ -30,7 +30,9 @@
     "ep 14 (theo-midnight-photos, Theo leads): peeks in at midnight; stand-in for the viewer, lonely at night until his old photos fly in as backup; grins in the doorway when Theo's student replies",
     "ep 15 (dev-four-seconds, Dev leads): the silent friend at lunch; snorts, then laughs too hard to breathe; 'SO ANYWAY—'",
     "ep 16 cameo (june-shock-button): the friend who can't sit still, leg jiggling on a waiting-room chair",
-    "ep 17 cameo (rosa-just-ask): at the next desk; says YES! before Rosa finishes asking and takes half her pile"
+    "ep 17 cameo (rosa-just-ask): at the next desk; says YES! before Rosa finishes asking and takes half her pile",
+    "ep 18 (nia-sarcasm-text): reads Nia's sincere 'Nice slides. Really.' as sarcasm, grins at her voice note",
+    "ep 19 cameo (theo-twenty-bill): flatmate Theo spends his found $20 on Milo's lunch"
    ]
   },
   "nia": {
@@ -62,7 +64,8 @@
     "ep 16 (rosa-worry-slot): squints at Rosa's worry box, 'dodging?'; peeks in at 5:30 grinning",
     "ep 6 (nia-big-spoon, with Theo; pattern: test): takes one scoop of M&Ms from a lobby bowl; unit bias (Geier, Rozin & Doros 2006: bigger serving spoon in an apartment lobby, people took more M&Ms; one spoonful feels right whatever its size); the spoon did the rest",
     "ep 7 (nia-loading-bar, with Theo): booking flights, Site A instant, Site B makes her wait; labor illusion (Buell & Norton 2011: offered instant results or a 30 s wait with the same results, 62% chose the wait when the site showed its work vs 42% blank); books Site B, it feels earned",
-    "ep 14 cameo (dev-walk-or-wait): at the far cafe, waves 'DEV!'"
+    "ep 14 cameo (dev-walk-or-wait): at the far cafe, waves 'DEV!'",
+    "ep 17 (nia-sarcasm-text, with Milo): texts 'Nice slides. Really.' and means it; Milo reads sarcasm; egocentrism over email (Kruger, Epley, Parker & Ng 2005); fixes it with a voice note"
    ]
   },
   "theo": {
@@ -93,7 +96,9 @@
     "ep 16 (theo-midnight-photos, with Milo; pattern: test): scrolling old photos at midnight again, looks like wallowing; nostalgia (Wildschut, Sedikides, Arndt & Routledge 2006: nostalgic memories are full of close others, recalling one raised social connectedness and self-regard; loneliness triggers it); texts an old student 'remember room 12?', gets 'MR. THEO!!'",
     "ep 6 cameo (nia-big-spoon): raises an eyebrow at Nia's scoop; the big-spoon friend at the end",
     "ep 7 cameo (nia-loading-bar): walks on stage with a SHOW YOUR WORK sign",
-    "ep 8 cameo (june-time-capsule): walks on stage with a yellowed envelope from an ordinary Tuesday in 1987"
+    "ep 8 cameo (june-time-capsule): walks on stage with a yellowed envelope from an ordinary Tuesday in 1987",
+    "ep 17 cameo (june-first-answer): hands June back her exam, question 12 ticked",
+    "ep 18 (theo-twenty-bill, with Milo; pattern: test): finds $20 in his cardigan; 'A on you or B on someone else'; prosocial spending (Dunn, Aknin & Norton 2008); buys Milo lunch"
    ]
   },
   "rosa": {
@@ -170,7 +175,8 @@
     "ep 10 (june-ask-advice, with Nia; pattern: test): two hours stuck on one task, won't ask for help ('they'll think I'm clueless'); asking for advice boosts perceived competence (Brooks, Gino & Schweitzer 2015: more so on hard tasks and when the evaluator is the one asked); asks Nia, done in five minutes",
     "ep 10 cameo (dev-empty-bottle): runs the gym questionnaire with a clipboard; the friend who food-shops hungry",
     "ep 11 (june-shock-button, with Milo): phone dies in a waiting room, 15 minutes with her thoughts; 'Just think' (Wilson et al. 2014: across 11 studies people mostly disliked 6-15 min alone thinking; 67% of men (12/18) and 25% of women (6/24) gave themselves a shock they'd said they'd pay to avoid); grabbing the phone in every queue is very human",
-    "ep 12 (june-time-capsule, with Theo cameo): would never save an ordinary Tuesday; rediscovery (Zhang, Kim, Brooks, Gino & Norton 2014: 135 students' time capsules, three months later far more curious than they predicted); writes three lines tonight: lunch, a chat, the song"
+    "ep 12 (june-time-capsule, with Theo cameo): would never save an ordinary Tuesday; rediscovery (Zhang, Kim, Brooks, Gino & Norton 2014: 135 students' time capsules, three months later far more curious than they predicted); writes three lines tonight: lunch, a chat, the song",
+    "ep 13 (june-first-answer, with Theo cameo): exam question 12, circles B then switches to C; first-instinct fallacy (Kruger, Wirtz & Miller 2005); Theo hands back the paper, C ticked"
    ]
   }
  }
