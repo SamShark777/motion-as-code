@@ -1,0 +1,473 @@
+{
+ "lines": [
+  {
+   "text": "You're waiting on a reply. Then your pocket BUZZES.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 2.85,
+   "words": [
+    {
+     "w": "You're",
+     "start": 0.15,
+     "end": 0.361
+    },
+    {
+     "w": "waiting",
+     "start": 0.375,
+     "end": 0.762
+    },
+    {
+     "w": "on",
+     "start": 0.786,
+     "end": 0.962
+    },
+    {
+     "w": "a",
+     "start": 0.973,
+     "end": 1.136
+    },
+    {
+     "w": "reply.",
+     "start": 1.146,
+     "end": 1.509
+    },
+    {
+     "w": "Then",
+     "start": 1.629,
+     "end": 1.828
+    },
+    {
+     "w": "your",
+     "start": 1.841,
+     "end": 2.04
+    },
+    {
+     "w": "pocket",
+     "start": 2.053,
+     "end": 2.428
+    },
+    {
+     "w": "BUZZES.",
+     "start": 2.451,
+     "end": 2.826
+    }
+   ]
+  },
+  {
+   "text": "You grab it. Zero NOTIFICATIONS. A glitch, right?",
+   "sec": "cd",
+   "start": 3.17,
+   "end": 6.21,
+   "words": [
+    {
+     "w": "You",
+     "start": 3.17,
+     "end": 3.369
+    },
+    {
+     "w": "grab",
+     "start": 3.381,
+     "end": 3.593
+    },
+    {
+     "w": "it.",
+     "start": 3.606,
+     "end": 3.792
+    },
+    {
+     "w": "Zero",
+     "start": 3.906,
+     "end": 4.278
+    },
+    {
+     "w": "NOTIFICATIONS.",
+     "start": 4.301,
+     "end": 5.269
+    },
+    {
+     "w": "A",
+     "start": 5.433,
+     "end": 5.606
+    },
+    {
+     "w": "glitch,",
+     "start": 5.617,
+     "end": 5.854
+    },
+    {
+     "w": "right?",
+     "start": 5.971,
+     "end": 6.196
+    }
+   ]
+  },
+  {
+   "text": "Not a glitch. It never BUZZED.",
+   "sec": "cd",
+   "start": 6.53,
+   "end": 8.1,
+   "words": [
+    {
+     "w": "Not",
+     "start": 6.53,
+     "end": 6.705
+    },
+    {
+     "w": "a",
+     "start": 6.716,
+     "end": 6.869
+    },
+    {
+     "w": "glitch.",
+     "start": 6.879,
+     "end": 7.088
+    },
+    {
+     "w": "It",
+     "start": 7.192,
+     "end": 7.356
+    },
+    {
+     "w": "never",
+     "start": 7.366,
+     "end": 7.705
+    },
+    {
+     "w": "BUZZED.",
+     "start": 7.727,
+     "end": 8.078
+    }
+   ]
+  },
+  {
+   "text": "Minute nine. Buzz again. Still NOTHING.",
+   "sec": "cd",
+   "start": 8.42,
+   "end": 10.6,
+   "words": [
+    {
+     "w": "Minute",
+     "start": 8.42,
+     "end": 8.821
+    },
+    {
+     "w": "nine.",
+     "start": 8.846,
+     "end": 9.06
+    },
+    {
+     "w": "Buzz",
+     "start": 9.176,
+     "end": 9.39
+    },
+    {
+     "w": "again.",
+     "start": 9.403,
+     "end": 9.791
+    },
+    {
+     "w": "Still",
+     "start": 9.919,
+     "end": 10.145
+    },
+    {
+     "w": "NOTHING.",
+     "start": 10.16,
+     "end": 10.574
+    }
+   ]
+  },
+  {
+   "text": "In 2012, nearly 9 in 10 college students said they'd felt THIS.",
+   "sec": "cd",
+   "start": 10.92,
+   "end": 14.87,
+   "words": [
+    {
+     "w": "In",
+     "start": 10.92,
+     "end": 11.147
+    },
+    {
+     "w": "2012,",
+     "start": 11.162,
+     "end": 11.357
+    },
+    {
+     "w": "nearly",
+     "start": 11.495,
+     "end": 11.981
+    },
+    {
+     "w": "9",
+     "start": 12.012,
+     "end": 12.208
+    },
+    {
+     "w": "in",
+     "start": 12.22,
+     "end": 12.447
+    },
+    {
+     "w": "10",
+     "start": 12.462,
+     "end": 12.658
+    },
+    {
+     "w": "college",
+     "start": 12.67,
+     "end": 13.171
+    },
+    {
+     "w": "students",
+     "start": 13.203,
+     "end": 13.72
+    },
+    {
+     "w": "said",
+     "start": 13.753,
+     "end": 14.012
+    },
+    {
+     "w": "they'd",
+     "start": 14.028,
+     "end": 14.303
+    },
+    {
+     "w": "felt",
+     "start": 14.32,
+     "end": 14.579
+    },
+    {
+     "w": "THIS.",
+     "start": 14.595,
+     "end": 14.854
+    }
+   ]
+  },
+  {
+   "text": "It's a phantom VIBRATION: a waiting brain can read a twitch as a buzz.",
+   "sec": "cd",
+   "start": 15.19,
+   "end": 19.33,
+   "words": [
+    {
+     "w": "It's",
+     "start": 15.19,
+     "end": 15.401
+    },
+    {
+     "w": "a",
+     "start": 15.414,
+     "end": 15.597
+    },
+    {
+     "w": "phantom",
+     "start": 15.609,
+     "end": 16.044
+    },
+    {
+     "w": "VIBRATION:",
+     "start": 16.071,
+     "end": 16.703
+    },
+    {
+     "w": "a",
+     "start": 16.852,
+     "end": 17.035
+    },
+    {
+     "w": "waiting",
+     "start": 17.047,
+     "end": 17.482
+    },
+    {
+     "w": "brain",
+     "start": 17.509,
+     "end": 17.747
+    },
+    {
+     "w": "can",
+     "start": 17.762,
+     "end": 17.973
+    },
+    {
+     "w": "read",
+     "start": 17.986,
+     "end": 18.21
+    },
+    {
+     "w": "a",
+     "start": 18.225,
+     "end": 18.408
+    },
+    {
+     "w": "twitch",
+     "start": 18.42,
+     "end": 18.671
+    },
+    {
+     "w": "as",
+     "start": 18.687,
+     "end": 18.884
+    },
+    {
+     "w": "a",
+     "start": 18.896,
+     "end": 19.08
+    },
+    {
+     "w": "buzz.",
+     "start": 19.092,
+     "end": 19.316
+    }
+   ]
+  },
+  {
+   "text": "Then a real buzz. It's Ivy. Your phone was FINE all along.",
+   "sec": "cd",
+   "start": 19.65,
+   "end": 22.95,
+   "words": [
+    {
+     "w": "Then",
+     "start": 19.65,
+     "end": 19.87
+    },
+    {
+     "w": "a",
+     "start": 19.884,
+     "end": 20.063
+    },
+    {
+     "w": "real",
+     "start": 20.075,
+     "end": 20.295
+    },
+    {
+     "w": "buzz.",
+     "start": 20.309,
+     "end": 20.528
+    },
+    {
+     "w": "It's",
+     "start": 20.648,
+     "end": 20.855
+    },
+    {
+     "w": "Ivy.",
+     "start": 20.868,
+     "end": 21.241
+    },
+    {
+     "w": "Your",
+     "start": 21.371,
+     "end": 21.59
+    },
+    {
+     "w": "phone",
+     "start": 21.605,
+     "end": 21.837
+    },
+    {
+     "w": "was",
+     "start": 21.852,
+     "end": 22.059
+    },
+    {
+     "w": "FINE",
+     "start": 22.072,
+     "end": 22.292
+    },
+    {
+     "w": "all",
+     "start": 22.306,
+     "end": 22.512
+    },
+    {
+     "w": "along.",
+     "start": 22.525,
+     "end": 22.925
+    }
+   ]
+  },
+  {
+   "text": "Felt one today? Send this to the friend who checks their phone every MINUTE.",
+   "sec": "cd",
+   "start": 23.27,
+   "end": 27.13,
+   "words": [
+    {
+     "w": "Felt",
+     "start": 23.27,
+     "end": 23.466
+    },
+    {
+     "w": "one",
+     "start": 23.478,
+     "end": 23.81
+    },
+    {
+     "w": "today?",
+     "start": 23.831,
+     "end": 24.187
+    },
+    {
+     "w": "Send",
+     "start": 24.304,
+     "end": 24.5
+    },
+    {
+     "w": "this",
+     "start": 24.513,
+     "end": 24.708
+    },
+    {
+     "w": "to",
+     "start": 24.721,
+     "end": 24.893
+    },
+    {
+     "w": "the",
+     "start": 24.904,
+     "end": 25.087
+    },
+    {
+     "w": "friend",
+     "start": 25.099,
+     "end": 25.318
+    },
+    {
+     "w": "who",
+     "start": 25.332,
+     "end": 25.516
+    },
+    {
+     "w": "checks",
+     "start": 25.528,
+     "end": 25.747
+    },
+    {
+     "w": "their",
+     "start": 25.761,
+     "end": 25.969
+    },
+    {
+     "w": "phone",
+     "start": 25.982,
+     "end": 26.19
+    },
+    {
+     "w": "every",
+     "start": 26.203,
+     "end": 26.707
+    },
+    {
+     "w": "MINUTE.",
+     "start": 26.739,
+     "end": 27.107
+    }
+   ]
+  }
+ ]
+}

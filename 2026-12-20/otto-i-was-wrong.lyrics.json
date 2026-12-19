@@ -1,0 +1,458 @@
+{
+ "lines": [
+  {
+   "text": "Otto's report was WRONG, and he must say so.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 3.59,
+   "words": [
+    {
+     "w": "Otto's",
+     "start": 0.15,
+     "end": 0.695
+    },
+    {
+     "w": "report",
+     "start": 0.73,
+     "end": 1.293
+    },
+    {
+     "w": "was",
+     "start": 1.329,
+     "end": 1.61
+    },
+    {
+     "w": "WRONG,",
+     "start": 1.628,
+     "end": 1.946
+    },
+    {
+     "w": "and",
+     "start": 2.112,
+     "end": 2.393
+    },
+    {
+     "w": "he",
+     "start": 2.411,
+     "end": 2.675
+    },
+    {
+     "w": "must",
+     "start": 2.691,
+     "end": 2.991
+    },
+    {
+     "w": "say",
+     "start": 3.01,
+     "end": 3.292
+    },
+    {
+     "w": "so.",
+     "start": 3.31,
+     "end": 3.573
+    }
+   ]
+  },
+  {
+   "text": "You know the fear: admitting it makes you look WEAK.",
+   "sec": "cd",
+   "start": 3.91,
+   "end": 7.11,
+   "words": [
+    {
+     "w": "You",
+     "start": 3.91,
+     "end": 4.131
+    },
+    {
+     "w": "know",
+     "start": 4.145,
+     "end": 4.38
+    },
+    {
+     "w": "the",
+     "start": 4.395,
+     "end": 4.616
+    },
+    {
+     "w": "fear:",
+     "start": 4.63,
+     "end": 4.866
+    },
+    {
+     "w": "admitting",
+     "start": 4.994,
+     "end": 5.657
+    },
+    {
+     "w": "it",
+     "start": 5.7,
+     "end": 5.906
+    },
+    {
+     "w": "makes",
+     "start": 5.919,
+     "end": 6.347
+    },
+    {
+     "w": "you",
+     "start": 6.374,
+     "end": 6.595
+    },
+    {
+     "w": "look",
+     "start": 6.61,
+     "end": 6.845
+    },
+    {
+     "w": "WEAK.",
+     "start": 6.86,
+     "end": 7.095
+    }
+   ]
+  },
+  {
+   "text": "But the room sees it the OTHER way.",
+   "sec": "cd",
+   "start": 7.43,
+   "end": 9.7,
+   "words": [
+    {
+     "w": "But",
+     "start": 7.43,
+     "end": 7.667
+    },
+    {
+     "w": "the",
+     "start": 7.682,
+     "end": 7.919
+    },
+    {
+     "w": "room",
+     "start": 7.934,
+     "end": 8.187
+    },
+    {
+     "w": "sees",
+     "start": 8.203,
+     "end": 8.455
+    },
+    {
+     "w": "it",
+     "start": 8.471,
+     "end": 8.693
+    },
+    {
+     "w": "the",
+     "start": 8.707,
+     "end": 8.944
+    },
+    {
+     "w": "OTHER",
+     "start": 8.96,
+     "end": 9.418
+    },
+    {
+     "w": "way.",
+     "start": 9.448,
+     "end": 9.685
+    }
+   ]
+  },
+  {
+   "text": "In 2018, Mannheim researchers ran STUDIES on showing vulnerability.",
+   "sec": "cd",
+   "start": 10.02,
+   "end": 15.48,
+   "words": [
+    {
+     "w": "In",
+     "start": 10.02,
+     "end": 10.27
+    },
+    {
+     "w": "2018,",
+     "start": 10.286,
+     "end": 10.501
+    },
+    {
+     "w": "Mannheim",
+     "start": 10.652,
+     "end": 11.22
+    },
+    {
+     "w": "researchers",
+     "start": 11.257,
+     "end": 12.092
+    },
+    {
+     "w": "ran",
+     "start": 12.145,
+     "end": 12.412
+    },
+    {
+     "w": "STUDIES",
+     "start": 12.429,
+     "end": 12.98
+    },
+    {
+     "w": "on",
+     "start": 13.016,
+     "end": 13.265
+    },
+    {
+     "w": "showing",
+     "start": 13.281,
+     "end": 13.832
+    },
+    {
+     "w": "vulnerability.",
+     "start": 13.868,
+     "end": 15.383
+    }
+   ]
+  },
+  {
+   "text": "We judge our own admissions harshly, and other people's more KINDLY.",
+   "sec": "cd",
+   "start": 15.8,
+   "end": 20.64,
+   "words": [
+    {
+     "w": "We",
+     "start": 15.8,
+     "end": 16.04
+    },
+    {
+     "w": "judge",
+     "start": 16.055,
+     "end": 16.345
+    },
+    {
+     "w": "our",
+     "start": 16.363,
+     "end": 16.62
+    },
+    {
+     "w": "own",
+     "start": 16.636,
+     "end": 16.892
+    },
+    {
+     "w": "admissions",
+     "start": 16.909,
+     "end": 17.695
+    },
+    {
+     "w": "harshly,",
+     "start": 17.745,
+     "end": 18.274
+    },
+    {
+     "w": "and",
+     "start": 18.44,
+     "end": 18.696
+    },
+    {
+     "w": "other",
+     "start": 18.713,
+     "end": 19.209
+    },
+    {
+     "w": "people's",
+     "start": 19.241,
+     "end": 19.77
+    },
+    {
+     "w": "more",
+     "start": 19.804,
+     "end": 20.077
+    },
+    {
+     "w": "KINDLY.",
+     "start": 20.094,
+     "end": 20.607
+    }
+   ]
+  },
+  {
+   "text": "It's the beautiful MESS effect.",
+   "sec": "cd",
+   "start": 20.96,
+   "end": 23.01,
+   "words": [
+    {
+     "w": "It's",
+     "start": 20.96,
+     "end": 21.199
+    },
+    {
+     "w": "the",
+     "start": 21.214,
+     "end": 21.453
+    },
+    {
+     "w": "beautiful",
+     "start": 21.468,
+     "end": 22.185
+    },
+    {
+     "w": "MESS",
+     "start": 22.231,
+     "end": 22.485
+    },
+    {
+     "w": "effect.",
+     "start": 22.502,
+     "end": 22.979
+    }
+   ]
+  },
+  {
+   "text": "So Otto says it. Mae nods. The Critic goes QUIET.",
+   "sec": "cd",
+   "start": 23.33,
+   "end": 27.76,
+   "words": [
+    {
+     "w": "So",
+     "start": 23.33,
+     "end": 23.629
+    },
+    {
+     "w": "Otto",
+     "start": 23.648,
+     "end": 24.246
+    },
+    {
+     "w": "says",
+     "start": 24.284,
+     "end": 24.624
+    },
+    {
+     "w": "it.",
+     "start": 24.646,
+     "end": 24.945
+    },
+    {
+     "w": "Mae",
+     "start": 25.128,
+     "end": 25.448
+    },
+    {
+     "w": "nods.",
+     "start": 25.468,
+     "end": 25.808
+    },
+    {
+     "w": "The",
+     "start": 25.995,
+     "end": 26.314
+    },
+    {
+     "w": "Critic",
+     "start": 26.335,
+     "end": 26.974
+    },
+    {
+     "w": "goes",
+     "start": 27.014,
+     "end": 27.355
+    },
+    {
+     "w": "QUIET.",
+     "start": 27.376,
+     "end": 27.737
+    }
+   ]
+  },
+  {
+   "text": "Admit it or hide it? Send this to the friend who can't say I was WRONG.",
+   "sec": "cd",
+   "start": 28.08,
+   "end": 32.76,
+   "words": [
+    {
+     "w": "Admit",
+     "start": 28.08,
+     "end": 28.563
+    },
+    {
+     "w": "it",
+     "start": 28.594,
+     "end": 28.828
+    },
+    {
+     "w": "or",
+     "start": 28.843,
+     "end": 29.077
+    },
+    {
+     "w": "hide",
+     "start": 29.091,
+     "end": 29.357
+    },
+    {
+     "w": "it?",
+     "start": 29.374,
+     "end": 29.608
+    },
+    {
+     "w": "Send",
+     "start": 29.751,
+     "end": 30.017
+    },
+    {
+     "w": "this",
+     "start": 30.034,
+     "end": 30.3
+    },
+    {
+     "w": "to",
+     "start": 30.317,
+     "end": 30.551
+    },
+    {
+     "w": "the",
+     "start": 30.566,
+     "end": 30.815
+    },
+    {
+     "w": "friend",
+     "start": 30.831,
+     "end": 31.13
+    },
+    {
+     "w": "who",
+     "start": 31.149,
+     "end": 31.398
+    },
+    {
+     "w": "can't",
+     "start": 31.414,
+     "end": 31.68
+    },
+    {
+     "w": "say",
+     "start": 31.697,
+     "end": 31.947
+    },
+    {
+     "w": "I",
+     "start": 31.963,
+     "end": 32.18
+    },
+    {
+     "w": "was",
+     "start": 32.194,
+     "end": 32.444
+    },
+    {
+     "w": "WRONG.",
+     "start": 32.46,
+     "end": 32.742
+    }
+   ]
+  }
+ ]
+}

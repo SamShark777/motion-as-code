@@ -1,0 +1,483 @@
+{
+ "lines": [
+  {
+   "text": "You must carry one BUCKET down an alley. A sits by you. B, near the end.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 6.06,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.15,
+     "end": 0.415
+    },
+    {
+     "w": "must",
+     "start": 0.431,
+     "end": 0.713
+    },
+    {
+     "w": "carry",
+     "start": 0.731,
+     "end": 1.243
+    },
+    {
+     "w": "one",
+     "start": 1.276,
+     "end": 1.754
+    },
+    {
+     "w": "BUCKET",
+     "start": 1.784,
+     "end": 2.313
+    },
+    {
+     "w": "down",
+     "start": 2.347,
+     "end": 2.629
+    },
+    {
+     "w": "an",
+     "start": 2.647,
+     "end": 2.894
+    },
+    {
+     "w": "alley.",
+     "start": 2.91,
+     "end": 3.422
+    },
+    {
+     "w": "A",
+     "start": 3.591,
+     "end": 3.821
+    },
+    {
+     "w": "sits",
+     "start": 3.836,
+     "end": 4.117
+    },
+    {
+     "w": "by",
+     "start": 4.135,
+     "end": 4.383
+    },
+    {
+     "w": "you.",
+     "start": 4.399,
+     "end": 4.663
+    },
+    {
+     "w": "B,",
+     "start": 4.816,
+     "end": 5.047
+    },
+    {
+     "w": "near",
+     "start": 5.198,
+     "end": 5.479
+    },
+    {
+     "w": "the",
+     "start": 5.497,
+     "end": 5.762
+    },
+    {
+     "w": "end.",
+     "start": 5.779,
+     "end": 6.043
+    }
+   ]
+  },
+  {
+   "text": "Pause and PICK: A or B?",
+   "sec": "cd",
+   "start": 6.38,
+   "end": 8.53,
+   "words": [
+    {
+     "w": "Pause",
+     "start": 6.38,
+     "end": 6.739
+    },
+    {
+     "w": "and",
+     "start": 6.762,
+     "end": 7.08
+    },
+    {
+     "w": "PICK:",
+     "start": 7.1,
+     "end": 7.439
+    },
+    {
+     "w": "A",
+     "start": 7.624,
+     "end": 7.901
+    },
+    {
+     "w": "or",
+     "start": 7.919,
+     "end": 8.216
+    },
+    {
+     "w": "B?",
+     "start": 8.235,
+     "end": 8.512
+    }
+   ]
+  },
+  {
+   "text": "Most people grab A, and carry it the LONG way.",
+   "sec": "cd",
+   "start": 8.85,
+   "end": 12.53,
+   "words": [
+    {
+     "w": "Most",
+     "start": 8.85,
+     "end": 9.147
+    },
+    {
+     "w": "people",
+     "start": 9.165,
+     "end": 9.722
+    },
+    {
+     "w": "grab",
+     "start": 9.758,
+     "end": 10.055
+    },
+    {
+     "w": "A,",
+     "start": 10.073,
+     "end": 10.316
+    },
+    {
+     "w": "and",
+     "start": 10.475,
+     "end": 10.753
+    },
+    {
+     "w": "carry",
+     "start": 10.771,
+     "end": 11.31
+    },
+    {
+     "w": "it",
+     "start": 11.345,
+     "end": 11.605
+    },
+    {
+     "w": "the",
+     "start": 11.622,
+     "end": 11.9
+    },
+    {
+     "w": "LONG",
+     "start": 11.918,
+     "end": 12.215
+    },
+    {
+     "w": "way.",
+     "start": 12.234,
+     "end": 12.512
+    }
+   ]
+  },
+  {
+   "text": "In 2014, Penn State researchers tested this on STUDENTS.",
+   "sec": "cd",
+   "start": 12.85,
+   "end": 18.39,
+   "words": [
+    {
+     "w": "In",
+     "start": 12.85,
+     "end": 13.206
+    },
+    {
+     "w": "2014,",
+     "start": 13.229,
+     "end": 13.536
+    },
+    {
+     "w": "Penn",
+     "start": 13.752,
+     "end": 14.157
+    },
+    {
+     "w": "State",
+     "start": 14.183,
+     "end": 14.613
+    },
+    {
+     "w": "researchers",
+     "start": 14.64,
+     "end": 15.831
+    },
+    {
+     "w": "tested",
+     "start": 15.907,
+     "end": 16.669
+    },
+    {
+     "w": "this",
+     "start": 16.718,
+     "end": 17.123
+    },
+    {
+     "w": "on",
+     "start": 17.149,
+     "end": 17.505
+    },
+    {
+     "w": "STUDENTS.",
+     "start": 17.528,
+     "end": 18.338
+    }
+   ]
+  },
+  {
+   "text": "Across experiments, they overwhelmingly took the NEAR bucket.",
+   "sec": "cd",
+   "start": 18.71,
+   "end": 22.89,
+   "words": [
+    {
+     "w": "Across",
+     "start": 18.71,
+     "end": 19.158
+    },
+    {
+     "w": "experiments,",
+     "start": 19.186,
+     "end": 20.068
+    },
+    {
+     "w": "they",
+     "start": 20.239,
+     "end": 20.477
+    },
+    {
+     "w": "overwhelmingly",
+     "start": 20.493,
+     "end": 21.598
+    },
+    {
+     "w": "took",
+     "start": 21.668,
+     "end": 21.907
+    },
+    {
+     "w": "the",
+     "start": 21.922,
+     "end": 22.146
+    },
+    {
+     "w": "NEAR",
+     "start": 22.16,
+     "end": 22.398
+    },
+    {
+     "w": "bucket.",
+     "start": 22.414,
+     "end": 22.861
+    }
+   ]
+  },
+  {
+   "text": "It's pre-CRASTINATION: starting early just to get it off your mind.",
+   "sec": "cd",
+   "start": 23.21,
+   "end": 27.89,
+   "words": [
+    {
+     "w": "It's",
+     "start": 23.21,
+     "end": 23.46
+    },
+    {
+     "w": "pre-CRASTINATION:",
+     "start": 23.476,
+     "end": 24.725
+    },
+    {
+     "w": "starting",
+     "start": 24.933,
+     "end": 25.465
+    },
+    {
+     "w": "early",
+     "start": 25.499,
+     "end": 25.982
+    },
+    {
+     "w": "just",
+     "start": 26.013,
+     "end": 26.279
+    },
+    {
+     "w": "to",
+     "start": 26.296,
+     "end": 26.529
+    },
+    {
+     "w": "get",
+     "start": 26.544,
+     "end": 26.794
+    },
+    {
+     "w": "it",
+     "start": 26.81,
+     "end": 27.044
+    },
+    {
+     "w": "off",
+     "start": 27.059,
+     "end": 27.308
+    },
+    {
+     "w": "your",
+     "start": 27.324,
+     "end": 27.59
+    },
+    {
+     "w": "mind.",
+     "start": 27.607,
+     "end": 27.873
+    }
+   ]
+  },
+  {
+   "text": "B was less work. Your brain just hates an OPEN task.",
+   "sec": "cd",
+   "start": 28.21,
+   "end": 32.43,
+   "words": [
+    {
+     "w": "B",
+     "start": 28.21,
+     "end": 28.465
+    },
+    {
+     "w": "was",
+     "start": 28.481,
+     "end": 28.774
+    },
+    {
+     "w": "less",
+     "start": 28.793,
+     "end": 29.104
+    },
+    {
+     "w": "work.",
+     "start": 29.124,
+     "end": 29.436
+    },
+    {
+     "w": "Your",
+     "start": 29.607,
+     "end": 29.918
+    },
+    {
+     "w": "brain",
+     "start": 29.938,
+     "end": 30.269
+    },
+    {
+     "w": "just",
+     "start": 30.29,
+     "end": 30.602
+    },
+    {
+     "w": "hates",
+     "start": 30.621,
+     "end": 31.188
+    },
+    {
+     "w": "an",
+     "start": 31.224,
+     "end": 31.498
+    },
+    {
+     "w": "OPEN",
+     "start": 31.516,
+     "end": 32.063
+    },
+    {
+     "w": "task.",
+     "start": 32.098,
+     "end": 32.41
+    }
+   ]
+  },
+  {
+   "text": "A or B? Send this to the friend who does everything INSTANTLY.",
+   "sec": "cd",
+   "start": 32.75,
+   "end": 38.42,
+   "words": [
+    {
+     "w": "A",
+     "start": 32.75,
+     "end": 33.017
+    },
+    {
+     "w": "or",
+     "start": 33.035,
+     "end": 33.322
+    },
+    {
+     "w": "B?",
+     "start": 33.34,
+     "end": 33.608
+    },
+    {
+     "w": "Send",
+     "start": 33.783,
+     "end": 34.11
+    },
+    {
+     "w": "this",
+     "start": 34.131,
+     "end": 34.458
+    },
+    {
+     "w": "to",
+     "start": 34.478,
+     "end": 34.766
+    },
+    {
+     "w": "the",
+     "start": 34.784,
+     "end": 35.091
+    },
+    {
+     "w": "friend",
+     "start": 35.111,
+     "end": 35.477
+    },
+    {
+     "w": "who",
+     "start": 35.501,
+     "end": 35.808
+    },
+    {
+     "w": "does",
+     "start": 35.827,
+     "end": 36.154
+    },
+    {
+     "w": "everything",
+     "start": 36.175,
+     "end": 37.364
+    },
+    {
+     "w": "INSTANTLY.",
+     "start": 37.44,
+     "end": 38.361
+    }
+   ]
+  }
+ ]
+}

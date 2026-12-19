@@ -1,0 +1,483 @@
+{
+ "lines": [
+  {
+   "text": "You're holding two GIFTS for your best friend. One costs triple.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 5.28,
+   "words": [
+    {
+     "w": "You're",
+     "start": 0.15,
+     "end": 0.511
+    },
+    {
+     "w": "holding",
+     "start": 0.534,
+     "end": 1.195
+    },
+    {
+     "w": "two",
+     "start": 1.238,
+     "end": 1.558
+    },
+    {
+     "w": "GIFTS",
+     "start": 1.578,
+     "end": 1.939
+    },
+    {
+     "w": "for",
+     "start": 1.963,
+     "end": 2.283
+    },
+    {
+     "w": "your",
+     "start": 2.303,
+     "end": 2.644
+    },
+    {
+     "w": "best",
+     "start": 2.666,
+     "end": 3.006
+    },
+    {
+     "w": "friend.",
+     "start": 3.028,
+     "end": 3.41
+    },
+    {
+     "w": "One",
+     "start": 3.599,
+     "end": 4.178
+    },
+    {
+     "w": "costs",
+     "start": 4.214,
+     "end": 4.576
+    },
+    {
+     "w": "triple.",
+     "start": 4.599,
+     "end": 5.239
+    }
+   ]
+  },
+  {
+   "text": "Pause and pick: will they love A, the cheap one, or B, the PRICEY one?",
+   "sec": "cd",
+   "start": 5.6,
+   "end": 12.71,
+   "words": [
+    {
+     "w": "Pause",
+     "start": 5.6,
+     "end": 5.982
+    },
+    {
+     "w": "and",
+     "start": 6.007,
+     "end": 6.345
+    },
+    {
+     "w": "pick:",
+     "start": 6.367,
+     "end": 6.727
+    },
+    {
+     "w": "will",
+     "start": 6.924,
+     "end": 7.285
+    },
+    {
+     "w": "they",
+     "start": 7.308,
+     "end": 7.668
+    },
+    {
+     "w": "love",
+     "start": 7.691,
+     "end": 8.052
+    },
+    {
+     "w": "A,",
+     "start": 8.075,
+     "end": 8.369
+    },
+    {
+     "w": "the",
+     "start": 8.563,
+     "end": 8.901
+    },
+    {
+     "w": "cheap",
+     "start": 8.923,
+     "end": 9.305
+    },
+    {
+     "w": "one,",
+     "start": 9.329,
+     "end": 9.941
+    },
+    {
+     "w": "or",
+     "start": 10.154,
+     "end": 10.471
+    },
+    {
+     "w": "B,",
+     "start": 10.491,
+     "end": 10.786
+    },
+    {
+     "w": "the",
+     "start": 10.979,
+     "end": 11.318
+    },
+    {
+     "w": "PRICEY",
+     "start": 11.339,
+     "end": 12.016
+    },
+    {
+     "w": "one?",
+     "start": 12.059,
+     "end": 12.671
+    }
+   ]
+  },
+  {
+   "text": "Trick question. To them, the price barely MATTERS.",
+   "sec": "cd",
+   "start": 13.03,
+   "end": 17.22,
+   "words": [
+    {
+     "w": "Trick",
+     "start": 13.03,
+     "end": 13.366
+    },
+    {
+     "w": "question.",
+     "start": 13.388,
+     "end": 14.022
+    },
+    {
+     "w": "To",
+     "start": 14.215,
+     "end": 14.494
+    },
+    {
+     "w": "them,",
+     "start": 14.512,
+     "end": 14.829
+    },
+    {
+     "w": "the",
+     "start": 15.002,
+     "end": 15.3
+    },
+    {
+     "w": "price",
+     "start": 15.319,
+     "end": 15.655
+    },
+    {
+     "w": "barely",
+     "start": 15.677,
+     "end": 16.513
+    },
+    {
+     "w": "MATTERS.",
+     "start": 16.566,
+     "end": 17.181
+    }
+   ]
+  },
+  {
+   "text": "Flynn and Adams asked 232 people about birthday GIFTS.",
+   "sec": "cd",
+   "start": 17.54,
+   "end": 22.03,
+   "words": [
+    {
+     "w": "Flynn",
+     "start": 17.54,
+     "end": 17.88
+    },
+    {
+     "w": "and",
+     "start": 17.902,
+     "end": 18.204
+    },
+    {
+     "w": "Adams",
+     "start": 18.223,
+     "end": 18.806
+    },
+    {
+     "w": "asked",
+     "start": 18.844,
+     "end": 19.427
+    },
+    {
+     "w": "232",
+     "start": 19.464,
+     "end": 19.707
+    },
+    {
+     "w": "people",
+     "start": 19.723,
+     "end": 20.326
+    },
+    {
+     "w": "about",
+     "start": 20.364,
+     "end": 20.948
+    },
+    {
+     "w": "birthday",
+     "start": 20.985,
+     "end": 21.627
+    },
+    {
+     "w": "GIFTS.",
+     "start": 21.668,
+     "end": 22.008
+    }
+   ]
+  },
+  {
+   "text": "Givers thought pricier meant more loved. Receivers? No DIFFERENCE.",
+   "sec": "cd",
+   "start": 22.35,
+   "end": 27.54,
+   "words": [
+    {
+     "w": "Givers",
+     "start": 22.35,
+     "end": 22.91
+    },
+    {
+     "w": "thought",
+     "start": 22.946,
+     "end": 23.298
+    },
+    {
+     "w": "pricier",
+     "start": 23.321,
+     "end": 23.899
+    },
+    {
+     "w": "meant",
+     "start": 23.936,
+     "end": 24.252
+    },
+    {
+     "w": "more",
+     "start": 24.272,
+     "end": 24.57
+    },
+    {
+     "w": "loved.",
+     "start": 24.589,
+     "end": 25.131
+    },
+    {
+     "w": "Receivers?",
+     "start": 25.31,
+     "end": 26.15
+    },
+    {
+     "w": "No",
+     "start": 26.348,
+     "end": 26.61
+    },
+    {
+     "w": "DIFFERENCE.",
+     "start": 26.627,
+     "end": 27.485
+    }
+   ]
+  },
+  {
+   "text": "Engagement rings too: pricier weren't loved MORE.",
+   "sec": "cd",
+   "start": 27.86,
+   "end": 32.04,
+   "words": [
+    {
+     "w": "Engagement",
+     "start": 27.86,
+     "end": 28.983
+    },
+    {
+     "w": "rings",
+     "start": 29.054,
+     "end": 29.382
+    },
+    {
+     "w": "too:",
+     "start": 29.403,
+     "end": 29.693
+    },
+    {
+     "w": "pricier",
+     "start": 29.86,
+     "end": 30.459
+    },
+    {
+     "w": "weren't",
+     "start": 30.497,
+     "end": 31.077
+    },
+    {
+     "w": "loved",
+     "start": 31.114,
+     "end": 31.676
+    },
+    {
+     "w": "MORE.",
+     "start": 31.712,
+     "end": 32.02
+    }
+   ]
+  },
+  {
+   "text": "So you buy A, and spend the change on a real NOTE.",
+   "sec": "cd",
+   "start": 32.36,
+   "end": 36.89,
+   "words": [
+    {
+     "w": "So",
+     "start": 32.36,
+     "end": 32.677
+    },
+    {
+     "w": "you",
+     "start": 32.698,
+     "end": 33.037
+    },
+    {
+     "w": "buy",
+     "start": 33.059,
+     "end": 33.398
+    },
+    {
+     "w": "A,",
+     "start": 33.42,
+     "end": 33.715
+    },
+    {
+     "w": "and",
+     "start": 33.909,
+     "end": 34.248
+    },
+    {
+     "w": "spend",
+     "start": 34.27,
+     "end": 34.653
+    },
+    {
+     "w": "the",
+     "start": 34.677,
+     "end": 35.017
+    },
+    {
+     "w": "change",
+     "start": 35.038,
+     "end": 35.443
+    },
+    {
+     "w": "on",
+     "start": 35.469,
+     "end": 35.787
+    },
+    {
+     "w": "a",
+     "start": 35.807,
+     "end": 36.103
+    },
+    {
+     "w": "real",
+     "start": 36.121,
+     "end": 36.483
+    },
+    {
+     "w": "NOTE.",
+     "start": 36.506,
+     "end": 36.867
+    }
+   ]
+  },
+  {
+   "text": "A or B? Send this to the friend who overspends on GIFTS.",
+   "sec": "cd",
+   "start": 37.21,
+   "end": 42.23,
+   "words": [
+    {
+     "w": "A",
+     "start": 37.21,
+     "end": 37.493
+    },
+    {
+     "w": "or",
+     "start": 37.511,
+     "end": 37.814
+    },
+    {
+     "w": "B?",
+     "start": 37.833,
+     "end": 38.116
+    },
+    {
+     "w": "Send",
+     "start": 38.301,
+     "end": 38.646
+    },
+    {
+     "w": "this",
+     "start": 38.668,
+     "end": 39.013
+    },
+    {
+     "w": "to",
+     "start": 39.035,
+     "end": 39.339
+    },
+    {
+     "w": "the",
+     "start": 39.358,
+     "end": 39.683
+    },
+    {
+     "w": "friend",
+     "start": 39.703,
+     "end": 40.09
+    },
+    {
+     "w": "who",
+     "start": 40.115,
+     "end": 40.439
+    },
+    {
+     "w": "overspends",
+     "start": 40.46,
+     "end": 41.454
+    },
+    {
+     "w": "on",
+     "start": 41.518,
+     "end": 41.821
+    },
+    {
+     "w": "GIFTS.",
+     "start": 41.84,
+     "end": 42.207
+    }
+   ]
+  }
+ ]
+}

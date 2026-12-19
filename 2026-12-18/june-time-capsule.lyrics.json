@@ -1,0 +1,478 @@
+{
+ "lines": [
+  {
+   "text": "You'd never SAVE today. Lunch. A chat. The song on repeat.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 5.87,
+   "words": [
+    {
+     "w": "You'd",
+     "start": 0.15,
+     "end": 0.519
+    },
+    {
+     "w": "never",
+     "start": 0.542,
+     "end": 1.213
+    },
+    {
+     "w": "SAVE",
+     "start": 1.256,
+     "end": 1.625
+    },
+    {
+     "w": "today.",
+     "start": 1.648,
+     "end": 2.319
+    },
+    {
+     "w": "Lunch.",
+     "start": 2.54,
+     "end": 2.932
+    },
+    {
+     "w": "A",
+     "start": 3.135,
+     "end": 3.437
+    },
+    {
+     "w": "chat.",
+     "start": 3.456,
+     "end": 3.825
+    },
+    {
+     "w": "The",
+     "start": 4.027,
+     "end": 4.373
+    },
+    {
+     "w": "song",
+     "start": 4.395,
+     "end": 4.764
+    },
+    {
+     "w": "on",
+     "start": 4.788,
+     "end": 5.112
+    },
+    {
+     "w": "repeat.",
+     "start": 5.133,
+     "end": 5.826
+    }
+   ]
+  },
+  {
+   "text": "Nothing special. Future you won't CARE, right?",
+   "sec": "cd",
+   "start": 6.19,
+   "end": 9.66,
+   "words": [
+    {
+     "w": "Nothing",
+     "start": 6.19,
+     "end": 6.783
+    },
+    {
+     "w": "special.",
+     "start": 6.821,
+     "end": 7.414
+    },
+    {
+     "w": "Future",
+     "start": 7.6,
+     "end": 8.174
+    },
+    {
+     "w": "you",
+     "start": 8.211,
+     "end": 8.498
+    },
+    {
+     "w": "won't",
+     "start": 8.516,
+     "end": 8.822
+    },
+    {
+     "w": "CARE,",
+     "start": 8.842,
+     "end": 9.148
+    },
+    {
+     "w": "right?",
+     "start": 9.315,
+     "end": 9.639
+    }
+   ]
+  },
+  {
+   "text": "Wrong. Future you will be way more CURIOUS.",
+   "sec": "cd",
+   "start": 9.98,
+   "end": 13.61,
+   "words": [
+    {
+     "w": "Wrong.",
+     "start": 9.98,
+     "end": 10.339
+    },
+    {
+     "w": "Future",
+     "start": 10.525,
+     "end": 11.16
+    },
+    {
+     "w": "you",
+     "start": 11.201,
+     "end": 11.519
+    },
+    {
+     "w": "will",
+     "start": 11.539,
+     "end": 11.877
+    },
+    {
+     "w": "be",
+     "start": 11.899,
+     "end": 12.196
+    },
+    {
+     "w": "way",
+     "start": 12.215,
+     "end": 12.532
+    },
+    {
+     "w": "more",
+     "start": 12.553,
+     "end": 12.891
+    },
+    {
+     "w": "CURIOUS.",
+     "start": 12.912,
+     "end": 13.568
+    }
+   ]
+  },
+  {
+   "text": "In 2014, 135 students sealed a time capsule: a chat, an event, three SONGS.",
+   "sec": "cd",
+   "start": 13.93,
+   "end": 21.78,
+   "words": [
+    {
+     "w": "In",
+     "start": 13.93,
+     "end": 14.267
+    },
+    {
+     "w": "2014,",
+     "start": 14.289,
+     "end": 14.579
+    },
+    {
+     "w": "135",
+     "start": 14.783,
+     "end": 15.074
+    },
+    {
+     "w": "students",
+     "start": 15.092,
+     "end": 15.859
+    },
+    {
+     "w": "sealed",
+     "start": 15.908,
+     "end": 16.628
+    },
+    {
+     "w": "a",
+     "start": 16.674,
+     "end": 16.988
+    },
+    {
+     "w": "time",
+     "start": 17.008,
+     "end": 17.392
+    },
+    {
+     "w": "capsule:",
+     "start": 17.416,
+     "end": 18.45
+    },
+    {
+     "w": "a",
+     "start": 18.702,
+     "end": 19.016
+    },
+    {
+     "w": "chat,",
+     "start": 19.036,
+     "end": 19.419
+    },
+    {
+     "w": "an",
+     "start": 19.629,
+     "end": 19.966
+    },
+    {
+     "w": "event,",
+     "start": 19.987,
+     "end": 20.685
+    },
+    {
+     "w": "three",
+     "start": 20.915,
+     "end": 21.321
+    },
+    {
+     "w": "SONGS.",
+     "start": 21.347,
+     "end": 21.754
+    }
+   ]
+  },
+  {
+   "text": "Three months later, they were far more curious than they'd PREDICTED.",
+   "sec": "cd",
+   "start": 22.1,
+   "end": 26.03,
+   "words": [
+    {
+     "w": "Three",
+     "start": 22.1,
+     "end": 22.358
+    },
+    {
+     "w": "months",
+     "start": 22.374,
+     "end": 22.646
+    },
+    {
+     "w": "later,",
+     "start": 22.664,
+     "end": 23.105
+    },
+    {
+     "w": "they",
+     "start": 23.251,
+     "end": 23.494
+    },
+    {
+     "w": "were",
+     "start": 23.509,
+     "end": 23.752
+    },
+    {
+     "w": "far",
+     "start": 23.768,
+     "end": 23.996
+    },
+    {
+     "w": "more",
+     "start": 24.01,
+     "end": 24.253
+    },
+    {
+     "w": "curious",
+     "start": 24.269,
+     "end": 24.74
+    },
+    {
+     "w": "than",
+     "start": 24.77,
+     "end": 25.012
+    },
+    {
+     "w": "they'd",
+     "start": 25.028,
+     "end": 25.285
+    },
+    {
+     "w": "PREDICTED.",
+     "start": 25.302,
+     "end": 25.986
+    }
+   ]
+  },
+  {
+   "text": "We underrate today because it feels ORDINARY now.",
+   "sec": "cd",
+   "start": 26.35,
+   "end": 29.99,
+   "words": [
+    {
+     "w": "We",
+     "start": 26.35,
+     "end": 26.567
+    },
+    {
+     "w": "underrate",
+     "start": 26.581,
+     "end": 27.277
+    },
+    {
+     "w": "today",
+     "start": 27.322,
+     "end": 27.771
+    },
+    {
+     "w": "because",
+     "start": 27.8,
+     "end": 28.279
+    },
+    {
+     "w": "it",
+     "start": 28.309,
+     "end": 28.527
+    },
+    {
+     "w": "feels",
+     "start": 28.54,
+     "end": 28.802
+    },
+    {
+     "w": "ORDINARY",
+     "start": 28.819,
+     "end": 29.688
+    },
+    {
+     "w": "now.",
+     "start": 29.743,
+     "end": 29.975
+    }
+   ]
+  },
+  {
+   "text": "So you write three lines tonight. Lunch. A chat. The SONG.",
+   "sec": "cd",
+   "start": 30.31,
+   "end": 36.73,
+   "words": [
+    {
+     "w": "So",
+     "start": 30.31,
+     "end": 30.692
+    },
+    {
+     "w": "you",
+     "start": 30.717,
+     "end": 31.125
+    },
+    {
+     "w": "write",
+     "start": 31.151,
+     "end": 31.612
+    },
+    {
+     "w": "three",
+     "start": 31.642,
+     "end": 32.103
+    },
+    {
+     "w": "lines",
+     "start": 32.132,
+     "end": 32.923
+    },
+    {
+     "w": "tonight.",
+     "start": 32.973,
+     "end": 33.817
+    },
+    {
+     "w": "Lunch.",
+     "start": 34.081,
+     "end": 34.542
+    },
+    {
+     "w": "A",
+     "start": 34.782,
+     "end": 35.137
+    },
+    {
+     "w": "chat.",
+     "start": 35.16,
+     "end": 35.595
+    },
+    {
+     "w": "The",
+     "start": 35.833,
+     "end": 36.241
+    },
+    {
+     "w": "SONG.",
+     "start": 36.267,
+     "end": 36.702
+    }
+   ]
+  },
+  {
+   "text": "What's today's song? Send this to the friend who never takes PHOTOS.",
+   "sec": "cd",
+   "start": 37.05,
+   "end": 41.65,
+   "words": [
+    {
+     "w": "What's",
+     "start": 37.05,
+     "end": 37.34
+    },
+    {
+     "w": "today's",
+     "start": 37.359,
+     "end": 37.874
+    },
+    {
+     "w": "song?",
+     "start": 37.906,
+     "end": 38.18
+    },
+    {
+     "w": "Send",
+     "start": 38.33,
+     "end": 38.604
+    },
+    {
+     "w": "this",
+     "start": 38.622,
+     "end": 38.895
+    },
+    {
+     "w": "to",
+     "start": 38.913,
+     "end": 39.154
+    },
+    {
+     "w": "the",
+     "start": 39.169,
+     "end": 39.426
+    },
+    {
+     "w": "friend",
+     "start": 39.443,
+     "end": 39.75
+    },
+    {
+     "w": "who",
+     "start": 39.769,
+     "end": 40.027
+    },
+    {
+     "w": "never",
+     "start": 40.043,
+     "end": 40.541
+    },
+    {
+     "w": "takes",
+     "start": 40.573,
+     "end": 41.071
+    },
+    {
+     "w": "PHOTOS.",
+     "start": 41.103,
+     "end": 41.617
+    }
+   ]
+  }
+ ]
+}

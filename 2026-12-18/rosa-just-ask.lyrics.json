@@ -1,0 +1,463 @@
+{
+ "lines": [
+  {
+   "text": "You're drowning in work. Milo's right there. You don't ASK.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 4.15,
+   "words": [
+    {
+     "w": "You're",
+     "start": 0.15,
+     "end": 0.465
+    },
+    {
+     "w": "drowning",
+     "start": 0.485,
+     "end": 1.079
+    },
+    {
+     "w": "in",
+     "start": 1.117,
+     "end": 1.377
+    },
+    {
+     "w": "work.",
+     "start": 1.394,
+     "end": 1.691
+    },
+    {
+     "w": "Milo's",
+     "start": 1.853,
+     "end": 2.393
+    },
+    {
+     "w": "right",
+     "start": 2.428,
+     "end": 2.742
+    },
+    {
+     "w": "there.",
+     "start": 2.762,
+     "end": 3.077
+    },
+    {
+     "w": "You",
+     "start": 3.241,
+     "end": 3.52
+    },
+    {
+     "w": "don't",
+     "start": 3.538,
+     "end": 3.834
+    },
+    {
+     "w": "ASK.",
+     "start": 3.853,
+     "end": 4.132
+    }
+   ]
+  },
+  {
+   "text": "Pause and guess: how many would you ask before FIVE say yes?",
+   "sec": "cd",
+   "start": 4.47,
+   "end": 8.19,
+   "words": [
+    {
+     "w": "Pause",
+     "start": 4.47,
+     "end": 4.737
+    },
+    {
+     "w": "and",
+     "start": 4.754,
+     "end": 4.99
+    },
+    {
+     "w": "guess:",
+     "start": 5.005,
+     "end": 5.272
+    },
+    {
+     "w": "how",
+     "start": 5.41,
+     "end": 5.646
+    },
+    {
+     "w": "many",
+     "start": 5.661,
+     "end": 6.103
+    },
+    {
+     "w": "would",
+     "start": 6.131,
+     "end": 6.398
+    },
+    {
+     "w": "you",
+     "start": 6.415,
+     "end": 6.651
+    },
+    {
+     "w": "ask",
+     "start": 6.666,
+     "end": 6.903
+    },
+    {
+     "w": "before",
+     "start": 6.918,
+     "end": 7.39
+    },
+    {
+     "w": "FIVE",
+     "start": 7.42,
+     "end": 7.671
+    },
+    {
+     "w": "say",
+     "start": 7.688,
+     "end": 7.924
+    },
+    {
+     "w": "yes?",
+     "start": 7.939,
+     "end": 8.175
+    }
+   ]
+  },
+  {
+   "text": "Whatever you guessed? Too HIGH.",
+   "sec": "cd",
+   "start": 8.51,
+   "end": 10.79,
+   "words": [
+    {
+     "w": "Whatever",
+     "start": 8.51,
+     "end": 9.246
+    },
+    {
+     "w": "you",
+     "start": 9.293,
+     "end": 9.544
+    },
+    {
+     "w": "guessed?",
+     "start": 9.56,
+     "end": 10.077
+    },
+    {
+     "w": "Too",
+     "start": 10.239,
+     "end": 10.49
+    },
+    {
+     "w": "HIGH.",
+     "start": 10.506,
+     "end": 10.773
+    }
+   ]
+  },
+  {
+   "text": "In 2008, people asking strangers for favors guessed how many they'd NEED.",
+   "sec": "cd",
+   "start": 11.11,
+   "end": 16.38,
+   "words": [
+    {
+     "w": "In",
+     "start": 11.11,
+     "end": 11.36
+    },
+    {
+     "w": "2008,",
+     "start": 11.376,
+     "end": 11.591
+    },
+    {
+     "w": "people",
+     "start": 11.742,
+     "end": 12.277
+    },
+    {
+     "w": "asking",
+     "start": 12.311,
+     "end": 12.845
+    },
+    {
+     "w": "strangers",
+     "start": 12.879,
+     "end": 13.465
+    },
+    {
+     "w": "for",
+     "start": 13.502,
+     "end": 13.769
+    },
+    {
+     "w": "favors",
+     "start": 13.786,
+     "end": 14.32
+    },
+    {
+     "w": "guessed",
+     "start": 14.354,
+     "end": 14.906
+    },
+    {
+     "w": "how",
+     "start": 14.941,
+     "end": 15.208
+    },
+    {
+     "w": "many",
+     "start": 15.225,
+     "end": 15.725
+    },
+    {
+     "w": "they'd",
+     "start": 15.757,
+     "end": 16.058
+    },
+    {
+     "w": "NEED.",
+     "start": 16.078,
+     "end": 16.362
+    }
+   ]
+  },
+  {
+   "text": "They overestimated by about FIFTY percent.",
+   "sec": "cd",
+   "start": 16.7,
+   "end": 19.19,
+   "words": [
+    {
+     "w": "They",
+     "start": 16.7,
+     "end": 16.883
+    },
+    {
+     "w": "overestimated",
+     "start": 16.895,
+     "end": 17.871
+    },
+    {
+     "w": "by",
+     "start": 17.933,
+     "end": 18.094
+    },
+    {
+     "w": "about",
+     "start": 18.104,
+     "end": 18.437
+    },
+    {
+     "w": "FIFTY",
+     "start": 18.458,
+     "end": 18.791
+    },
+    {
+     "w": "percent.",
+     "start": 18.812,
+     "end": 19.167
+    }
+   ]
+  },
+  {
+   "text": "We forget that saying NO feels awkward too.",
+   "sec": "cd",
+   "start": 19.51,
+   "end": 22.28,
+   "words": [
+    {
+     "w": "We",
+     "start": 19.51,
+     "end": 19.746
+    },
+    {
+     "w": "forget",
+     "start": 19.761,
+     "end": 20.266
+    },
+    {
+     "w": "that",
+     "start": 20.298,
+     "end": 20.566
+    },
+    {
+     "w": "saying",
+     "start": 20.583,
+     "end": 20.884
+    },
+    {
+     "w": "NO",
+     "start": 20.904,
+     "end": 21.14
+    },
+    {
+     "w": "feels",
+     "start": 21.155,
+     "end": 21.439
+    },
+    {
+     "w": "awkward",
+     "start": 21.458,
+     "end": 21.978
+    },
+    {
+     "w": "too.",
+     "start": 22.012,
+     "end": 22.264
+    }
+   ]
+  },
+  {
+   "text": "So you ask Milo. He says yes before you finish the SENTENCE.",
+   "sec": "cd",
+   "start": 22.6,
+   "end": 26.72,
+   "words": [
+    {
+     "w": "So",
+     "start": 22.6,
+     "end": 22.821
+    },
+    {
+     "w": "you",
+     "start": 22.835,
+     "end": 23.071
+    },
+    {
+     "w": "ask",
+     "start": 23.086,
+     "end": 23.322
+    },
+    {
+     "w": "Milo.",
+     "start": 23.337,
+     "end": 23.778
+    },
+    {
+     "w": "He",
+     "start": 23.927,
+     "end": 24.148
+    },
+    {
+     "w": "says",
+     "start": 24.162,
+     "end": 24.413
+    },
+    {
+     "w": "yes",
+     "start": 24.429,
+     "end": 24.665
+    },
+    {
+     "w": "before",
+     "start": 24.68,
+     "end": 25.152
+    },
+    {
+     "w": "you",
+     "start": 25.182,
+     "end": 25.418
+    },
+    {
+     "w": "finish",
+     "start": 25.433,
+     "end": 25.905
+    },
+    {
+     "w": "the",
+     "start": 25.935,
+     "end": 26.171
+    },
+    {
+     "w": "SENTENCE.",
+     "start": 26.186,
+     "end": 26.688
+    }
+   ]
+  },
+  {
+   "text": "What did you guess? Send this to the friend who never asks for HELP.",
+   "sec": "cd",
+   "start": 27.04,
+   "end": 32.59,
+   "words": [
+    {
+     "w": "What",
+     "start": 27.04,
+     "end": 27.387
+    },
+    {
+     "w": "did",
+     "start": 27.409,
+     "end": 27.735
+    },
+    {
+     "w": "you",
+     "start": 27.756,
+     "end": 28.082
+    },
+    {
+     "w": "guess?",
+     "start": 28.103,
+     "end": 28.471
+    },
+    {
+     "w": "Send",
+     "start": 28.662,
+     "end": 29.01
+    },
+    {
+     "w": "this",
+     "start": 29.032,
+     "end": 29.379
+    },
+    {
+     "w": "to",
+     "start": 29.401,
+     "end": 29.706
+    },
+    {
+     "w": "the",
+     "start": 29.725,
+     "end": 30.052
+    },
+    {
+     "w": "friend",
+     "start": 30.072,
+     "end": 30.462
+    },
+    {
+     "w": "who",
+     "start": 30.486,
+     "end": 30.812
+    },
+    {
+     "w": "never",
+     "start": 30.833,
+     "end": 31.464
+    },
+    {
+     "w": "asks",
+     "start": 31.505,
+     "end": 31.852
+    },
+    {
+     "w": "for",
+     "start": 31.874,
+     "end": 32.2
+    },
+    {
+     "w": "HELP.",
+     "start": 32.221,
+     "end": 32.568
+    }
+   ]
+  }
+ ]
+}

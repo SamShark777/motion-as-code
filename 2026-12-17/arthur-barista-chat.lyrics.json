@@ -1,0 +1,488 @@
+{
+ "lines": [
+  {
+   "text": "You're next in the COFFEE queue. Card ready. Eyes down.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 3.2,
+   "words": [
+    {
+     "w": "You're",
+     "start": 0.15,
+     "end": 0.408
+    },
+    {
+     "w": "next",
+     "start": 0.424,
+     "end": 0.668
+    },
+    {
+     "w": "in",
+     "start": 0.683,
+     "end": 0.897
+    },
+    {
+     "w": "the",
+     "start": 0.911,
+     "end": 1.139
+    },
+    {
+     "w": "COFFEE",
+     "start": 1.154,
+     "end": 1.426
+    },
+    {
+     "w": "queue.",
+     "start": 1.444,
+     "end": 1.702
+    },
+    {
+     "w": "Card",
+     "start": 1.836,
+     "end": 2.079
+    },
+    {
+     "w": "ready.",
+     "start": 2.094,
+     "end": 2.537
+    },
+    {
+     "w": "Eyes",
+     "start": 2.683,
+     "end": 2.926
+    },
+    {
+     "w": "down.",
+     "start": 2.941,
+     "end": 3.184
+    }
+   ]
+  },
+  {
+   "text": "Just grab it and go. Chatting is a waste of TIME, right?",
+   "sec": "cd",
+   "start": 3.52,
+   "end": 6.56,
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.52,
+     "end": 3.735
+    },
+    {
+     "w": "grab",
+     "start": 3.749,
+     "end": 3.963
+    },
+    {
+     "w": "it",
+     "start": 3.977,
+     "end": 4.166
+    },
+    {
+     "w": "and",
+     "start": 4.178,
+     "end": 4.38
+    },
+    {
+     "w": "go.",
+     "start": 4.393,
+     "end": 4.581
+    },
+    {
+     "w": "Chatting",
+     "start": 4.697,
+     "end": 5.127
+    },
+    {
+     "w": "is",
+     "start": 5.154,
+     "end": 5.343
+    },
+    {
+     "w": "a",
+     "start": 5.355,
+     "end": 5.531
+    },
+    {
+     "w": "waste",
+     "start": 5.542,
+     "end": 5.77
+    },
+    {
+     "w": "of",
+     "start": 5.784,
+     "end": 5.973
+    },
+    {
+     "w": "TIME,",
+     "start": 5.985,
+     "end": 6.2
+    },
+    {
+     "w": "right?",
+     "start": 6.318,
+     "end": 6.545
+    }
+   ]
+  },
+  {
+   "text": "Wrong. That tiny chat makes you HAPPIER.",
+   "sec": "cd",
+   "start": 6.88,
+   "end": 8.97,
+   "words": [
+    {
+     "w": "Wrong.",
+     "start": 6.88,
+     "end": 7.089
+    },
+    {
+     "w": "That",
+     "start": 7.198,
+     "end": 7.395
+    },
+    {
+     "w": "tiny",
+     "start": 7.407,
+     "end": 7.754
+    },
+    {
+     "w": "chat",
+     "start": 7.776,
+     "end": 7.973
+    },
+    {
+     "w": "makes",
+     "start": 7.985,
+     "end": 8.344
+    },
+    {
+     "w": "you",
+     "start": 8.367,
+     "end": 8.552
+    },
+    {
+     "w": "HAPPIER.",
+     "start": 8.563,
+     "end": 8.946
+    }
+   ]
+  },
+  {
+   "text": "2014: coffee customers were told: chat with the barista, or be EFFICIENT.",
+   "sec": "cd",
+   "start": 9.29,
+   "end": 14.35,
+   "words": [
+    {
+     "w": "2014:",
+     "start": 9.29,
+     "end": 9.487
+    },
+    {
+     "w": "coffee",
+     "start": 9.626,
+     "end": 9.918
+    },
+    {
+     "w": "customers",
+     "start": 9.936,
+     "end": 10.67
+    },
+    {
+     "w": "were",
+     "start": 10.717,
+     "end": 10.977
+    },
+    {
+     "w": "told:",
+     "start": 10.993,
+     "end": 11.254
+    },
+    {
+     "w": "chat",
+     "start": 11.396,
+     "end": 11.657
+    },
+    {
+     "w": "with",
+     "start": 11.673,
+     "end": 11.933
+    },
+    {
+     "w": "the",
+     "start": 11.95,
+     "end": 12.195
+    },
+    {
+     "w": "barista,",
+     "start": 12.21,
+     "end": 12.912
+    },
+    {
+     "w": "or",
+     "start": 13.083,
+     "end": 13.312
+    },
+    {
+     "w": "be",
+     "start": 13.326,
+     "end": 13.555
+    },
+    {
+     "w": "EFFICIENT.",
+     "start": 13.57,
+     "end": 14.303
+    }
+   ]
+  },
+  {
+   "text": "The chatters left in a better mood, and felt they BELONGED.",
+   "sec": "cd",
+   "start": 14.67,
+   "end": 17.6,
+   "words": [
+    {
+     "w": "The",
+     "start": 14.67,
+     "end": 14.846
+    },
+    {
+     "w": "chatters",
+     "start": 14.858,
+     "end": 15.233
+    },
+    {
+     "w": "left",
+     "start": 15.257,
+     "end": 15.445
+    },
+    {
+     "w": "in",
+     "start": 15.457,
+     "end": 15.622
+    },
+    {
+     "w": "a",
+     "start": 15.633,
+     "end": 15.786
+    },
+    {
+     "w": "better",
+     "start": 15.796,
+     "end": 16.149
+    },
+    {
+     "w": "mood,",
+     "start": 16.171,
+     "end": 16.359
+    },
+    {
+     "w": "and",
+     "start": 16.462,
+     "end": 16.638
+    },
+    {
+     "w": "felt",
+     "start": 16.65,
+     "end": 16.837
+    },
+    {
+     "w": "they",
+     "start": 16.849,
+     "end": 17.037
+    },
+    {
+     "w": "BELONGED.",
+     "start": 17.049,
+     "end": 17.567
+    }
+   ]
+  },
+  {
+   "text": "Weak TIES: tiny moments with near-strangers still count.",
+   "sec": "cd",
+   "start": 17.92,
+   "end": 21.23,
+   "words": [
+    {
+     "w": "Weak",
+     "start": 17.92,
+     "end": 18.172
+    },
+    {
+     "w": "TIES:",
+     "start": 18.188,
+     "end": 18.441
+    },
+    {
+     "w": "tiny",
+     "start": 18.579,
+     "end": 19.022
+    },
+    {
+     "w": "moments",
+     "start": 19.05,
+     "end": 19.54
+    },
+    {
+     "w": "with",
+     "start": 19.571,
+     "end": 19.823
+    },
+    {
+     "w": "near-strangers",
+     "start": 19.839,
+     "end": 20.611
+    },
+    {
+     "w": "still",
+     "start": 20.661,
+     "end": 20.928
+    },
+    {
+     "w": "count.",
+     "start": 20.945,
+     "end": 21.213
+    }
+   ]
+  },
+  {
+   "text": "So you look up. 'Busy morning?' She laughs. You leave SMILING.",
+   "sec": "cd",
+   "start": 21.55,
+   "end": 24.54,
+   "words": [
+    {
+     "w": "So",
+     "start": 21.55,
+     "end": 21.723
+    },
+    {
+     "w": "you",
+     "start": 21.734,
+     "end": 21.918
+    },
+    {
+     "w": "look",
+     "start": 21.93,
+     "end": 22.127
+    },
+    {
+     "w": "up.",
+     "start": 22.139,
+     "end": 22.312
+    },
+    {
+     "w": "'Busy",
+     "start": 22.418,
+     "end": 22.763
+    },
+    {
+     "w": "morning?'",
+     "start": 22.785,
+     "end": 23.166
+    },
+    {
+     "w": "She",
+     "start": 23.191,
+     "end": 23.375
+    },
+    {
+     "w": "laughs.",
+     "start": 23.387,
+     "end": 23.607
+    },
+    {
+     "w": "You",
+     "start": 23.716,
+     "end": 23.901
+    },
+    {
+     "w": "leave",
+     "start": 23.913,
+     "end": 24.121
+    },
+    {
+     "w": "SMILING.",
+     "start": 24.135,
+     "end": 24.516
+    }
+   ]
+  },
+  {
+   "text": "Chat or rush? Send this to the friend who orders without LOOKING up.",
+   "sec": "cd",
+   "start": 24.86,
+   "end": 28.6,
+   "words": [
+    {
+     "w": "Chat",
+     "start": 24.86,
+     "end": 25.082
+    },
+    {
+     "w": "or",
+     "start": 25.096,
+     "end": 25.291
+    },
+    {
+     "w": "rush?",
+     "start": 25.303,
+     "end": 25.525
+    },
+    {
+     "w": "Send",
+     "start": 25.647,
+     "end": 25.868
+    },
+    {
+     "w": "this",
+     "start": 25.883,
+     "end": 26.104
+    },
+    {
+     "w": "to",
+     "start": 26.119,
+     "end": 26.314
+    },
+    {
+     "w": "the",
+     "start": 26.326,
+     "end": 26.534
+    },
+    {
+     "w": "friend",
+     "start": 26.548,
+     "end": 26.796
+    },
+    {
+     "w": "who",
+     "start": 26.812,
+     "end": 27.021
+    },
+    {
+     "w": "orders",
+     "start": 27.034,
+     "end": 27.451
+    },
+    {
+     "w": "without",
+     "start": 27.477,
+     "end": 27.907
+    },
+    {
+     "w": "LOOKING",
+     "start": 27.935,
+     "end": 28.365
+    },
+    {
+     "w": "up.",
+     "start": 28.393,
+     "end": 28.588
+    }
+   ]
+  }
+ ]
+}
