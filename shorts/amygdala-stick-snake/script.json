@@ -1,0 +1,47 @@
+{
+ "slug": "amygdala-stick-snake",
+ "no": 299,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "What always makes you jump?",
+ "music": "Twisting",
+ "lines": [
+  "You spot a curled shape on the path and jump back, sure you saw a snake first.",
+  "You didn't.",
+  "Your amygdala fired before you saw anything.",
+  "Your thalamus rushes it a blurry copy from your eye.",
+  "Brain recordings clocked that alarm at just seventy-four milliseconds.",
+  "The sharp picture takes the long way, through your visual cortex, and lands later.",
+  "Only then: it's a stick.",
+  "That jolt isn't you being jumpy; it's your brain picking fast over right.",
+  "What always makes you jump?"
+ ],
+ "hook": {
+  "context": "You spot a curled shape on the path and jump back, sure you saw a snake first.",
+  "lean": "pain",
+  "snapback": "You didn't."
+ },
+ "note": "Toon3D explainer No. 3 (cutaway head on a stand facing a stick on a trail mat; eye, thalamus, amygdala, visual cortex; red short road and blue long road with travelling pulses; electrode probe; EEG trace). Facts: Mendez-Bertolo C., Moratti S., Toledano R., Lopez-Sosa F., Martinez-Alvarez R., Mah Y.H., Vuilleumier P., Gil-Nagel A., Strange B.A. (2016), 'A fast pathway for fear in human amygdala', Nature Neuroscience 19(8):1041-1049, doi 10.1038/nn.4324: intracranial recordings in epilepsy patients found 'fast amygdala responses, beginning 74-ms post-stimulus onset, to fearful, but not neutral or happy, facial expressions', with 'considerably shorter latency than fear responses that we observed in visual cortex' (abstract, archive-ouverte.unige.ch/unige:127276). EurekAlert release (June 2016): the fast response is to the coarse, low-spatial-frequency ('low frequency components') content of the image, carried from the pulvinar nucleus of the thalamus straight to the amygdala ('low road'). The stick/snake framing is Joseph LeDoux's classic illustration of the low road vs high road (The Emotional Brain, 1996); the 2016 study used fearful faces, not snakes, so the video only claims the 74 ms number for 'that alarm'. 'Before you saw anything' = before the visual cortex's detailed processing (conscious recognition); 'straight from your eye' simplifies retina->thalamus (pulvinar/colliculus). Deliberately NOT claimed: a conscious-perception latency in ms, or the rat 12 ms figure. Spoken words: 82. Music: Twisting.",
+ "post": {
+  "title": "You Jumped Before You Saw the Stick #shorts",
+  "description": "What always makes you jump? Comment below.\n\nThat jolt when a curled stick looks like a snake isn't you being jumpy. A rough, blurry copy of what your eye catches is rushed through the thalamus straight to your amygdala, the brain's alarm, while the sharp picture takes the long way through your visual cortex and arrives later. In 2016, Constantino Méndez-Bértolo, Bryan Strange and colleagues recorded from electrodes inside the human amygdala and found it responded to fearful faces just 74 milliseconds after they appeared, considerably earlier than fear responses in visual cortex. Your brain picks fast over right.\n\nSource: Méndez-Bértolo et al., 2016 (\"A fast pathway for fear in human amygdala\", Nature Neuroscience); stick-and-snake example from Joseph LeDoux, The Emotional Brain (1996).\nMusic: \"Twisting\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #fear #neuroscience #amygdala #shorts",
+  "tags": [
+   "amygdala",
+   "fear",
+   "startle",
+   "thalamus",
+   "snake or stick",
+   "brain",
+   "psychology",
+   "neuroscience",
+   "LeDoux"
+  ]
+ }
+}
