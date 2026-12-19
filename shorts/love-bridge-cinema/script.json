@@ -1,0 +1,37 @@
+{
+ "slug": "love-bridge-cinema",
+ "no": 298,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "question": "Would you have called her?",
+ "music": "Twisting",
+ "note": "Cinematic story No. 8. Dutton & Aron (1974), 'Some evidence for heightened sexual attraction under conditions of high anxiety', Journal of Personality and Social Psychology (DOI 10.1037/h0037031), Experiment 1 (female interviewer). Men (no female companion) who had just crossed the Capilano Suspension Bridge in North Vancouver, B.C. (137 m / ~450 ft long, ~70 m / 230 ft above the Capilano River) were approached by an attractive female interviewer, filled in a short questionnaire including writing a brief story about a picture (TAT), and were given her phone number in case they wanted to talk further / hear more about the study. Control: a low, solid bridge (~10 ft) over a small stream. Of the men who took her number, 9 of 18 called on the suspension bridge vs 2 of 16 on the solid bridge; stories also had more sexual imagery. Interpreted as misattribution of arousal. Caveats: arousal was not measured directly; the explanation is debated (Zanna et al. 1976) and a 2012 reanalysis (Szczucka) questioned parts of the later field study - the video sticks to the Experiment 1 numbers. Sources checked: straight.com/article-373746 (Georgia Straight), spring.org.uk 2012 'What the love bridge tells us', grass.camp suspension-bridge-effect article, psu.pb.unizin.org psych425 ch.2. Real researchers are not drawn; all characters are an original cast; the phone number on the slip is a fictional 555 number. Spoken words: 84. Length 27.9 s.",
+ "lines": [
+  "You're on a swaying bridge, seventy metres above a river, and a stranger hands you her number.",
+  "In 1974, Dutton and Aron had a woman stop men on the Capilano bridge.",
+  "She asked for a quick story, then gave them her number.",
+  "Then she did the same on a low, solid bridge.",
+  "On the safe bridge, two of sixteen men called her.",
+  "On the shaky one? Nine of eighteen. Half.",
+  "Their pounding hearts felt like a crush.",
+  "Would you have called her? Comment below."
+ ],
+ "post": {
+  "title": "Fear on a Shaky Bridge Felt Like a Crush #shorts",
+  "description": "Would you have called her? Comment below.\n\n1974: psychologists Donald Dutton and Arthur Aron had a woman stop men right after they crossed the swaying Capilano Suspension Bridge, 70 metres above a river in Vancouver. She asked for a quick story about a picture, then gave them her number. On a low, solid bridge, only 2 of 16 men called her. On the shaky bridge, 9 of 18 did - half. Their racing hearts felt like attraction: misattribution of arousal.\n\nSource: Dutton & Aron, 1974 (\"Some evidence for heightened sexual attraction under conditions of high anxiety\").\nMusic: \"Twisting\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #misattributionofarousal #attraction #socialpsychology #shorts",
+  "tags": [
+   "suspension bridge experiment",
+   "Dutton and Aron",
+   "misattribution of arousal",
+   "attraction",
+   "psychology",
+   "Capilano bridge"
+  ]
+ }
+}
