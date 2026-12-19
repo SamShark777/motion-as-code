@@ -1,0 +1,18 @@
+{
+ "no": 302,
+ "slug": "finn-got-a-minute",
+ "date": "2026-12-20",
+ "slot": "19:00",
+ "due": "2026-12-21T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-20/finn-got-a-minute.mp4",
+ "buffer": {
+  "instagram": "6b26e474ba690c34a1f7c8ac",
+  "tiktok": "6b26e475ba690c34a1f7c8ad"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 41.3
+}
