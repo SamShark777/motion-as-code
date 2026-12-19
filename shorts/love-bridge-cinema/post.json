@@ -1,0 +1,18 @@
+{
+ "no": 298,
+ "slug": "love-bridge-cinema",
+ "date": "2026-12-19",
+ "slot": "16:30",
+ "due": "2026-12-20T00:30:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-19/love-bridge-cinema.mp4",
+ "buffer": {
+  "instagram": "6b26567bd0c4ec9f2a51179d",
+  "tiktok": "6b26567bb69b913abbb9ad69"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 27.9
+}
