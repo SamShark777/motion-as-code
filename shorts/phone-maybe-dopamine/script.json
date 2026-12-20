@@ -1,0 +1,47 @@
+{
+ "slug": "phone-maybe-dopamine",
+ "no": 306,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Which app do you check without thinking?",
+ "music": "Pinball Spring",
+ "lines": [
+  "Your phone buzzes, and you're sure the rush hits when you read the message.",
+  "It starts earlier.",
+  "Right in the not-knowing.",
+  "In 2003, Schultz's lab watched monkey dopamine neurons while a picture hinted at syrup.",
+  "When the sip was certain, the neurons barely stirred while they waited.",
+  "At fifty-fifty odds, they ramped up the whole two seconds.",
+  "Uncertainty itself kept them firing.",
+  "So a maybe on your phone can tug at you the same way.",
+  "Which app do you check without thinking?"
+ ],
+ "hook": {
+  "context": "Your phone buzzes, and you're sure the rush hits when you read the message.",
+  "lean": "pain",
+  "snapback": "It starts earlier. Right in the not-knowing."
+ },
+ "note": "Toon3D explainer No. 4 (phone on a kickstand sliced open into a slot machine: hatched cut frame, circuit board, battery, three spinning symbol reels on a payline, side lever; a cutaway dopamine neuron on a stand with nucleus, vesicles, dendrites, myelin bands, axon with travelling signal particles and released dopamine dots; cue monitor and syrup bottle with a drop; 2D pie that counts up to 50%, spike-raster panels flat vs ramping, stopwatch). Facts: Fiorillo C.D., Tobler P.N., Schultz W. (2003), 'Discrete coding of reward probability and uncertainty by dopamine neurons', Science 299(5614):1898-1902, doi 10.1126/science.1077349 (PubMed 12649484; PDF pdn.cam.ac.uk 2003-fiorillo-science.pdf). Two macaque monkeys; distinct visual stimuli signalled P = 0, 0.25, 0.5, 0.75, 1.0 of a liquid reward (diluted raspberry-flavoured syrup) after a 2-s delay. Phasic cue response rose monotonically with probability; a previously unobserved sustained response was 'a gradual increase in activity until the potential time of reward' that covaried with uncertainty: 'maximal at P = 0.5, less pronounced at P = 0.25 and 0.75, and absent at P = 0.0 and 1.0'. So 'barely stirred while they waited' = no sustained activation at P=1 (the cue burst at the start is shown in the raster); 'ramped up the whole two seconds' = the gradual increase across the 2-s delay at P=0.5. 'It starts earlier' = dopamine activity begins at the cue/in the wait, before the reward itself (the reward response also exists, larger when reward was less likely). The phone line is framed as an analogy ('can tug at you the same way'); the study did not test phones or people. Deliberately NOT claimed: phone addiction, a dopamine 'hit' size, or human data. Spoken words: 82. Music: Pinball Spring.",
+ "post": {
+  "title": "Why a Maybe Hooks You More Than a Yes #shorts",
+  "description": "Which app do you check without thinking? Comment below.\n\nYou'd think the good feeling comes when you finally read the message. But in 2003, Christopher Fiorillo, Philippe Tobler and Wolfram Schultz recorded dopamine neurons in monkeys while pictures signalled how likely a sip of syrup was. When the reward was certain, the neurons barely changed during the 2-second wait. At 50/50 odds, their activity ramped up the whole way, strongest exactly when the outcome was most uncertain. A maybe on your phone can pull at you the same way.\n\nSource: Fiorillo, Tobler & Schultz, 2003 (\"Discrete coding of reward probability and uncertainty by dopamine neurons\", Science).\nMusic: \"Pinball Spring\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #dopamine #brain #neuroscience #phone #shorts",
+  "tags": [
+   "dopamine",
+   "uncertainty",
+   "reward",
+   "slot machine",
+   "phone habits",
+   "Schultz",
+   "neuroscience",
+   "psychology",
+   "brain"
+  ]
+ }
+}
