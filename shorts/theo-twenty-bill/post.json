@@ -1,0 +1,18 @@
+{
+ "no": 304,
+ "slug": "theo-twenty-bill",
+ "date": "2026-12-21",
+ "slot": "14:00",
+ "due": "2026-12-21T22:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-21/theo-twenty-bill.mp4",
+ "buffer": {
+  "instagram": "6b2838b5f2c012c1b77be3ed",
+  "tiktok": "6b2838b60a2e7b2b429466ae"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 38.6
+}
