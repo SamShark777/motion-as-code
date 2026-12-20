@@ -1,0 +1,18 @@
+{
+ "no": 306,
+ "slug": "phone-maybe-dopamine",
+ "date": "2026-12-20",
+ "slot": "09:00",
+ "due": "2026-12-20T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-20/phone-maybe-dopamine.mp4",
+ "buffer": {
+  "instagram": "6b27ddcc544619e1601042ee",
+  "tiktok": "6b27ddcccdca2b4c2a8ad10a"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 34.7
+}
