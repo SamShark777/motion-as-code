@@ -1,0 +1,47 @@
+{
+ "slug": "smashed-memory-rewrite",
+ "no": 307,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "What memory are you absolutely sure about?",
+ "music": "Magic Escape Room",
+ "lines": [
+  "You see two cars bump, and you're sure you'll remember it exactly.",
+  "You won't.",
+  "One word can rewrite it.",
+  "In 1974, Elizabeth Loftus showed students films of car crashes.",
+  "Asked how fast the cars contacted, they guessed about thirty-two miles an hour.",
+  "Asked how fast they smashed, they said forty-one.",
+  "A week later, a third of smashed viewers remembered broken glass that was never there.",
+  "So each time you replay a memory, the words around it can rewrite it.",
+  "What memory are you absolutely sure about?"
+ ],
+ "hook": {
+  "context": "You see two cars bump, and you're sure you'll remember it exactly.",
+  "lean": "pain",
+  "snapback": "You won't. One word can rewrite it."
+ },
+ "note": "Toon3D explainer No. 5 (two toy cars on a road strip that bump/crash; a brain on a brass stand sliced along the camera plane: hatched cut face with folds, corpus callosum, glowing hippocampus, and a framed 'memory card' showing the remembered crash, whose picture is re-painted live — a rubber stamp hits it with SMASHED, speed lines and broken glass appear; 1974 projection screen playing the crash film and a film projector with spinning reels; 3D glass shards popping on the road; 2D speedometer gauge counting 32 -> 41 MPH, count-up 45 students, calendar day 1 -> 7, pie counting up to 32%, red X 'never there'). Facts: Loftus E.F. & Palmer J.C. (1974), 'Reconstruction of automobile destruction: An example of the interaction between language and memory', Journal of Verbal Learning and Verbal Behavior 13(5):585-589 (PDF via faculty.sites.uci.edu, read 2026-12-21). Experiment 1: 45 students watched 7 traffic-accident film segments (5-30 s, from driver's-education films). Mean speed estimates by verb: smashed 40.8 mph, collided 39.3, bumped 38.1, hit 34.0, contacted 31.8 ('about thirty-two', 'forty-one' rounded). Experiment 2: 150 students saw a <1-min film of a multiple-car accident; 50 asked the 'smashed' question, 50 the 'hit' question, 50 no speed question. One week later, 'Did you see any broken glass?': smashed 16/50 yes (32%, 'a third'), hit 7/50 (14%), control 6/50 (12%). The paper: 'There was no broken glass in the accident.' Caveat handled: the 32-41 comparison is Experiment 1, the glass result is Experiment 2 (different students) — script says 'smashed viewers', true for both. 'Each time you replay a memory, the words around it can rewrite it' = the paper's reconstruction account (post-event information integrates into the memory), phrased with 'can'. Not claimed: that all memories are false, or anything about legal cases. Spoken words: 86. Music: Magic Escape Room.",
+ "post": {
+  "title": "One Word Can Rewrite Your Memory #shorts",
+  "description": "What memory are you absolutely sure about? Comment below.\n\nYou'd think you'd remember a car crash exactly as it happened. In 1974, Elizabeth Loftus and John Palmer showed students films of traffic accidents and then asked how fast the cars were going. When the question said the cars \"contacted\" each other, the average guess was 31.8 mph. When it said they \"smashed\", it jumped to 40.8 mph. In a second experiment, a week later, 32% of people asked the \"smashed\" question remembered seeing broken glass, versus 14% of those asked with \"hit\". There was no broken glass in the film. Each time you recall a memory, the words around it can reshape it.\n\nSource: Loftus & Palmer, 1974 (\"Reconstruction of automobile destruction\", Journal of Verbal Learning and Verbal Behavior).\nMusic: \"Magic Escape Room\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #memory #falsememory #brain #elizabethloftus #shorts",
+  "tags": [
+   "memory",
+   "false memory",
+   "Elizabeth Loftus",
+   "Loftus and Palmer",
+   "leading questions",
+   "eyewitness memory",
+   "psychology",
+   "brain",
+   "neuroscience"
+  ]
+ }
+}
