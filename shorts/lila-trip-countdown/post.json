@@ -1,0 +1,18 @@
+{
+ "no": 310,
+ "slug": "lila-trip-countdown",
+ "date": "2026-12-22",
+ "slot": "19:00",
+ "due": "2026-12-23T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-22/lila-trip-countdown.mp4",
+ "buffer": {
+  "instagram": "6b29b627d0a54c3fadb7669f",
+  "tiktok": "6b29b628d0a54c3fadb766a1"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 37.2
+}

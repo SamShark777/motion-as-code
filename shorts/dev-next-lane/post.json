@@ -1,0 +1,17 @@
+{
+ "no": 308,
+ "slug": "dev-next-lane",
+ "date": "2026-12-22",
+ "slot": "09:00",
+ "due": "2026-12-22T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-22/dev-next-lane.mp4",
+ "buffer": {
+  "youtube": "6b29b61c0c4260396de38f06",
+  "instagram": "6b29b61dd0a54c3fadb7640e",
+  "tiktok": "6b29b61ea5fa4d02e3ac7ea8"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 31.8
+}
