@@ -5,8 +5,14 @@
  "look": "tedmg",
  "series": "Dev",
  "episode": 15,
- "cast": ["dev", "nia"],
- "title": ["The Next", "Lane"],
+ "cast": [
+  "dev",
+  "nia"
+ ],
+ "title": [
+  "The Next",
+  "Lane"
+ ],
  "credit": "Redelmeier & Tibshirani · 1999",
  "thumb_text": "The Other Lane Isn't Faster",
  "thumb_emph": "Isn't Faster",
@@ -25,64 +31,253 @@
  "post": {
   "title": "The Other Lane Isn't Really Faster. Pause and Pick #shorts",
   "description": "Switch or stay? Tell me in the comments.\nSend this to the friend who lane-hops every minute.\n\nIn 1999, Donald Redelmeier and Robert Tibshirani (University of Toronto, published in Nature) modelled congested traffic and showed driving students a video recorded from a moving car. About 70% of them said the next lane was moving faster, when it was actually slightly slower. Why: cars spread out when they go fast and bunch up when they crawl, so you zip past cars in seconds but spend much longer being overtaken. The cars you pass vanish from your mind; the cars passing you stay in view. Redelmeier's verdict: the gains of lane-changing may be an illusion, but the risks are always real.\n\nStudy: Redelmeier, D. A. & Tibshirani, R. J. (1999), 'Why cars in the next lane seem to go faster', Nature 401, 35.\n\n#psychology #traffic #driving #overthinking #shorts",
-  "tags": ["next lane illusion", "traffic psychology", "changing lanes", "Redelmeier", "perception", "driving", "overthinking", "psychology", "the overthink club", "shorts"]
+  "tags": [
+   "next lane illusion",
+   "traffic psychology",
+   "changing lanes",
+   "Redelmeier",
+   "perception",
+   "driving",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
  },
  "lines": [
   {
-   "sec": "cd", "scene": "Hook", "art": "DLHook",
-   "chunks": [["You're stuck"], ["in traffic."], ["The next lane"], ["is FLYING.", {"emph": "FLYING"}]],
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "DLHook",
+   "chunks": [
+    [
+     "You're stuck"
+    ],
+    [
+     "in traffic."
+    ],
+    [
+     "The next lane"
+    ],
+    [
+     "is FLYING.",
+     {
+      "emph": "FLYING"
+     }
+    ]
+   ],
    "text": "You're stuck in traffic. The next lane is FLYING.",
    "tone": "frustrated, tense",
-   "cam": [540, 700, 1.0, 1.08]
+   "cam": [
+    540,
+    700,
+    1.0,
+    1.08
+   ]
   },
   {
-   "sec": "cd", "scene": "Pick", "art": "DLPick",
-   "chunks": [["Pause and PICK:", {"emph": "PICK"}], ["switch,"], ["or stay?"]],
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "DLPick",
+   "chunks": [
+    [
+     "Pause and PICK:",
+     {
+      "emph": "PICK"
+     }
+    ],
+    [
+     "switch,"
+    ],
+    [
+     "or stay?"
+    ]
+   ],
    "text": "Pause and PICK: switch, or stay?",
    "tone": "playful, inviting"
   },
   {
-   "sec": "cd", "scene": "Snapback", "art": "DLSnap",
-   "chunks": [["You'd switch."], ["But it only"], ["LOOKS faster.", {"emph": "LOOKS"}]],
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "DLSnap",
+   "chunks": [
+    [
+     "You'd switch."
+    ],
+    [
+     "But it only"
+    ],
+    [
+     "LOOKS faster.",
+     {
+      "emph": "LOOKS"
+     }
+    ]
+   ],
    "text": "You'd switch. But it only LOOKS faster.",
    "tone": "knowing, firm",
-   "cam": [540, 720, 1.0, 1.2]
+   "cam": [
+    540,
+    720,
+    1.0,
+    1.2
+   ]
   },
   {
-   "sec": "cd", "scene": "Study", "art": "DLStudy",
-   "chunks": [["In 1999,"], ["students watched"], ["traffic filmed"], ["from a CAR.", {"emph": "CAR"}]],
+   "sec": "cd",
+   "scene": "Study",
+   "art": "DLStudy",
+   "chunks": [
+    [
+     "In 1999,"
+    ],
+    [
+     "students watched"
+    ],
+    [
+     "traffic filmed"
+    ],
+    [
+     "from a CAR.",
+     {
+      "emph": "CAR"
+     }
+    ]
+   ],
    "text": "In 1999, students watched traffic filmed from a CAR.",
    "say": "In nineteen ninety-nine, students watched traffic filmed from a CAR.",
    "tone": "storytelling"
   },
   {
-   "sec": "cd", "scene": "Result", "art": "DLResult",
-   "chunks": [["70 percent"], ["called the next"], ["lane faster."], ["It was SLOWER.", {"emph": "SLOWER"}]],
+   "sec": "cd",
+   "scene": "Result",
+   "art": "DLResult",
+   "chunks": [
+    [
+     "70 percent"
+    ],
+    [
+     "called the next"
+    ],
+    [
+     "lane faster."
+    ],
+    [
+     "It was SLOWER.",
+     {
+      "emph": "SLOWER"
+     }
+    ]
+   ],
    "text": "70 percent called the next lane faster. It was SLOWER.",
    "say": "Seventy percent called the next lane faster. It was SLOWER.",
    "tone": "matter-of-fact, amused"
   },
   {
-   "sec": "cd", "scene": "Why", "art": "DLWhy",
-   "chunks": [["Cars you pass"], ["vanish fast."], ["Cars passing you"], ["stay in VIEW.", {"emph": "VIEW"}]],
+   "sec": "cd",
+   "scene": "Why",
+   "art": "DLWhy",
+   "chunks": [
+    [
+     "Cars you pass"
+    ],
+    [
+     "vanish fast."
+    ],
+    [
+     "Cars passing you"
+    ],
+    [
+     "stay in VIEW.",
+     {
+      "emph": "VIEW"
+     }
+    ]
+   ],
    "text": "Cars you pass vanish fast. Cars passing you stay in VIEW.",
    "tone": "explaining, clear"
   },
   {
-   "sec": "cd", "scene": "Name", "art": "DLName",
-   "chunks": [["The next-lane"], ["illusion:"], ["the gains"], ["may be fake,"], ["the RISK", {"emph": "RISK"}], ["is real."]],
-   "text": "The next-lane illusion: the gains may be fake, the RISK is real.",
+   "sec": "cd",
+   "scene": "Name",
+   "art": "DLName",
+   "chunks": [
+    [
+     "Next-lane"
+    ],
+    [
+     "illusion:"
+    ],
+    [
+     "the gains"
+    ],
+    [
+     "may be fake,"
+    ],
+    [
+     "the RISK",
+     {
+      "emph": "RISK"
+     }
+    ],
+    [
+     "is real."
+    ]
+   ],
+   "text": "Next-lane illusion: the gains may be fake, the RISK is real.",
    "tone": "serious, gentle"
   },
   {
-   "sec": "cd", "scene": "Payoff", "art": "DLPayoff",
-   "chunks": [["Dev switches"], ["twice."], ["Nia stays put."], ["They exit"], ["TOGETHER.", {"emph": "TOGETHER"}]],
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "DLPayoff",
+   "chunks": [
+    [
+     "Dev switches"
+    ],
+    [
+     "twice."
+    ],
+    [
+     "Nia stays put."
+    ],
+    [
+     "They exit"
+    ],
+    [
+     "TOGETHER.",
+     {
+      "emph": "TOGETHER"
+     }
+    ]
+   ],
    "text": "Dev switches twice. Nia stays put. They exit TOGETHER.",
    "tone": "wry, amused"
   },
   {
-   "sec": "cd", "scene": "End", "art": "DLEnd",
-   "chunks": [["Switch or stay?"], ["Send this"], ["to the friend"], ["who lane-hops"], ["every MINUTE.", {"emph": "MINUTE"}]],
+   "sec": "cd",
+   "scene": "End",
+   "art": "DLEnd",
+   "chunks": [
+    [
+     "Switch or stay?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "who lane-hops"
+    ],
+    [
+     "every MINUTE.",
+     {
+      "emph": "MINUTE"
+     }
+    ]
+   ],
    "text": "Switch or stay? Send this to the friend who lane-hops every MINUTE.",
    "tone": "warmly, playful"
   }

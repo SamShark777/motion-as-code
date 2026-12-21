@@ -67,7 +67,7 @@ function ABTwist({ T, t, beats }) {
 }
 /* 4 — study: TONIETTO & MALKOC chip; 13 study cards deal into a grid as the counter climbs */
 function ABStudy({ T, t, beats }) {
-  const r = b(beats, 1, 0.4), st = b(beats, 2, 0.8), sc = b(beats, 3, 1.2), ft = b(beats, 4, 1.6);
+  const r = b(beats, 0, 0.05) + 0.3, st = b(beats, 1, 0.5), sc = b(beats, 2, 0.9), ft = b(beats, 3, 1.3);
   const n = Math.round(13 * EO((t - st) / 0.7));
   return (<g><RMBg kind="redDark" />
     <RMChip x={540} y={140} text="TONIETTO & MALKOC · 2016" size={42} pop={t / 0.25} />

@@ -54,7 +54,7 @@ function FESnap({ T, t, beats }) {
 }
 /* 4 — study: GIURGE & BOHNS · 2021 chip; eight study files deal in; 4,004 PEOPLE counter */
 function FEStudy({ T, t, beats }) {
-  const rs = B(beats, 1, 0.4), st = B(beats, 2, 0.8), nm = B(beats, 3, 1.2);
+  const rs = B(beats, 0, 0.05) + 0.3, st = B(beats, 1, 0.5), nm = B(beats, 2, 0.9);
   const cnt = Math.round(4004 * EO((t - nm) / 0.6));
   return (<g><XLBg kind="wood" />
     <XLPop t={t} at={0.05}><XLChip x={300} y={70} text="GIURGE & BOHNS · 2021" fill={A} col={K} size={28} /></XLPop>
