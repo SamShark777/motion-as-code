@@ -28,7 +28,8 @@
     "ep 13 (arthur-five-replay-signs, with The Critic; signs-list): day three of the same worry; 5 signs your brain is on replay; rumination drops after a 90-minute nature walk vs traffic (Bratman et al. 2015 PNAS); takes the park, the Critic goes quiet",
     "ep 14 (arthur-half-call, with Otto; pattern: test): Otto takes a phone call beside him and he can't think; halfalogue (Emberson, Lupyan, Goldstein & Spivey 2010, Cornell: hearing one side of a call hurt attention tasks, both sides didn't; the missing half can't be predicted); not the volume",
     "ep 15 cameo (lila-hot-chocolate): frozen at 7:50 AM, thaws when Lila hands him the spare hot chocolate",
-    "ep 16 (arthur-barista-chat, with The Doubt): next in the coffee queue, card ready, eyes on his phone; weak ties (Sandstrom & Dunn 2014: customers told to chat with the barista left in a better mood and felt more belonging than those told to be efficient); looks up, 'Busy morning?', leaves smiling"
+    "ep 16 (arthur-barista-chat, with The Doubt): next in the coffee queue, card ready, eyes on his phone; weak ties (Sandstrom & Dunn 2014: customers told to chat with the barista left in a better mood and felt more belonging than those told to be efficient); looks up, 'Busy morning?', leaves smiling",
+    "ep 17 (arthur-booked-fun, with Mae): books Saturday 'FUN 2-4'; calendar mindset (Tonietto & Malkoc 2016, 13 studies: scheduled leisure feels like work, enjoyed less; rough plans fix it); deletes the time, keeps 'Saturday: fun'"
    ]
   },
   "critic": {
@@ -75,7 +76,8 @@
     "ep 16 (mae-bedtime-list, with The Doubt): lights out and her brain reads tomorrow out loud; bedtime to-do list (Scullin et al. 2018: 57 young adults in a sleep lab fell asleep ~9 min faster after 5 min writing a to-do list vs a done list; more specific, faster); writes it down, The Doubt has nothing left to read",
     "ep 17 cameo (otto-humblebrag): claps for Otto's plain, honest post",
     "ep 18 (mae-secret-replay, with The Doubt + Otto cameo): secretly applied for a new job; thinks the hard part is hiding it in meetings; secrecy (Slepian, Chun & Mason 2017: 13,000+ secrets; minds wandered to secrets about twice as often as people had to hide them, and the mind-wandering, not the hiding, went with lower well-being); the real cost is the 2 AM replay",
-    "ep 19 cameo (otto-i-was-wrong): nods with a smile when Otto admits his mistake"
+    "ep 19 cameo (otto-i-was-wrong): nods with a smile when Otto admits his mistake",
+    "ep 20 (mae-looked-through, with The Doubt): a stranger on the campus path looks right through her; 'looked at as though air' (Wesselmann, Cardoso, Slater & Williams 2012); looks up at the next stranger, he nods back. Also cameo in arthur-booked-fun: 'Saturday. Sometime.'"
    ]
   },
   "otto": {
@@ -106,7 +108,8 @@
     "ep 15 (arthur-half-call): loud phone call at the next desk ('UH-HUH. NO, NO… TUESDAY?'); the desk caller",
     "ep 16 (otto-humblebrag, with Mae): posts 'So tired of being asked to give keynotes. Ugh. #blessed'; humblebragging (Sezer, Gino & Norton 2018: humblebraggers liked less and seen as less sincere than plain braggers or complainers); deletes it, posts 'Giving a keynote on Friday. Proud!'",
     "ep 17 cameo (mae-secret-replay): strolls past Mae's desk and asks 'ANY NEWS?' in the team meeting",
-    "ep 18 (otto-i-was-wrong, with The Critic + Mae): his report numbers were wrong and he must say so in the meeting; beautiful mess effect (Bruk, Scholl & Bless 2018); says 'I WAS WRONG', Mae nods"
+    "ep 18 (otto-i-was-wrong, with The Critic + Mae): his report numbers were wrong and he must say so in the meeting; beautiful mess effect (Bruk, Scholl & Bless 2018); says 'I WAS WRONG', Mae nods",
+    "ep cameo (lila-trip-countdown): the stay-at-home comparison at his desk"
    ]
   },
   "lila": {
@@ -135,7 +138,8 @@
     "ep 13 (lila-next-desk, with Mae): new work best friend is Mae from the next desk; proximity effect (Festinger, Schachter & Back 1950, MIT Westgate: next-door neighbours, stairway flats made friends upstairs); Lila moves desks, Mae walks over anyway",
     "ep 14 (otto-lunch-talker): buried under Otto's monologue at lunch; stays for dessert once he asks a follow-up",
     "ep 15 (lila-froze-pitch, with Mae + The Doubt; signs-list): froze mid-presentation and replayed it all week; '3 signs you think people judge you harder than they do' (cut to 9 lines, 84 words, 2026-12-01); harsh-judgment illusion (Savitsky, Epley & Gilovich 2001: observers judged mishaps less harshly than people expected); Mae: 'What freeze? Your pitch was good.'",
-    "ep 16 (lila-hot-chocolate, with Arthur + The Doubt): cold morning, spare hot chocolate, Arthur frozen; The Doubt whispers 'it's nothing, maybe weird'; kindness underestimated (Kumar & Epley 2023: Chicago park, givers guessed recipients' mood ~2.7, recipients reported ~3.5 on -5..+5); hands it over, Arthur thaws"
+    "ep 16 (lila-hot-chocolate, with Arthur + The Doubt): cold morning, spare hot chocolate, Arthur frozen; The Doubt whispers 'it's nothing, maybe weird'; kindness underestimated (Kumar & Epley 2023: Chicago park, givers guessed recipients' mood ~2.7, recipients reported ~3.5 on -5..+5); hands it over, Arthur thaws",
+    "ep 17 (lila-trip-countdown, with Otto): books a beach trip 42 days out; joy of anticipation (Nawijn et al. 2010: 1,530 Dutch adults, happier before the trip, mostly no happier after); the countdown is the happy part"
    ]
   },
   "doubt": {
@@ -157,7 +161,8 @@
     "ep 8 (mae-bedtime-list): reads Mae's to-do list aloud from a scroll at 11 PM; once she writes it down the scroll is blank and he dozes off",
     "ep 9 (lila-hot-chocolate): whispers 'IT'S NOTHING… WEIRD?' to Lila about a spare hot chocolate; dozes off once she hands it over",
     "ep 10 (arthur-barista-chat): whispers 'GRAB & GO, small talk is a waste of time' to Arthur in the coffee queue",
-    "ep 11 (mae-secret-replay): turns up beside Mae when she's alone; spins 'WHAT IF' rings on the heavy side of the scale"
+    "ep 11 (mae-secret-replay): turns up beside Mae when she's alone; spins 'WHAT IF' rings on the heavy side of the scale",
+    "ep 12 (mae-looked-through): whispers 'WAS IT ME?' after a stranger looks through Mae; shocked when the study says the glance-through leaves a mark"
    ]
   }
  }

@@ -1,0 +1,90 @@
+{
+ "slug": "arthur-booked-fun",
+ "no": 309,
+ "format": "retro",
+ "look": "retro",
+ "series": "Arthur",
+ "episode": 17,
+ "cast": ["arthur", "mae"],
+ "title": ["Booked", "Fun"],
+ "credit": "Tonietto & Malkoc · 2016",
+ "thumb_text": "Scheduled Fun Feels Like Work",
+ "thumb_emph": "Work",
+ "thumb_mood": "surprised",
+ "music_vibe": "playful",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Arthur books his Saturday: FUN, two to four.",
+  "lean": "pain",
+  "snapback": "But that time slot turns fun into a CHORE."
+ },
+ "relate": "barnum",
+ "question": "Booked or loose?",
+ "share": "Send this to the friend who schedules their naps.",
+ "post": {
+  "title": "Why Scheduled Fun Feels Like Work #shorts",
+  "description": "Booked or loose? Tell me in the comments.\nSend this to the friend who schedules their naps.\n\nIn 13 studies published in the Journal of Marketing Research (2016), Gabriela Tonietto and Selin Malkoc found that putting a leisure activity at a specific time made people expect to enjoy it less and actually enjoy it less than the same activity done on the spot. A scheduled frozen-yogurt trip felt more like a commitment, even a chore. The fix was simple: roughly planning it ('Saturday afternoon', no exact time) made the negative effect disappear. They call it the calendar mindset.\n\nStudy: Tonietto, G. N. & Malkoc, S. A. (2016), 'The calendar mindset: Scheduling takes the fun out and puts the work in', Journal of Marketing Research 53(6).\n\n#psychology #weekend #planning #overthinking #shorts",
+  "tags": ["calendar mindset", "scheduling leisure", "free time", "planning", "Selin Malkoc", "weekend", "overthinking", "psychology", "the overthink club", "shorts"]
+ },
+ "lines": [
+  {
+   "sec": "cd", "scene": "Hook", "art": "ABHook",
+   "chunks": [["Arthur books"], ["his Saturday:"], ["FUN,", {"emph": "FUN"}], ["two to four."]],
+   "text": "Arthur books his Saturday: FUN, two to four.",
+   "tone": "proud, earnest",
+   "cam": [540, 760, 1.0, 1.08]
+  },
+  {
+   "sec": "cd", "scene": "Predict", "art": "ABPredict",
+   "chunks": [["You do it"], ["too."], ["Planned fun"], ["is GUARANTEED", {"emph": "GUARANTEED"}], ["fun, right?"]],
+   "text": "You do it too. Planned fun is GUARANTEED fun, right?",
+   "tone": "certain, a little smug"
+  },
+  {
+   "sec": "cd", "scene": "Snapback", "art": "ABTwist",
+   "chunks": [["But that"], ["time slot"], ["turns fun"], ["into a CHORE.", {"emph": "CHORE"}]],
+   "text": "But that time slot turns fun into a CHORE.",
+   "tone": "surprised, firm",
+   "cam": [540, 760, 1.0, 1.2]
+  },
+  {
+   "sec": "cd", "scene": "Study", "art": "ABStudy",
+   "chunks": [["In 2016,"], ["researchers ran"], ["13 STUDIES", {"emph": "STUDIES"}], ["on scheduled"], ["free time."]],
+   "text": "In 2016, researchers ran 13 STUDIES on scheduled free time.",
+   "say": "In twenty sixteen, researchers ran thirteen STUDIES on scheduled free time.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd", "scene": "Result", "art": "ABResult",
+   "chunks": [["A set time"], ["made fun"], ["feel like WORK,", {"emph": "WORK"}], ["and people"], ["enjoyed it less."]],
+   "text": "A set time made fun feel like WORK, and people enjoyed it less.",
+   "tone": "matter-of-fact, amused"
+  },
+  {
+   "sec": "cd", "scene": "Name", "art": "ABName",
+   "chunks": [["They call it"], ["the CALENDAR", {"emph": "CALENDAR"}], ["mindset."]],
+   "text": "They call it the CALENDAR mindset.",
+   "tone": "gentle, explaining"
+  },
+  {
+   "sec": "cd", "scene": "Fix", "art": "ABFix",
+   "chunks": [["The fix?"], ["Plan it"], ["ROUGHLY.", {"emph": "ROUGHLY"}], ["\"Saturday afternoon\""], ["works."]],
+   "text": "The fix? Plan it ROUGHLY. \"Saturday afternoon\" works.",
+   "tone": "warm, knowing"
+  },
+  {
+   "sec": "cd", "scene": "Payoff", "art": "ABPayoff",
+   "chunks": [["Arthur deletes"], ["\"two to four.\""], ["Now it's just"], ["Saturday: FUN.", {"emph": "FUN"}]],
+   "text": "Arthur deletes \"two to four.\" Now it's just Saturday: FUN.",
+   "tone": "relieved, pleased"
+  },
+  {
+   "sec": "cd", "scene": "End", "art": "ABEnd",
+   "chunks": [["Booked or loose?"], ["Send this"], ["to the friend"], ["who schedules"], ["their NAPS.", {"emph": "NAPS"}]],
+   "text": "Booked or loose? Send this to the friend who schedules their NAPS.",
+   "tone": "warmly, playful"
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

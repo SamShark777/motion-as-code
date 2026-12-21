@@ -1,0 +1,91 @@
+{
+ "slug": "ivy-heard-my-name",
+ "no": 313,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Ivy",
+ "episode": 18,
+ "cast": ["ivy", "gus"],
+ "title": ["Heard My", "Name"],
+ "credit": "Moray · 1959; Wood & Cowan · 1995",
+ "hud": {"clock_label": "AT THE PARTY FOR", "count_label": "NAMES HEARD", "count_total": 2, "tag": "THE OVERTHINK CLUB"},
+ "thumb_text": "Why You Hear Your Name Across a Loud Room",
+ "thumb_emph": "Your Name",
+ "thumb_mood": "surprised",
+ "music_vibe": "playful",
+ "pattern": "Experiment log",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "Loud party: you're tuning out everything but one voice.",
+  "lean": "proof",
+  "snapback": "You hear it instantly. Your brain was LISTENING all along."
+ },
+ "relate": "barnum",
+ "question": "Has it happened to you?",
+ "share": "Send this to the friend who hears everything.",
+ "post": {
+  "title": "Why You Hear Your Name Across a Loud Room #shorts",
+  "description": "Has it happened to you? Tell me in the comments.\nSend this to the friend who hears everything.\n\nIn 1959, Neville Moray had people repeat aloud a message played into one ear while a second message played into the other ear, which they were told to ignore. When their own name was slipped into the ignored ear, 4 of the 12 participants (about a third) noticed it. Noelle Wood and Nelson Cowan repeated the experiment in 1995 and got almost the same result: about 35%. Psychologists call it the cocktail party effect: your brain keeps half an ear on the noise you're ignoring, and your name is one of the few things that gets through.\n\nStudies: Moray, N. (1959), Quarterly Journal of Experimental Psychology 11(1); Wood, N. & Cowan, N. (1995), 'The cocktail party phenomenon revisited', Journal of Experimental Psychology: Learning, Memory, and Cognition 21(1), 255-260.\n\n#psychology #attention #brain #overthinking #shorts",
+  "tags": ["cocktail party effect", "selective attention", "hearing your name", "Neville Moray", "Nelson Cowan", "attention", "brain", "psychology", "the overthink club", "shorts"]
+ },
+ "lines": [
+  {
+   "sec": "cd", "scene": "Hook", "art": "CPHook",
+   "chunks": [["Loud party."], ["You're tuning out"], ["EVERYTHING", {"emph": "EVERYTHING"}], ["but one voice."]],
+   "text": "Loud party. You're tuning out EVERYTHING but one voice.",
+   "tone": "tense, over the noise",
+   "hud": {"title": "MINUTE 40", "clock": 2400, "run": true, "count": 0}
+  },
+  {
+   "sec": "cd", "scene": "Name", "art": "CPName",
+   "chunks": [["Then, across"], ["the room,"], ["someone says"], ["your NAME.", {"emph": "NAME"}]],
+   "text": "Then, across the room, someone says your NAME.",
+   "tone": "surprised, quick",
+   "hud": {"title": "MINUTE 41", "clock": 2460, "count": 1, "count_beat": 3}
+  },
+  {
+   "sec": "cd", "scene": "Snapback", "art": "CPListen",
+   "chunks": [["You hear it"], ["instantly."], ["Your brain"], ["was LISTENING", {"emph": "LISTENING"}], ["all along."]],
+   "text": "You hear it instantly. Your brain was LISTENING all along.",
+   "tone": "knowing, firm",
+   "hud": {"title": "THE TWIST"}
+  },
+  {
+   "sec": "cd", "scene": "Study", "art": "CPStudy",
+   "chunks": [["In 1959,"], ["people repeated"], ["words played"], ["in one EAR.", {"emph": "EAR"}]],
+   "text": "In 1959, people repeated words played in one EAR.",
+   "say": "In nineteen fifty-nine, people repeated words played in one EAR.",
+   "tone": "storytelling",
+   "hud": {"title": "THE STUDY", "run": false}
+  },
+  {
+   "sec": "cd", "scene": "Third", "art": "CPThird",
+   "chunks": [["Their name"], ["slipped into"], ["the other ear."], ["About a THIRD", {"emph": "THIRD"}], ["noticed."]],
+   "text": "Their name slipped into the other ear. About a THIRD noticed.",
+   "tone": "matter-of-fact, amused",
+   "hud": {"title": "THE RESULT"}
+  },
+  {
+   "sec": "cd", "scene": "Effect", "art": "CPEffect",
+   "chunks": [["It's the"], ["cocktail party"], ["EFFECT.", {"emph": "EFFECT"}]],
+   "text": "It's the cocktail party EFFECT.",
+   "tone": "gentle, explaining",
+   "hud": {"title": "THE NAME"}
+  },
+  {
+   "sec": "cd", "scene": "Payoff", "art": "CPPayoff",
+   "chunks": [["Ivy says"], ["\"Gus\""], ["mid-sentence."], ["Across the room,"], ["Gus TURNS.", {"emph": "TURNS"}]],
+   "text": "Ivy says \"Gus\" mid-sentence. Across the room, Gus TURNS.",
+   "tone": "playful, amused",
+   "hud": {"title": "MINUTE 52", "clock": 3120, "run": true, "count": 2, "count_beat": 4}
+  },
+  {
+   "sec": "cd", "scene": "End", "art": "CPEnd",
+   "chunks": [["Has it happened"], ["to you?"], ["Send this"], ["to the friend"], ["who hears"], ["EVERYTHING.", {"emph": "EVERYTHING"}]],
+   "text": "Has it happened to you? Send this to the friend who hears EVERYTHING.",
+   "tone": "warmly, playful",
+   "hud": {"title": "YOUR TURN", "run": false}
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

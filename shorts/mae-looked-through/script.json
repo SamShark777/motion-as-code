@@ -1,0 +1,90 @@
+{
+ "slug": "mae-looked-through",
+ "no": 312,
+ "format": "retro",
+ "look": "retro",
+ "series": "Mae",
+ "episode": 20,
+ "cast": ["mae", "doubt"],
+ "title": ["Looked", "Through"],
+ "credit": "Wesselmann, Cardoso, Slater & Williams · 2012",
+ "thumb_text": "When a Stranger Looks Right Through You",
+ "thumb_emph": "Through You",
+ "thumb_mood": "sad",
+ "music_vibe": "warm",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Mae passes a stranger and he looks right through her.",
+  "lean": "pain",
+  "snapback": "But even that glance-through LEAVES a mark."
+ },
+ "relate": "barnum",
+ "question": "Look or scroll?",
+ "share": "Send this to the friend who never looks up.",
+ "post": {
+  "title": "Why It Stings When a Stranger Looks Right Through You #shorts",
+  "description": "Look or scroll? Tell me in the comments.\nSend this to the friend who never looks up.\n\nIn a 2012 field study on a university campus, Eric Wesselmann, Florencia Cardoso, Samantha Slater and Kipling Williams had a research assistant walk past strangers and either make eye contact, make eye contact and smile, or look in their direction without meeting their eyes (looking 'as though air'). A second researcher then asked each passer-by how disconnected they felt from others. People who got eye contact, with or without a smile, felt less disconnected than people who were looked through. Even a stranger's glance tells us we've been seen.\n\nStudy: Wesselmann, E. D., Cardoso, F. D., Slater, S. & Williams, K. D. (2012), 'To be looked at as though air: Civil attention matters', Psychological Science 23(2), 166-168.\n\n#psychology #eyecontact #connection #ostracism #shorts",
+  "tags": ["eye contact", "looked at as though air", "ostracism", "Kipling Williams", "connection", "strangers", "belonging", "psychology", "the overthink club", "shorts"]
+ },
+ "lines": [
+  {
+   "sec": "cd", "scene": "Hook", "art": "MLHook",
+   "chunks": [["Mae passes"], ["a stranger."], ["He looks right"], ["THROUGH her.", {"emph": "THROUGH"}]],
+   "text": "Mae passes a stranger. He looks right THROUGH her.",
+   "tone": "quiet, a little hurt",
+   "cam": [540, 760, 1.0, 1.08]
+  },
+  {
+   "sec": "cd", "scene": "Predict", "art": "MLPredict",
+   "chunks": [["You'd shrug"], ["it off."], ["A STRANGER", {"emph": "STRANGER"}], ["can't hurt,"], ["right?"]],
+   "text": "You'd shrug it off. A STRANGER can't hurt, right?",
+   "tone": "casual, certain"
+  },
+  {
+   "sec": "cd", "scene": "Snapback", "art": "MLTwist",
+   "chunks": [["But even"], ["that glance-through"], ["LEAVES a mark.", {"emph": "LEAVES"}]],
+   "text": "But even that glance-through LEAVES a mark.",
+   "tone": "surprised, firm",
+   "cam": [540, 760, 1.0, 1.2]
+  },
+  {
+   "sec": "cd", "scene": "Study", "art": "MLStudy",
+   "chunks": [["In 2012,"], ["a researcher walked"], ["a campus path"], ["past STRANGERS.", {"emph": "STRANGERS"}]],
+   "text": "In 2012, a researcher walked a campus path past STRANGERS.",
+   "say": "In twenty twelve, a researcher walked a campus path past STRANGERS.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd", "scene": "Conditions", "art": "MLConds",
+   "chunks": [["Eye contact,"], ["a smile,"], ["or a look"], ["like AIR.", {"emph": "AIR"}]],
+   "text": "Eye contact, a smile, or a look like AIR.",
+   "tone": "matter-of-fact, curious"
+  },
+  {
+   "sec": "cd", "scene": "Result", "art": "MLResult",
+   "chunks": [["The ones"], ["looked through"], ["felt more"], ["DISCONNECTED", {"emph": "DISCONNECTED"}], ["from people."]],
+   "text": "The ones looked through felt more DISCONNECTED from people.",
+   "tone": "gentle, serious"
+  },
+  {
+   "sec": "cd", "scene": "Name", "art": "MLName",
+   "chunks": [["A glance"], ["quietly says:"], ["I SEE you.", {"emph": "SEE"}]],
+   "text": "A glance quietly says: I SEE you.",
+   "tone": "warm, explaining"
+  },
+  {
+   "sec": "cd", "scene": "Payoff", "art": "MLPayoff",
+   "chunks": [["So Mae"], ["looks up"], ["at the next"], ["stranger. He"], ["NODS back.", {"emph": "NODS"}]],
+   "text": "So Mae looks up at the next stranger. He NODS back.",
+   "tone": "warm, pleased"
+  },
+  {
+   "sec": "cd", "scene": "End", "art": "MLEnd",
+   "chunks": [["Look or scroll?"], ["Send this"], ["to the friend"], ["who never"], ["looks UP.", {"emph": "UP"}]],
+   "text": "Look or scroll? Send this to the friend who never looks UP.",
+   "tone": "warmly, playful"
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

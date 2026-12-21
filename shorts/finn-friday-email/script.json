@@ -1,0 +1,93 @@
+{
+ "slug": "finn-friday-email",
+ "no": 311,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Finn",
+ "episode": 17,
+ "cast": ["finn", "ivy", "gus"],
+ "title": ["The Friday", "Email"],
+ "credit": "Giurge & Bohns · 2021",
+ "hud": {"clock_label": "EMAIL WAITING FOR", "count_label": "REPLIES SENT", "count_total": 1, "tag": "THE OVERTHINK CLUB"},
+ "thumb_text": "Friday Night Work Email: Reply Now?",
+ "thumb_emph": "Reply Now?",
+ "thumb_mood": "worried",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "Friday, 9 PM: a work email lands and you start typing.",
+  "lean": "pain",
+  "snapback": "You felt A. Senders expect way LESS speed than you think."
+ },
+ "relate": "barnum",
+ "question": "A or B?",
+ "share": "Send this to the friend who answers emails in bed.",
+ "post": {
+  "title": "Friday Night Work Email: Do You Have to Reply? Pause and Pick #shorts",
+  "description": "A or B? Tell me in the comments.\nSend this to the friend who answers emails in bed.\n\nIn eight pre-registered studies with 4,004 people, Laura Giurge (London Business School) and Vanessa Bohns (Cornell) found that people who receive non-urgent work emails, especially outside work hours like evenings and weekends, assume the sender expects a faster reply than the sender actually does. They call it the email urgency bias. It was linked to more stress and lower well-being for receivers, and a short note from the sender about when a reply is needed reduced it.\n\nStudy: Giurge, L. M. & Bohns, V. K. (2021), 'You don't need to answer right away! Receivers overestimate how quickly senders expect responses to non-urgent work emails', Organizational Behavior and Human Decision Processes 167, 114-128.\n\n#psychology #work #email #overthinking #shorts",
+  "tags": ["email urgency bias", "work email", "after hours", "Vanessa Bohns", "Laura Giurge", "work stress", "overthinking", "psychology", "the overthink club", "shorts"]
+ },
+ "lines": [
+  {
+   "sec": "cd", "scene": "Hook", "art": "FEHook",
+   "chunks": [["Friday, 9 PM."], ["A work email"], ["lands. You start"], ["TYPING.", {"emph": "TYPING"}]],
+   "text": "Friday, 9 PM. A work email lands. You start TYPING.",
+   "say": "Friday, nine PM. A work email lands. You start TYPING.",
+   "tone": "tense, quick",
+   "hud": {"title": "MINUTE 0", "clock": 0, "run": true, "count": 0}
+  },
+  {
+   "sec": "cd", "scene": "Pick", "art": "FEPick",
+   "chunks": [["Pause and PICK.", {"emph": "PICK"}], ["A: they want"], ["a reply tonight."], ["B: Monday's fine."]],
+   "text": "Pause and PICK. A: they want a reply tonight. B: Monday's fine.",
+   "tone": "playful, inviting",
+   "hud": {"title": "PAUSE AND PICK", "run": false}
+  },
+  {
+   "sec": "cd", "scene": "Snapback", "art": "FESnap",
+   "chunks": [["You felt A."], ["Senders expect"], ["way LESS", {"emph": "LESS"}], ["speed than"], ["you think."]],
+   "text": "You felt A. Senders expect way LESS speed than you think.",
+   "tone": "knowing, firm",
+   "hud": {"title": "THE TWIST", "run": true}
+  },
+  {
+   "sec": "cd", "scene": "Study", "art": "FEStudy",
+   "chunks": [["In 2021,"], ["researchers ran"], ["eight STUDIES", {"emph": "STUDIES"}], ["with 4,004"], ["people."]],
+   "text": "In 2021, researchers ran eight STUDIES with 4,004 people.",
+   "say": "In twenty twenty-one, researchers ran eight STUDIES with four thousand and four people.",
+   "tone": "storytelling",
+   "hud": {"title": "THE STUDY", "run": false}
+  },
+  {
+   "sec": "cd", "scene": "Result", "art": "FEResult",
+   "chunks": [["Receivers guessed"], ["senders wanted"], ["it faster"], ["than they DID.", {"emph": "DID"}]],
+   "text": "Receivers guessed senders wanted it faster than they DID.",
+   "tone": "matter-of-fact, amused",
+   "hud": {"title": "THE RESULT"}
+  },
+  {
+   "sec": "cd", "scene": "Name", "art": "FEName",
+   "chunks": [["It's the"], ["email urgency"], ["BIAS.", {"emph": "BIAS"}], ["It shows up"], ["as stress."]],
+   "text": "It's the email urgency BIAS. It shows up as stress.",
+   "tone": "gentle, explaining",
+   "hud": {"title": "THE NAME"}
+  },
+  {
+   "sec": "cd", "scene": "Payoff", "art": "FEPayoff",
+   "chunks": [["Monday, 9 AM."], ["You reply."], ["Ivy says:"], ["\"Perfect, THANKS!\"", {"emph": "THANKS"}]],
+   "text": "Monday, 9 AM. You reply. Ivy says: \"Perfect, THANKS!\"",
+   "say": "Monday, nine AM. You reply. Ivy says: Perfect, THANKS!",
+   "tone": "relieved, warm",
+   "hud": {"title": "HOUR 60", "clock": 216000, "run": true, "count": 1, "count_beat": 1}
+  },
+  {
+   "sec": "cd", "scene": "End", "art": "FEEnd",
+   "chunks": [["A or B?"], ["Send this"], ["to the friend"], ["who answers emails"], ["in BED.", {"emph": "BED"}]],
+   "text": "A or B? Send this to the friend who answers emails in BED.",
+   "tone": "warmly, playful",
+   "hud": {"title": "YOUR TURN", "run": false}
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

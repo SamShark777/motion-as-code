@@ -1,0 +1,90 @@
+{
+ "slug": "lila-trip-countdown",
+ "no": 310,
+ "format": "retro",
+ "look": "retro",
+ "series": "Lila",
+ "episode": 17,
+ "cast": ["lila", "otto"],
+ "title": ["The Trip", "Countdown"],
+ "credit": "Nawijn, Marchand, Veenhoven & Vingerhoets · 2010",
+ "thumb_text": "The Happiest Part of a Trip Is Before It",
+ "thumb_emph": "Before It",
+ "thumb_mood": "happy",
+ "music_vibe": "warm",
+ "pattern": "Character story",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Lila books a beach trip six weeks away.",
+  "lean": "proof",
+  "snapback": "But your joy peaks BEFORE you even pack."
+ },
+ "relate": "barnum",
+ "question": "Trip or countdown?",
+ "share": "Send this to the friend counting down right now.",
+ "post": {
+  "title": "The Happiest Part of a Vacation Is Before You Go #shorts",
+  "description": "Trip or countdown? Tell me in the comments.\nSend this to the friend counting down right now.\n\nIn 2010, Jeroen Nawijn, Miquelle Marchand, Ruut Veenhoven and Ad Vingerhoets followed 1,530 Dutch adults (974 of them took a holiday trip). Before the trip, vacationers reported more happiness than people who stayed home, probably because they were looking forward to it. After the trip, most were no happier than the non-vacationers. Only a 'very relaxed' trip gave a boost, and it faded within weeks (back to the pre-trip level by eight weeks). As the authors put it, for most the enjoyment starts weeks, even months before the holiday begins.\n\nStudy: Nawijn, J., Marchand, M. A., Veenhoven, R. & Vingerhoets, A. J. (2010), 'Vacationers happier, but most not happier after a holiday', Applied Research in Quality of Life 5(1), 35-47.\n\n#psychology #vacation #happiness #travel #shorts",
+  "tags": ["anticipation", "vacation happiness", "holiday", "Jeroen Nawijn", "looking forward", "travel", "happiness", "psychology", "the overthink club", "shorts"]
+ },
+ "lines": [
+  {
+   "sec": "cd", "scene": "Hook", "art": "LTHook",
+   "chunks": [["Lila books"], ["a beach trip."], ["It's six"], ["WEEKS away.", {"emph": "WEEKS"}]],
+   "text": "Lila books a beach trip. It's six WEEKS away.",
+   "tone": "excited, bright",
+   "cam": [540, 760, 1.0, 1.08]
+  },
+  {
+   "sec": "cd", "scene": "Predict", "art": "LTPredict",
+   "chunks": [["You'd think"], ["the TRIP", {"emph": "TRIP"}], ["is the"], ["happy part."]],
+   "text": "You'd think the TRIP is the happy part.",
+   "tone": "certain, dreamy"
+  },
+  {
+   "sec": "cd", "scene": "Snapback", "art": "LTTwist",
+   "chunks": [["But your joy"], ["peaks BEFORE", {"emph": "BEFORE"}], ["you even pack."]],
+   "text": "But your joy peaks BEFORE you even pack.",
+   "tone": "surprised, firm",
+   "cam": [540, 760, 1.0, 1.2]
+  },
+  {
+   "sec": "cd", "scene": "Study", "art": "LTStudy",
+   "chunks": [["In 2010,"], ["researchers tracked"], ["1,530 Dutch"], ["ADULTS.", {"emph": "ADULTS"}]],
+   "text": "In 2010, researchers tracked 1,530 Dutch ADULTS.",
+   "say": "In twenty ten, researchers tracked fifteen hundred and thirty Dutch ADULTS.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd", "scene": "Result", "art": "LTResult",
+   "chunks": [["Vacationers were"], ["happier before"], ["their trip"], ["than people"], ["staying HOME.", {"emph": "HOME"}]],
+   "text": "Vacationers were happier before their trip than people staying HOME.",
+   "tone": "matter-of-fact, warm"
+  },
+  {
+   "sec": "cd", "scene": "After", "art": "LTAfter",
+   "chunks": [["After the trip?"], ["Most were"], ["no happier"], ["at ALL.", {"emph": "ALL"}]],
+   "text": "After the trip? Most were no happier at ALL.",
+   "tone": "amused, deadpan"
+  },
+  {
+   "sec": "cd", "scene": "Name", "art": "LTName",
+   "chunks": [["It's the joy"], ["of ANTICIPATION.", {"emph": "ANTICIPATION"}]],
+   "text": "It's the joy of ANTICIPATION.",
+   "tone": "gentle, explaining"
+  },
+  {
+   "sec": "cd", "scene": "Payoff", "art": "LTPayoff",
+   "chunks": [["So Lila's countdown"], ["isn't waiting."], ["It's the"], ["HAPPY part.", {"emph": "HAPPY"}]],
+   "text": "So Lila's countdown isn't waiting. It's the HAPPY part.",
+   "tone": "warm, knowing"
+  },
+  {
+   "sec": "cd", "scene": "End", "art": "LTEnd",
+   "chunks": [["Trip or countdown?"], ["Send this"], ["to the friend"], ["counting down"], ["right NOW.", {"emph": "NOW"}]],
+   "text": "Trip or countdown? Send this to the friend counting down right NOW.",
+   "tone": "warmly, playful"
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}
