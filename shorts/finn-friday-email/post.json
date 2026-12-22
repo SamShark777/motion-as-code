@@ -1,0 +1,17 @@
+{
+ "no": 311,
+ "slug": "finn-friday-email",
+ "date": "2026-12-23",
+ "slot": "09:00",
+ "due": "2026-12-23T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-23/finn-friday-email.mp4",
+ "buffer": {
+  "youtube": "6b2af171a30292cd83252adc",
+  "instagram": "6b2af172c966e5f43ce4ab38",
+  "tiktok": "6b2af17226d3a0dbe541638b"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 31.6
+}

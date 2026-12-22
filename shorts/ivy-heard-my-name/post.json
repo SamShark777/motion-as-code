@@ -1,0 +1,18 @@
+{
+ "no": 313,
+ "slug": "ivy-heard-my-name",
+ "date": "2026-12-23",
+ "slot": "19:00",
+ "due": "2026-12-24T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-23/ivy-heard-my-name.mp4",
+ "buffer": {
+  "instagram": "6b2af17ae4cc67a486c16d5d",
+  "tiktok": "6b2af17ba30292cd83252da6"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Brian",
+ "duration": 32.3
+}
