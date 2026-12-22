@@ -1,0 +1,37 @@
+{
+ "slug": "door-swap-cinema",
+ "no": 314,
+ "format": "prebuilt",
+ "look": "cinematic-cel",
+ "cover": false,
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "bm_george"
+ },
+ "pattern": "cinematic-story",
+ "question": "Would you have spotted the swap?",
+ "music": "Goblin Tinker Soldier Spy",
+ "note": "Cinematic story No. 9. Simons & Levin (1998), 'Failure to detect changes to people during a real-world interaction', Psychonomic Bulletin & Review 5(4):644-649, Experiment 1 (Cornell University campus). An experimenter holding a campus map asked pedestrians for directions; 10-15 s in, two men carried a door between them, blocking the view for about 1 s, and the experimenter was swapped for a second one who produced an identical copy of the map. The two experimenters wore different clothing, differed in height by ~5 cm and had clearly different voices. Only 7 of the 15 pedestrians reported noticing the change. (Noticers were all students the experimenters' age; Exp. 2 with construction-worker disguises: 4 of 12 students noticed - not used in the video.) Sources checked: the paper PDF (gwern.net mirror) and APA Monitor on Psychology, Oct 2006 'Right before our eyes'. Real researchers are not drawn; all characters are an original cast. Spoken words: 78. Length 28.7 s.",
+ "lines": [
+  "Imagine giving a stranger directions, and mid-sentence, he turns into someone else.",
+  "Cornell, 1998. A man with a campus map asks you the way.",
+  "As you point, two men carry a door between you.",
+  "For one second, you can't see him.",
+  "Behind it, he swaps with a different man: new clothes, new height, new voice.",
+  "The new man holds the same map and keeps talking.",
+  "Only seven of fifteen people noticed the switch.",
+  "Would you have? Comment below."
+ ],
+ "post": {
+  "title": "He Turned Into a Different Man Mid-Sentence #shorts",
+  "description": "Would you have spotted the swap? Comment below.\n\n1998: on the Cornell campus, a man with a map asked strangers for directions. Mid-conversation, two men carried a door between them - and behind it, he was swapped for a different man with different clothes, a different height and a different voice, holding the same map. Only 7 of 15 people noticed they were now talking to someone else. That's change blindness.\n\nSource: Simons & Levin, 1998 (\"Failure to detect changes to people during a real-world interaction\").\nMusic: \"Goblin Tinker Soldier Spy\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #changeblindness #doorstudy #attention #shorts",
+  "tags": [
+   "door study",
+   "change blindness",
+   "Simons and Levin",
+   "psychology",
+   "attention",
+   "perception experiment"
+  ]
+ }
+}
