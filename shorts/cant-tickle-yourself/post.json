@@ -1,0 +1,18 @@
+{
+ "no": 315,
+ "slug": "cant-tickle-yourself",
+ "date": "2026-12-22",
+ "slot": "09:00",
+ "due": "2026-12-22T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-22/cant-tickle-yourself.mp4",
+ "buffer": {
+  "instagram": "6b2a80caeaf370008997bd39",
+  "tiktok": "6b2a80cacbde3cf6868ce10b"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 36.2
+}
