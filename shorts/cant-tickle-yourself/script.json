@@ -1,0 +1,47 @@
+{
+ "slug": "cant-tickle-yourself",
+ "no": 315,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Where are you most ticklish?",
+ "music": "Hand Trolley",
+ "lines": [
+  "You try to tickle yourself, and you're sure you'll crack up.",
+  "You won't.",
+  "Your brain saw it coming.",
+  "Before your fingers move, your cerebellum predicts exactly how the touch will feel.",
+  "That prediction dampens the tickle before it lands.",
+  "In 1998, Sarah-Jayne Blakemore's scans showed the brain's touch areas going quiet.",
+  "Then a robot delayed people's own touch by two hundred milliseconds, and it tickled more.",
+  "So a tickle only works when your brain can't predict it.",
+  "Where are you most ticklish?"
+ ],
+ "hook": {
+  "context": "You try to tickle yourself, and you're sure you'll crack up.",
+  "lean": "curiosity",
+  "snapback": "You won't. Your brain saw it coming."
+ },
+ "note": "Toon3D explainer No. 6 (two cartoon hands in blue sleeves: one resting palm up, one wiggling its fingers on the palm; a brain on a brass stand sliced along the camera plane with a hatched cut face, folds, corpus callosum, cerebellum that lights up, an orange motor strip and a touch strip that glows red or goes pale blue; bead streams: a blue 'copy' from the motor strip to the cerebellum, a blue prediction from the cerebellum to the touch strip, orange touch signals rising from the brainstem; a scanner ring sweeping the brain for 1998; a two-link robot arm with a foam tip tickling the palm, driven from a joystick; 2D TICKLE gauge, stopwatch and 0 -> 200 MS count-up, bursts, red X, HA HA pops). Facts: Blakemore S.-J., Wolpert D.M. & Frith C.D. (1998), 'Central cancellation of self-produced tickle sensation', Nature Neuroscience 1(7):635-640 (PDF via web.math.princeton.edu, read 2026-12-22): six right-handed volunteers in fMRI; 'self-produced tactile stimuli cause less activation of somatosensory cortex'; less activity for self-produced touch in bilateral secondary somatosensory cortex and anterior cingulate; the right anterior cerebellum was selectively deactivated by self-produced movement that caused touch, and the authors propose the cerebellum 'is involved in predicting the specific sensory consequences of movements', a prediction used to cancel the sensory response (forward model / efference copy, 'corollary discharge'). Robot study: Blakemore, Frith & Wolpert (1999), 'Spatio-temporal prediction modulates the perception of self-produced stimuli', Journal of Cognitive Neuroscience 11(5):551-559: participants moved a robot that stroked their own palm with soft foam via a second robot; with delays of 0, 100, 200 and 300 ms, 'We found a progressive increase in the \"tickly\" rating as the delay was increased between 0 and 200 ms' (as reported in Blakemore, Wolpert & Frith 1998 and NeuroImage 1999, 10:448-459). 'Dampens' (not 'eliminates') matches attenuation. 'Sarah-Jayne Blakemore's scans' = the 1998 fMRI study she led. Not claimed: anything about why some people are more ticklish, or medical claims. Spoken words: 82. Music: Hand Trolley.",
+ "post": {
+  "title": "Why You Can't Tickle Yourself #shorts",
+  "description": "Where are you most ticklish? Comment below.\n\nTry to tickle yourself and almost nothing happens. Before your fingers even move, your brain sends a copy of the movement command to the cerebellum, which predicts exactly what the touch will feel like, and that prediction dampens the sensation. In 1998, Sarah-Jayne Blakemore, Daniel Wolpert and Chris Frith scanned people's brains and found that touch you make yourself activates the brain's touch areas (somatosensory cortex) less than the same touch from outside. In a follow-up, people moved a robot that stroked their own palm: adding a delay of up to 200 milliseconds between their movement and the touch made it feel steadily more ticklish, because the prediction no longer matched.\n\nSource: Blakemore, Wolpert & Frith, 1998 (\"Central cancellation of self-produced tickle sensation\", Nature Neuroscience); Blakemore, Frith & Wolpert, 1999 (Journal of Cognitive Neuroscience).\nMusic: \"Hand Trolley\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #neuroscience #tickle #cerebellum #shorts",
+  "tags": [
+   "tickle",
+   "why can't you tickle yourself",
+   "cerebellum",
+   "Sarah-Jayne Blakemore",
+   "predictive brain",
+   "sensory attenuation",
+   "psychology",
+   "brain",
+   "neuroscience"
+  ]
+ }
+}
