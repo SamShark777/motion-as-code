@@ -28,7 +28,8 @@
     "ep 13 (finn-call-dont-text, with Gus): a year of silence with Gus, the text drafted four times, a call feels too awkward; Kumar & Epley 2021 (~200 people reconnecting with an old friend: 2 in 3 preferred email, but callers felt a stronger bond and no more awkward); hits call, Gus: 'Dude! Finally!'",
     "ep 15 cameo (ivy-near-bucket): 'that friend' who does everything instantly",
     "ep 16 (finn-got-a-minute, with Gus cameo): boss texts 'Got a minute tomorrow?' at 9:47 PM; four worst cases; uncertainty vs bad news (de Berker et al. 2016); asks 'good or bad?' - good, new project",
-    "ep 17 (finn-friday-email, test, with Ivy + Gus): Friday 9 PM work email, starts typing; email urgency bias (Giurge & Bohns 2021, 8 studies, 4,004 people); replies Monday, Ivy: 'Perfect, thanks!'"
+    "ep 17 (finn-friday-email, test, with Ivy + Gus): Friday 9 PM work email, starts typing; email urgency bias (Giurge & Bohns 2021, 8 studies, 4,004 people); replies Monday, Ivy: 'Perfect, thanks!'",
+    "ep 18 (finn-earworm-gum, with Ivy): a holiday song looping since breakfast, gets louder when he fights it; chewing gum vs earworms (Beaman, Powell & Rapley 2015: 98 volunteers, gum cut 'hearing' the song by a third); also cameo in gus-bank-app: the friend with 99+ unread emails"
    ]
   },
   "ivy": {
@@ -59,7 +60,8 @@
     "ep 14 cameo (gus-phantom-buzz): the reply Gus was waiting on ('GYM AT 7?')",
     "ep 15 (ivy-near-bucket, with Finn cameo; pattern: test): carry one bucket down an alley, 'A near you or B near the end?'; pre-crastination (Rosenbaum, Gong & Potts 2014: students overwhelmingly took the near bucket and carried it farther); your brain hates an open task",
     "ep 16 cameo (gus-lost-wallet): texts Gus that someone handed his wallet in; 'that friend' who expects the worst",
-    "ep 18 (ivy-heard-my-name, with Gus): tuning out a loud party, hears her name across the room; cocktail party effect (Moray 1959: 4 of 12 noticed their name; Wood & Cowan 1995 ~35%); says 'Gus' mid-sentence and Gus turns. Also the email sender in finn-friday-email"
+    "ep 18 (ivy-heard-my-name, with Gus): tuning out a loud party, hears her name across the room; cocktail party effect (Moray 1959: 4 of 12 noticed their name; Wood & Cowan 1995 ~35%); says 'Gus' mid-sentence and Gus turns. Also the email sender in finn-friday-email",
+    "ep 19 (ivy-holiday-photos, with Gus): 40 photos of the holiday lights in ten minutes; photo-taking impairment effect (Henkel 2014: photographed museum objects remembered worse, zooming in on a detail helped); takes one photo and just looks. Also cameo in finn-earworm-gum: catches the stuck song"
    ]
   },
   "gus": {
@@ -88,7 +90,8 @@
     "ep 14 (gus-phantom-buzz, with Ivy cameo): waiting on Ivy's reply, his pocket 'buzzes' twice with nothing there; phantom vibrations (Drouin, Kaiser & Miller 2012: 89% of 290 undergrads had felt them); the real buzz is Ivy: 'gym at 7?'",
     "ep 16 cameo (finn-got-a-minute): 'that friend' who reads into every text",
     "ep 17 (gus-lost-wallet, with Ivy; pattern: test): wallet gone with cash in it; 'A gone or B comes back'; civic honesty (Cohn et al. 2019); Ivy texts that someone handed it in",
-    "ep cameo (ivy-heard-my-name): turns round when Ivy says his name; 'the friend who hears everything'. Also cameo in finn-friday-email: answers emails in bed"
+    "ep cameo (ivy-heard-my-name): turns round when Ivy says his name; 'the friend who hears everything'. Also cameo in finn-friday-email: answers emails in bed",
+    "ep 17 (gus-bank-app, with Finn): rough money week, won't open his bank app, flips the phone face down; ostrich effect (Sicherman, Loewenstein, Seppi & Utkus 2015: logins fell 9.5% after a market drop, 1.1M investors); opening it took 5 seconds, the dread took 5 days. Also cameo in ivy-holiday-photos: the friend with 10,000 photos"
    ]
   }
  }

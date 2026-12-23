@@ -1,0 +1,297 @@
+{
+ "slug": "rosa-gym-membership",
+ "no": 317,
+ "format": "tedmg",
+ "look": "tedmg",
+ "series": "Rosa",
+ "episode": 12,
+ "cast": [
+  "rosa",
+  "dev"
+ ],
+ "title": [
+  "The Gym",
+  "Membership"
+ ],
+ "credit": "DellaVigna & Malmendier · 2006",
+ "thumb_text": "Your Gym Pass Costs $17 a Visit",
+ "thumb_emph": "$17",
+ "thumb_mood": "shocked",
+ "music_vibe": "playful",
+ "pattern": "test",
+ "thumb_scene": 4,
+ "hook": {
+  "context": "You join a gym in January: $70 a month.",
+  "lean": "proof",
+  "snapback": "Monthly feels cheaper. It usually ISN'T."
+ },
+ "relate": "barnum",
+ "question": "Monthly or per visit?",
+ "share": "Send this to the friend with a gym card they never use.",
+ "post": {
+  "title": "Your Gym Membership Costs $17 a Visit. Pause and Pick #shorts",
+  "description": "Monthly or per visit? Tell me in the comments.\nSend this to the friend with a gym card they never use.\n\nIn 2006, economists Stefano DellaVigna and Ulrike Malmendier studied 7,752 members of three US health clubs. People who chose a flat fee of over $70 a month went on average 4.3 times a month, paying more than $17 per visit, when a 10-visit pass cost $10 a visit. Eighty percent of the monthly members would have been better off paying per visit, and on average they waited over two months after their last visit before cancelling. The authors' explanation: we overestimate our future self-control (and attendance) when we sign up.\n\nStudy: DellaVigna, S. & Malmendier, U. (2006), 'Paying Not to Go to the Gym', American Economic Review 96(3), 694-719.\n\n#psychology #newyearsresolution #gym #overthinking #shorts",
+  "tags": [
+   "paying not to go to the gym",
+   "gym membership",
+   "new year resolution",
+   "self-control",
+   "DellaVigna",
+   "behavioral economics",
+   "overconfidence",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "RGHook",
+   "chunks": [
+    [
+     "You join"
+    ],
+    [
+     "a gym"
+    ],
+    [
+     "in January:"
+    ],
+    [
+     "70 dollars"
+    ],
+    [
+     "a MONTH.",
+     {
+      "emph": "MONTH"
+     }
+    ]
+   ],
+   "text": "You join a gym in January: 70 dollars a MONTH.",
+   "say": "You join a gym in January: seventy dollars a MONTH.",
+   "tone": "upbeat, determined",
+   "cam": [
+    540,
+    760,
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Pick",
+   "art": "RGPick",
+   "chunks": [
+    [
+     "Pause and PICK:",
+     {
+      "emph": "PICK"
+     }
+    ],
+    [
+     "monthly,"
+    ],
+    [
+     "or ten dollars"
+    ],
+    [
+     "a visit?"
+    ]
+   ],
+   "text": "Pause and PICK: monthly, or ten dollars a visit?",
+   "tone": "playful, inviting"
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "RGSnap",
+   "chunks": [
+    [
+     "Monthly feels"
+    ],
+    [
+     "cheaper."
+    ],
+    [
+     "It usually"
+    ],
+    [
+     "ISN'T.",
+     {
+      "emph": "ISN'T"
+     }
+    ]
+   ],
+   "text": "Monthly feels cheaper. It usually ISN'T.",
+   "tone": "knowing, firm",
+   "cam": [
+    540,
+    700,
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "RGStudy",
+   "chunks": [
+    [
+     "In 2006,"
+    ],
+    [
+     "economists tracked"
+    ],
+    [
+     "gym MEMBERS.",
+     {
+      "emph": "MEMBERS"
+     }
+    ]
+   ],
+   "text": "In 2006, economists tracked gym MEMBERS.",
+   "say": "In two thousand six, economists tracked gym MEMBERS.",
+   "tone": "storytelling"
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "RGResult",
+   "chunks": [
+    [
+     "They went"
+    ],
+    [
+     "four times"
+    ],
+    [
+     "a month:"
+    ],
+    [
+     "17 DOLLARS",
+     {
+      "emph": "DOLLARS"
+     }
+    ],
+    [
+     "a visit."
+    ]
+   ],
+   "text": "They went four times a month: 17 DOLLARS a visit.",
+   "say": "They went four times a month: seventeen DOLLARS a visit.",
+   "tone": "matter-of-fact, amused"
+  },
+  {
+   "sec": "cd",
+   "scene": "Eighty",
+   "art": "RGEighty",
+   "chunks": [
+    [
+     "80 percent"
+    ],
+    [
+     "would've saved"
+    ],
+    [
+     "paying per"
+    ],
+    [
+     "VISIT.",
+     {
+      "emph": "VISIT"
+     }
+    ]
+   ],
+   "text": "80 percent would've saved paying per VISIT.",
+   "say": "Eighty percent would've saved paying per VISIT.",
+   "tone": "surprised, clear"
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "RGName",
+   "chunks": [
+    [
+     "We sign up"
+    ],
+    [
+     "for who"
+    ],
+    [
+     "we'll be:"
+    ],
+    [
+     "overestimating"
+    ],
+    [
+     "SELF-CONTROL.",
+     {
+      "emph": "SELF-CONTROL"
+     }
+    ]
+   ],
+   "text": "We sign up for who we'll be: overestimating SELF-CONTROL.",
+   "tone": "warm, explaining"
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "RGPayoff",
+   "chunks": [
+    [
+     "You weren't"
+    ],
+    [
+     "paying for"
+    ],
+    [
+     "the gym."
+    ],
+    [
+     "You paid"
+    ],
+    [
+     "for FUTURE you.",
+     {
+      "emph": "FUTURE"
+     }
+    ]
+   ],
+   "text": "You weren't paying for the gym. You paid for FUTURE you.",
+   "tone": "wry, gentle"
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "RGEnd",
+   "chunks": [
+    [
+     "Monthly"
+    ],
+    [
+     "or per visit?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "with an unused"
+    ],
+    [
+     "gym CARD.",
+     {
+      "emph": "CARD"
+     }
+    ]
+   ],
+   "text": "Monthly or per visit? Send this to the friend with an unused gym CARD.",
+   "tone": "warmly, playful"
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

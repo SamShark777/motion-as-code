@@ -1,0 +1,304 @@
+{
+ "slug": "gus-bank-app",
+ "no": 318,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Gus",
+ "episode": 17,
+ "cast": [
+  "gus",
+  "finn"
+ ],
+ "title": [
+  "The Bank",
+  "App"
+ ],
+ "credit": "Sicherman, Loewenstein, Seppi & Utkus · 2015",
+ "hud": {
+  "clock_label": "APP UNOPENED FOR",
+  "count_label": "DAYS AVOIDED",
+  "count_total": 5,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "Why You Won't Open Your Bank App",
+ "thumb_emph": "Bank App",
+ "thumb_mood": "worried",
+ "music_vibe": "playful",
+ "pattern": "Experiment log",
+ "thumb_scene": 1,
+ "hook": {
+  "context": "Rough money week: you haven't opened your bank app.",
+  "lean": "pain",
+  "snapback": "Not lazy. Your brain does what a million investors DO."
+ },
+ "relate": "barnum",
+ "question": "What are you not opening?",
+ "share": "Send this to the friend with 99 unread emails.",
+ "post": {
+  "title": "Why You Won't Open Your Bank App (Ostrich Effect) #shorts",
+  "description": "What are you not opening right now? Tell me in the comments.\nSend this to the friend with 99 unread emails.\n\nIn a study released in 2015, Nachum Sicherman, George Loewenstein, Duane Seppi and Stephen Utkus analysed over 852 million day-to-day logins and trades from 1.1 million investors over two years. After a drop in the previous day's stock market, account logins fell by 9.5 percent; people paid more attention after good days than after bad ones. Psychologists call it the ostrich effect: avoiding information when it might be bad news, even when looking would help.\n\nStudy: Sicherman, N., Loewenstein, G., Seppi, D. J. & Utkus, S. P. (2016), 'Financial Attention', Review of Financial Studies 29(4), 863-897 (Carnegie Mellon release, Dec 2015).\n\n#psychology #ostricheffect #money #overthinking #shorts",
+  "tags": [
+   "ostrich effect",
+   "avoiding bad news",
+   "money anxiety",
+   "bank app",
+   "Loewenstein",
+   "financial attention",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "GBHook",
+   "chunks": [
+    [
+     "Rough week"
+    ],
+    [
+     "with money."
+    ],
+    [
+     "You haven't opened"
+    ],
+    [
+     "your bank APP.",
+     {
+      "emph": "APP"
+     }
+    ]
+   ],
+   "text": "Rough week with money. You haven't opened your bank APP.",
+   "tone": "uneasy, quiet",
+   "hud": {
+    "title": "DAY 1",
+    "clock": 10800,
+    "run": true,
+    "count": 1
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Buzz",
+   "art": "GBBuzz",
+   "chunks": [
+    [
+     "It buzzes."
+    ],
+    [
+     "You flip"
+    ],
+    [
+     "the phone"
+    ],
+    [
+     "FACE down.",
+     {
+      "emph": "FACE"
+     }
+    ]
+   ],
+   "text": "It buzzes. You flip the phone FACE down.",
+   "tone": "tense, quick",
+   "hud": {
+    "title": "DAY 2",
+    "clock": 100800,
+    "count": 2
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "GBSnap",
+   "chunks": [
+    [
+     "Not lazy."
+    ],
+    [
+     "Your brain"
+    ],
+    [
+     "does what"
+    ],
+    [
+     "a million investors"
+    ],
+    [
+     "DO.",
+     {
+      "emph": "DO"
+     }
+    ]
+   ],
+   "text": "Not lazy. Your brain does what a million investors DO.",
+   "tone": "knowing, firm",
+   "hud": {
+    "title": "THE TWIST",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "GBStudy",
+   "chunks": [
+    [
+     "Researchers tracked"
+    ],
+    [
+     "1.1 million investors'"
+    ],
+    [
+     "logins for"
+    ],
+    [
+     "two YEARS.",
+     {
+      "emph": "YEARS"
+     }
+    ]
+   ],
+   "text": "Researchers tracked 1.1 million investors' logins for two YEARS.",
+   "say": "Researchers tracked one point one million investors' logins for two YEARS.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Result",
+   "art": "GBResult",
+   "chunks": [
+    [
+     "After a"
+    ],
+    [
+     "market drop,"
+    ],
+    [
+     "logins fell"
+    ],
+    [
+     "nearly 10 PERCENT.",
+     {
+      "emph": "PERCENT"
+     }
+    ]
+   ],
+   "text": "After a market drop, logins fell nearly 10 PERCENT.",
+   "say": "After a market drop, logins fell nearly ten PERCENT.",
+   "tone": "matter-of-fact, amused",
+   "hud": {
+    "title": "THE RESULT"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "GBName",
+   "chunks": [
+    [
+     "The ostrich"
+    ],
+    [
+     "EFFECT:",
+     {
+      "emph": "EFFECT"
+     }
+    ],
+    [
+     "head in"
+    ],
+    [
+     "the sand"
+    ],
+    [
+     "when news"
+    ],
+    [
+     "might hurt."
+    ]
+   ],
+   "text": "The ostrich EFFECT: head in the sand when news might hurt.",
+   "tone": "gentle, explaining",
+   "hud": {
+    "title": "THE NAME"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "GBPayoff",
+   "chunks": [
+    [
+     "Gus finally"
+    ],
+    [
+     "opens it."
+    ],
+    [
+     "Five seconds."
+    ],
+    [
+     "The dread took"
+    ],
+    [
+     "FIVE days.",
+     {
+      "emph": "FIVE"
+     }
+    ]
+   ],
+   "text": "Gus finally opens it. Five seconds. The dread took FIVE days.",
+   "tone": "wry, relieved",
+   "hud": {
+    "title": "DAY 5",
+    "clock": 349200,
+    "run": true,
+    "count": 5,
+    "count_beat": 4
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "GBEnd",
+   "chunks": [
+    [
+     "What are you"
+    ],
+    [
+     "not opening?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "with 99 unread"
+    ],
+    [
+     "EMAILS.",
+     {
+      "emph": "EMAILS"
+     }
+    ]
+   ],
+   "text": "What are you not opening? Send this to the friend with 99 unread EMAILS.",
+   "say": "What are you not opening? Send this to the friend with ninety-nine unread EMAILS.",
+   "tone": "warmly, playful",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}

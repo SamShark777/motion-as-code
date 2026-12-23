@@ -1,0 +1,325 @@
+{
+ "slug": "ivy-holiday-photos",
+ "no": 322,
+ "format": "xplog",
+ "look": "xplog",
+ "series": "Ivy",
+ "episode": 19,
+ "cast": [
+  "ivy",
+  "gus"
+ ],
+ "title": [
+  "The Photo",
+  "Habit"
+ ],
+ "credit": "Henkel · 2014",
+ "hud": {
+  "clock_label": "AT THE LIGHTS FOR",
+  "count_label": "PHOTOS",
+  "count_total": 60,
+  "tag": "THE OVERTHINK CLUB"
+ },
+ "thumb_text": "Your Photos Might Be Erasing the Memory",
+ "thumb_emph": "Erasing",
+ "thumb_mood": "surprised",
+ "music_vibe": "warm",
+ "pattern": "Experiment log",
+ "thumb_scene": 0,
+ "hook": {
+  "context": "Holiday lights: you've taken 40 photos in ten minutes.",
+  "lean": "proof",
+  "snapback": "Twist: the photo might remember it. Not YOU."
+ },
+ "relate": "barnum",
+ "question": "Photo first or look first?",
+ "share": "Send this to the friend with 10,000 photos.",
+ "post": {
+  "title": "Taking Photos Can Make You Remember Less #shorts",
+  "description": "Photo first or look first? Tell me in the comments.\nSend this to the friend with 10,000 photos.\n\nPsychologist Linda Henkel (Fairfield University) took students on a guided tour of an art museum and asked them to photograph some objects and just observe others. The next day they were less accurate at recognising the objects they had photographed and remembered fewer of their visual details: the 'photo-taking impairment effect'. In a second study, zooming in on a specific part of an object seemed to protect memory for it. Henkel's suggestion: relying on the camera to remember can mean we don't fully process what we're seeing.\n\nStudy: Henkel, L. A. (2014), 'Point-and-shoot memories: The influence of taking photos on memory for a museum tour', Psychological Science 25(2), 396-402.\n\n#psychology #memory #photos #overthinking #shorts",
+  "tags": [
+   "photo-taking impairment effect",
+   "photos and memory",
+   "holiday photos",
+   "Linda Henkel",
+   "memory",
+   "phone habits",
+   "overthinking",
+   "psychology",
+   "the overthink club",
+   "shorts"
+  ]
+ },
+ "lines": [
+  {
+   "sec": "cd",
+   "scene": "Hook",
+   "art": "PHHook",
+   "chunks": [
+    [
+     "Holiday lights."
+    ],
+    [
+     "You've taken"
+    ],
+    [
+     "40 photos"
+    ],
+    [
+     "in ten MINUTES.",
+     {
+      "emph": "MINUTES"
+     }
+    ]
+   ],
+   "text": "Holiday lights. You've taken 40 photos in ten MINUTES.",
+   "say": "Holiday lights. You've taken forty photos in ten MINUTES.",
+   "tone": "bright, a little frantic",
+   "hud": {
+    "title": "MINUTE 10",
+    "clock": 600,
+    "run": true,
+    "count": 40
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Save",
+   "art": "PHSave",
+   "chunks": [
+    [
+     "Saving"
+    ],
+    [
+     "every moment,"
+    ],
+    [
+     "so you'll"
+    ],
+    [
+     "REMEMBER it.",
+     {
+      "emph": "REMEMBER"
+     }
+    ]
+   ],
+   "text": "Saving every moment, so you'll REMEMBER it.",
+   "tone": "earnest",
+   "hud": {
+    "title": "MINUTE 12",
+    "clock": 720,
+    "count": 52
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Snapback",
+   "art": "PHSnap",
+   "chunks": [
+    [
+     "Twist:"
+    ],
+    [
+     "the photo"
+    ],
+    [
+     "might remember it."
+    ],
+    [
+     "Not YOU.",
+     {
+      "emph": "YOU"
+     }
+    ]
+   ],
+   "text": "Twist: the photo might remember it. Not YOU.",
+   "tone": "knowing, firm",
+   "hud": {
+    "title": "THE TWIST",
+    "run": false
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Study",
+   "art": "PHStudy",
+   "chunks": [
+    [
+     "In a"
+    ],
+    [
+     "2014 study,"
+    ],
+    [
+     "students toured"
+    ],
+    [
+     "an art MUSEUM.",
+     {
+      "emph": "MUSEUM"
+     }
+    ]
+   ],
+   "text": "In a 2014 study, students toured an art MUSEUM.",
+   "say": "In a twenty fourteen study, students toured an art MUSEUM.",
+   "tone": "storytelling",
+   "hud": {
+    "title": "THE STUDY"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Worse",
+   "art": "PHWorse",
+   "chunks": [
+    [
+     "The objects"
+    ],
+    [
+     "they photographed,"
+    ],
+    [
+     "they remembered"
+    ],
+    [
+     "WORSE next day.",
+     {
+      "emph": "WORSE"
+     }
+    ]
+   ],
+   "text": "The objects they photographed, they remembered WORSE next day.",
+   "tone": "matter-of-fact, surprised",
+   "hud": {
+    "title": "NEXT DAY"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Name",
+   "art": "PHName",
+   "chunks": [
+    [
+     "The photo-taking"
+    ],
+    [
+     "impairment"
+    ],
+    [
+     "EFFECT:",
+     {
+      "emph": "EFFECT"
+     }
+    ],
+    [
+     "your phone keeps"
+    ],
+    [
+     "the memory."
+    ]
+   ],
+   "text": "The photo-taking impairment EFFECT: your phone keeps the memory.",
+   "tone": "gentle, explaining",
+   "hud": {
+    "title": "THE NAME"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Zoom",
+   "art": "PHZoom",
+   "chunks": [
+    [
+     "Oddly,"
+    ],
+    [
+     "zooming in"
+    ],
+    [
+     "on one detail"
+    ],
+    [
+     "HELPED.",
+     {
+      "emph": "HELPED"
+     }
+    ]
+   ],
+   "text": "Oddly, zooming in on one detail HELPED.",
+   "tone": "curious, light",
+   "hud": {
+    "title": "THE CATCH"
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "Payoff",
+   "art": "PHPayoff",
+   "chunks": [
+    [
+     "Ivy takes"
+    ],
+    [
+     "one photo."
+    ],
+    [
+     "Then the phone"
+    ],
+    [
+     "goes away."
+    ],
+    [
+     "She just LOOKS.",
+     {
+      "emph": "LOOKS"
+     }
+    ]
+   ],
+   "text": "Ivy takes one photo. Then the phone goes away. She just LOOKS.",
+   "tone": "warm, calm",
+   "hud": {
+    "title": "MINUTE 20",
+    "clock": 1200,
+    "run": true,
+    "count": 53,
+    "count_beat": 1
+   }
+  },
+  {
+   "sec": "cd",
+   "scene": "End",
+   "art": "PHEnd",
+   "chunks": [
+    [
+     "Photo first"
+    ],
+    [
+     "or look first?"
+    ],
+    [
+     "Send this"
+    ],
+    [
+     "to the friend"
+    ],
+    [
+     "with 10,000"
+    ],
+    [
+     "PHOTOS.",
+     {
+      "emph": "PHOTOS"
+     }
+    ]
+   ],
+   "text": "Photo first or look first? Send this to the friend with 10,000 PHOTOS.",
+   "say": "Photo first or look first? Send this to the friend with ten thousand PHOTOS.",
+   "tone": "warmly, playful",
+   "hud": {
+    "title": "YOUR TURN",
+    "run": false
+   }
+  }
+ ],
+ "handle": "@aroundthestrangeai"
+}
