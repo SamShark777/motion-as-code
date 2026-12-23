@@ -1,0 +1,48 @@
+{
+ "slug": "stopped-clock-glance",
+ "no": 316,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Has a clock ever frozen on you?",
+ "music": "Look Busy",
+ "lines": [
+  "You glance at a clock, and the first second drags on forever.",
+  "Broken clock?",
+  "No, your brain edited time.",
+  "When your eye jumps, the view blurs, so your brain mutes your vision.",
+  "Then it fills the gap with the clock you landed on, backdated.",
+  "In 2001, Kielan Yarrow's team tested thirty people.",
+  "Their first second felt about one hundred twenty milliseconds too long.",
+  "So every glance, you see a moment your brain stretched backward.",
+  "Has a clock ever frozen on you?"
+ ],
+ "hook": {
+  "context": "You glance at a clock, and the first second drags on forever.",
+  "lean": "pain",
+  "snapback": "Broken clock? No, your brain edited time."
+ },
+ "note": "Toon3D explainer No. 7 (a cutaway wall clock whose face and hands lift off to show brass gears turning normally; an eyeball on a brass stand sliced along the camera plane with a hatched cut face, red retina ring that goes grey-blue when 'muted', jelly, lens, iris, cornea bulge and a yellow optic nerve; a potted cactus the eye looks at first; a 'what you see' film strip of 7 cards on a steel rail: cactus, cactus, blur, blur then dark 'muted' cards that flip into clock cards to show the backdating; 30 instanced volunteers popping in; bead stream from the optic nerve to the strip; 2D speed lines, stopwatch, 0->30 and +0->120 MS count-ups, brackets, rings, arrows). Facts: Yarrow K., Haggard P., Heal R., Brown P. & Rothwell J.C. (2001), 'Illusory perceptions of space and time preserve cross-saccadic perceptual continuity', Nature 414:302-305 (author PDF via openaccess.city.ac.uk, read 2026-12-23): subjects made a saccade to a counter that the eye movement started; the first digit's duration was varied 400-1600 ms and compared with the following 1 s digits; Experiment 1 had '30 subjects'; the first digit was judged equal to 1 s when it had actually lasted only 880 ms (22 deg saccade) or 811 ms (55 deg saccade), i.e. overestimated by ~120 ms and ~189 ms; controls without a saccade were ~1 s; the extra illusion for the bigger saccade (69 ms) matched the extra saccade time (67 ms); explanation: 'the brain extends the percept of the saccadic target backwards in time to just before the onset of the saccade', filling the gap left by saccadic suppression; abstract: 'For a short period, the clock appears to have stopped (chronostasis).' 'Mutes your vision' = saccadic suppression (reduced visual sensitivity during the eye jump). 'About 120 ms' is the 22-degree condition; bigger jumps gave more. Not claimed: anything medical. Spoken words: 81. Music: Look Busy.",
+ "post": {
+  "title": "Why a Clock Freezes When You Look at It #shorts",
+  "description": "Has a clock ever frozen on you? Comment below.\n\nGlance at a clock and the second hand often seems stuck for a moment. That's the stopped clock illusion (chronostasis). When your eye jumps (a saccade), the view would be a blur, so your brain turns visual sensitivity down during the jump. Then it fills that gap with the thing you landed on, dated back to just before your eye started moving. In 2001, Kielan Yarrow, Patrick Haggard and colleagues tested 30 people who moved their eyes to a counter: the first number felt like it lasted a full second when it had only been on screen for about 880 milliseconds, so the first second felt roughly 120 ms too long. Bigger eye jumps stretched it more, by almost exactly the extra time the eye spent moving.\n\nSource: Yarrow, Haggard, Heal, Brown & Rothwell, 2001 (\"Illusory perceptions of space and time preserve cross-saccadic perceptual continuity\", Nature).\nMusic: \"Look Busy\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #illusion #neuroscience #perception #shorts",
+  "tags": [
+   "stopped clock illusion",
+   "chronostasis",
+   "saccade",
+   "saccadic suppression",
+   "Kielan Yarrow",
+   "time perception",
+   "psychology",
+   "brain",
+   "illusion",
+   "neuroscience"
+  ]
+ }
+}
