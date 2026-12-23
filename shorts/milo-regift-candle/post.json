@@ -1,0 +1,17 @@
+{
+ "no": 319,
+ "slug": "milo-regift-candle",
+ "date": "2026-12-24",
+ "slot": "09:00",
+ "due": "2026-12-24T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-24/milo-regift-candle.mp4",
+ "buffer": {
+  "youtube": "6b2c4481a67e7d5caa525347",
+  "instagram": "6b2c44843503cc1080cdde71",
+  "tiktok": "6b2c44872880381f1917c5d0"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 28.1
+}

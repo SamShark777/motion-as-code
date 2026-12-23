@@ -1,0 +1,18 @@
+{
+ "no": 317,
+ "slug": "rosa-gym-membership",
+ "date": "2026-12-24",
+ "slot": "19:00",
+ "due": "2026-12-25T03:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-24/rosa-gym-membership.mp4",
+ "buffer": {
+  "instagram": "6b2c44983bd26f9f13fef8f7",
+  "tiktok": "6b2c449aee91708c6ed5af10"
+ },
+ "errors": {
+  "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "engine": "elevenlabs",
+ "voice_name": "ElevenLabs Jessica",
+ "duration": 41.7
+}
