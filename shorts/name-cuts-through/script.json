@@ -1,0 +1,49 @@
+{
+ "slug": "name-cuts-through",
+ "no": 323,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Has your name ever cut through a crowd?",
+ "music": "Club Seamus",
+ "lines": [
+  "You're deep in one chat at a loud party; the rest is noise, right?",
+  "Then someone across the room says your name.",
+  "You hear it instantly; your brain never stopped listening.",
+  "Every voice hits your cochlea, sorted by pitch.",
+  "A filter turns the other chats down, not off.",
+  "Your name is on a priority list, so it slips through.",
+  "In nineteen fifty-nine, Neville Moray found a third of people caught their name in a voice they were ignoring.",
+  "You're never tuned out.",
+  "Has your name ever cut through a crowd?"
+ ],
+ "hook": {
+  "context": "You're deep in one chat at a loud party; the rest is noise, right?",
+  "lean": "curiosity",
+  "snapback": "You hear it instantly; your brain never stopped listening."
+ },
+ "length_s": 35.2,
+ "note": "Toon3D explainer No. 8 (party table with chattering lathe cups and a pumping speaker; voice blobs fly across the room into a cutaway head on a stand; inside: ear funnel, cochlea snail spiral with high/low pitch spots, nerve road, an orange attention-filter grille, auditory cortex; ignored voices shrink and grey after the filter, the golden 'your name' gem passes full size and lights the cortex; priority-list card, VOLUME gauge, 0->33% count-up with a 1-in-3 people row). Facts: Colin Cherry (1953) named the 'cocktail party problem'. Neville Moray (1959), 'Attention in dichotic listening: Affective cues and the influence of instructions', Quarterly Journal of Experimental Psychology 11(1):56-60, doi 10.1080/17470215908416289: participants shadowed one ear; about 33% reported hearing their own name in the rejected ear. Conway, Cowan & Bunting (2001), Psychonomic Bulletin & Review 8(2):331-335 (read 2026-12-24 at memory.psych.missouri.edu): 'Moray found that only 33% of subjects reported hearing their own name when it is inserted into the irrelevant message' and 'Wood and Cowan (1995) replicated Moray's experiment and found 34.6%'; also 65% of low- vs 20% of high-working-memory-span people noticed (not used). 'Turns down, not off' is Anne Treisman's attenuation model (1960s) of selective attention, with personally important words (own name) having lower thresholds ('priority list' = simplification). 'Sorted by pitch' = cochlear tonotopy (high frequencies at the base, low at the apex). The video's 'a third of people' and '33%' follow Moray as reported by Conway et al. 2001; tutor2u's summary gives a different condition-level count (20/39 vs 4/36 messages), not used. Spoken words: 90. Length 35.2 s. Music: Club Seamus.",
+ "post": {
+  "title": "Why You Hear Your Name Across a Loud Room #shorts",
+  "description": "Has your name ever cut through a crowd? Comment below.\n\nYou're deep in one conversation at a loud party, the rest of the room is just noise, and then someone across the room says your name and you hear it instantly. That's the cocktail party effect. Every voice reaches your ear and your cochlea sorts the sound by pitch. Your attention then turns the conversations you're ignoring down, not fully off, and a few words that matter to you, like your own name, get through anyway. In 1959, Neville Moray had people repeat a message played into one ear while ignoring a second message in the other ear. About one in three noticed when their own name came up in the ignored ear (Wood & Cowan repeated the test in 1995 and got 34.6%). You're never completely tuned out.\n\nSource: Neville Moray, 1959 (\"Attention in dichotic listening: Affective cues and the influence of instructions\", Quarterly Journal of Experimental Psychology); replication: Wood & Cowan, 1995.\nMusic: \"Club Seamus\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #attention #neuroscience #cocktailpartyeffect #shorts",
+  "tags": [
+   "cocktail party effect",
+   "selective attention",
+   "hearing your name",
+   "Neville Moray",
+   "dichotic listening",
+   "cochlea",
+   "attention",
+   "psychology",
+   "brain",
+   "neuroscience"
+  ]
+ }
+}
