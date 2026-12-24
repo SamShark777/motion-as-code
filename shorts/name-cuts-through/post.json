@@ -1,0 +1,17 @@
+{
+ "no": 323,
+ "slug": "name-cuts-through",
+ "date": "2026-12-24",
+ "slot": "09:00",
+ "due": "2026-12-24T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-24/name-cuts-through.mp4",
+ "buffer": {
+  "youtube": "6b2d238ccf4001168b7ed40c",
+  "instagram": "6b2d238ccf4001168b7ed40d",
+  "tiktok": "6b2d238db187c1e57cc56899"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 35.2
+}
