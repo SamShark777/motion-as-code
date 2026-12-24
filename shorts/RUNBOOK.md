@@ -1,3 +1,8 @@
+> **2026-12-24 PISTOL BARREL ONLY (Shivam). Overrides every older style, slot and rotation rule below.** "We are only gonna make the pistol barrel style explainer videos."
+> 1. The only Shorts made for The Overthink Club are **toon3d ("pistol barrel") explainers**, by the "Toon3D explainer Short" scheduled task.
+> 2. tedmg, retro, xplog and the cinematic story are stopped. The "Shorts script writer" and "Cinematic Short" tasks are paused. Do not write, build or schedule other styles unless Shivam asks.
+> 3. Queued posts and unbuilt scripts in other styles were set to Vetoed (Nos. 286, 317-322). Their files are kept.
+
 > **2026-12-13 BRAND STYLE + LINEUP CUT (Shivam).** "Save this style and use it more prominently … look at our stats, remove what has been consistently performing poor permanently, keep what's working."
 > 1. **Toon3D explainer (`toon3d`) is the brand style** — shorts/styles/STYLES.md section + tools/toon3d/README.md. It gets the **09:00 slot every day** via the "Toon3D explainer Short" scheduled task (format `prebuilt`, look `toon3d`, voice Kokoro Heart).
 > 2. **Removed permanently:** the daily news Short (news-psych / news-collage — last on every platform since Nov 17: YouTube median 26, Instagram 118 views at 15% retention, 5 of 7 not even reaching YouTube in the Dec 6 week). shorts/news/config.json `enabled: false`; its scheduled task is off. Ted type 2 and German Expressionism are `retired` in styles.json (pick_style.py skips retired styles). Never re-enable any of them.
