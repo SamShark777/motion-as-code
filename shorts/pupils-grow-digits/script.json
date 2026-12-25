@@ -1,0 +1,49 @@
+{
+ "slug": "pupils-grow-digits",
+ "no": 324,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Did you know your eyes did this?",
+ "music": "Too Cool",
+ "lines": [
+  "Someone reads you a phone number to remember, and your eyes stay exactly the same, right?",
+  "Look closer.",
+  "Your pupils grow with every digit you hold.",
+  "Each number makes your brainstem pull the iris open, so the black center gets wider.",
+  "By seven digits, it's half a millimeter bigger.",
+  "Say the numbers back, and it shrinks with each one, back to normal.",
+  "Kahneman and Beatty measured this in nineteen sixty-six.",
+  "Your pupil is a live meter of how hard you're thinking.",
+  "Did you know your eyes did this?"
+ ],
+ "hook": {
+  "context": "Someone reads you a phone number to remember, and your eyes stay exactly the same, right?",
+  "lean": "pain",
+  "snapback": "Look closer. Your pupils grow with every digit you hold."
+ },
+ "length_s": 35.6,
+ "note": "Toon3D explainer No. 9 (a phone on a stand rings with 841-6293; a big cutaway eyeball model in an egg-cup stand; digit blocks drop into a hanging brass 'memory' tray one by one and the pupil widens with each; cutaway: front half lifts off to show sclera, retina, lens and the iris flaps with a red iris muscle, a pink brainstem behind the eye fires yellow pulses along an orange signal wire to the iris and the flaps pull back; caliper on the pupil counts +0.0 -> +0.5 MM at seven digits; blocks fly out as the digits are said back and the pupil shrinks to normal; 1966 card with a PUPIL SIZE curve stepping up 7 times and down 7 times; EFFORT gauge as a live meter). Facts: Kahneman D. & Beatty J. (1966), 'Pupil diameter and load on memory', Science 154:1583-1585: strings of 3 to 7 digits; per Beatty (NASA NTRS 19820005793, 'Pupillometric measurement of operator workload'): 'Pupil diameter increases systematically as each digit is heard, reaching a maximum dilation in the interval before report', the peak 'is a monotonic function of the number of items heard (3 to 7 digits)', 'During report, the pupil constricts with each digit spoken, reaching baseline diameter at the completion of the task', and 'The dilation for 7 digits is approximately 0.5 mm'. Goldinger & Papesh (2012), Current Directions in Psychological Science 21(2):90-95 (PMC5662122) shows the 1966 curve and says pupils dilate with greater mental load and constrict during recall; task-evoked dilation tracks brainstem arousal systems (Beatty: reticular activating system of the brainstem; Goldinger & Papesh: locus coeruleus-norepinephrine system), via sympathetic excitation (iris dilator) / parasympathetic inhibition. 'Brainstem pulls the iris open' is the simplified version; the pupil size on screen is drawn bigger than life. Spoken words: 88. Length 35.6 s. Music: Too Cool.",
+ "post": {
+  "title": "Your Pupils Grow When You Think Hard #shorts",
+  "description": "Did you know your eyes did this? Comment below.\n\nSomeone reads you a phone number to remember and your face looks calm, but your pupils are quietly getting wider with every digit you hold. In 1966, Daniel Kahneman and Jackson Beatty measured people's pupils while they listened to strings of 3 to 7 digits and then repeated them. The pupil widened with each digit heard, peaked just before they started answering, and shrank with each digit they said back, ending at its normal size. With seven digits it was about half a millimeter wider. Brainstem arousal systems drive it, so your pupil works like a live meter of mental effort.\n\nSource: Daniel Kahneman & Jackson Beatty, 1966 (\"Pupil diameter and load on memory\", Science).\nMusic: \"Too Cool\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #memory #neuroscience #eyes #shorts",
+  "tags": [
+   "pupil dilation",
+   "cognitive load",
+   "mental effort",
+   "Kahneman",
+   "Kahneman and Beatty",
+   "working memory",
+   "pupillometry",
+   "psychology",
+   "brain",
+   "neuroscience"
+  ]
+ }
+}
