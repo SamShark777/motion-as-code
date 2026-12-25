@@ -1,0 +1,17 @@
+{
+ "no": 324,
+ "slug": "pupils-grow-digits",
+ "date": "2026-12-25",
+ "slot": "09:00",
+ "due": "2026-12-25T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-25/pupils-grow-digits.mp4",
+ "buffer": {
+  "youtube": "6b2e774b20526577bb5d7261",
+  "instagram": "6b2e774b20526577bb5d72ba",
+  "tiktok": "6b2e774c6a8dfd2bf7cb6ee5"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 35.6
+}
