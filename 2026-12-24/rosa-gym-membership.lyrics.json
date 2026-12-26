@@ -1,0 +1,486 @@
+{
+ "lines": [
+  {
+   "text": "You join a gym in January: 70 dollars a MONTH.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 4.11,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.15,
+     "end": 0.434
+    },
+    {
+     "w": "join",
+     "start": 0.452,
+     "end": 0.755
+    },
+    {
+     "w": "a",
+     "start": 0.774,
+     "end": 1.022
+    },
+    {
+     "w": "gym",
+     "start": 1.038,
+     "end": 1.322
+    },
+    {
+     "w": "in",
+     "start": 1.34,
+     "end": 1.606
+    },
+    {
+     "w": "January:",
+     "start": 1.623,
+     "end": 2.439
+    },
+    {
+     "w": "70",
+     "start": 2.637,
+     "end": 2.866
+    },
+    {
+     "w": "dollars",
+     "start": 2.881,
+     "end": 3.468
+    },
+    {
+     "w": "a",
+     "start": 3.505,
+     "end": 3.753
+    },
+    {
+     "w": "MONTH.",
+     "start": 3.769,
+     "end": 4.09
+    }
+   ]
+  },
+  {
+   "text": "Pause and PICK: monthly, or ten dollars a visit?",
+   "sec": "cd",
+   "start": 4.43,
+   "end": 8.12,
+   "words": [
+    {
+     "w": "Pause",
+     "start": 4.43,
+     "end": 4.73
+    },
+    {
+     "w": "and",
+     "start": 4.75,
+     "end": 5.016
+    },
+    {
+     "w": "PICK:",
+     "start": 5.033,
+     "end": 5.316
+    },
+    {
+     "w": "monthly,",
+     "start": 5.471,
+     "end": 6.021
+    },
+    {
+     "w": "or",
+     "start": 6.193,
+     "end": 6.442
+    },
+    {
+     "w": "ten",
+     "start": 6.458,
+     "end": 6.724
+    },
+    {
+     "w": "dollars",
+     "start": 6.741,
+     "end": 7.29
+    },
+    {
+     "w": "a",
+     "start": 7.325,
+     "end": 7.557
+    },
+    {
+     "w": "visit?",
+     "start": 7.572,
+     "end": 8.087
+    }
+   ]
+  },
+  {
+   "text": "Monthly feels cheaper. It usually ISN'T.",
+   "sec": "cd",
+   "start": 8.44,
+   "end": 11.97,
+   "words": [
+    {
+     "w": "Monthly",
+     "start": 8.44,
+     "end": 9.085
+    },
+    {
+     "w": "feels",
+     "start": 9.127,
+     "end": 9.48
+    },
+    {
+     "w": "cheaper.",
+     "start": 9.502,
+     "end": 10.148
+    },
+    {
+     "w": "It",
+     "start": 10.35,
+     "end": 10.642
+    },
+    {
+     "w": "usually",
+     "start": 10.661,
+     "end": 11.559
+    },
+    {
+     "w": "ISN'T.",
+     "start": 11.616,
+     "end": 11.949
+    }
+   ]
+  },
+  {
+   "text": "In 2006, economists tracked gym MEMBERS.",
+   "sec": "cd",
+   "start": 12.29,
+   "end": 17.56,
+   "words": [
+    {
+     "w": "In",
+     "start": 12.29,
+     "end": 12.703
+    },
+    {
+     "w": "2006,",
+     "start": 12.729,
+     "end": 13.085
+    },
+    {
+     "w": "economists",
+     "start": 13.335,
+     "end": 15.043
+    },
+    {
+     "w": "tracked",
+     "start": 15.152,
+     "end": 16.063
+    },
+    {
+     "w": "gym",
+     "start": 16.121,
+     "end": 16.563
+    },
+    {
+     "w": "MEMBERS.",
+     "start": 16.591,
+     "end": 17.502
+    }
+   ]
+  },
+  {
+   "text": "They went four times a month: 17 DOLLARS a visit.",
+   "sec": "cd",
+   "start": 17.88,
+   "end": 23.15,
+   "words": [
+    {
+     "w": "They",
+     "start": 17.88,
+     "end": 18.277
+    },
+    {
+     "w": "went",
+     "start": 18.302,
+     "end": 18.699
+    },
+    {
+     "w": "four",
+     "start": 18.724,
+     "end": 19.121
+    },
+    {
+     "w": "times",
+     "start": 19.146,
+     "end": 19.868
+    },
+    {
+     "w": "a",
+     "start": 19.914,
+     "end": 20.238
+    },
+    {
+     "w": "month:",
+     "start": 20.259,
+     "end": 20.68
+    },
+    {
+     "w": "17",
+     "start": 20.899,
+     "end": 21.199
+    },
+    {
+     "w": "DOLLARS",
+     "start": 21.219,
+     "end": 21.988
+    },
+    {
+     "w": "a",
+     "start": 22.037,
+     "end": 22.362
+    },
+    {
+     "w": "visit.",
+     "start": 22.383,
+     "end": 23.104
+    }
+   ]
+  },
+  {
+   "text": "80 percent would've saved paying per VISIT.",
+   "sec": "cd",
+   "start": 23.47,
+   "end": 27.1,
+   "words": [
+    {
+     "w": "80",
+     "start": 23.47,
+     "end": 23.74
+    },
+    {
+     "w": "percent",
+     "start": 23.757,
+     "end": 24.448
+    },
+    {
+     "w": "would've",
+     "start": 24.492,
+     "end": 24.913
+    },
+    {
+     "w": "saved",
+     "start": 24.94,
+     "end": 25.588
+    },
+    {
+     "w": "paying",
+     "start": 25.63,
+     "end": 26.029
+    },
+    {
+     "w": "per",
+     "start": 26.055,
+     "end": 26.389
+    },
+    {
+     "w": "VISIT.",
+     "start": 26.411,
+     "end": 27.059
+    }
+   ]
+  },
+  {
+   "text": "We sign up for who we'll be: overestimating SELF-CONTROL.",
+   "sec": "cd",
+   "start": 27.42,
+   "end": 31.84,
+   "words": [
+    {
+     "w": "We",
+     "start": 27.42,
+     "end": 27.659
+    },
+    {
+     "w": "sign",
+     "start": 27.674,
+     "end": 27.945
+    },
+    {
+     "w": "up",
+     "start": 27.963,
+     "end": 28.201
+    },
+    {
+     "w": "for",
+     "start": 28.216,
+     "end": 28.472
+    },
+    {
+     "w": "who",
+     "start": 28.488,
+     "end": 28.743
+    },
+    {
+     "w": "we'll",
+     "start": 28.759,
+     "end": 29.031
+    },
+    {
+     "w": "be:",
+     "start": 29.048,
+     "end": 29.287
+    },
+    {
+     "w": "overestimating",
+     "start": 29.433,
+     "end": 30.898
+    },
+    {
+     "w": "SELF-CONTROL.",
+     "start": 30.991,
+     "end": 31.789
+    }
+   ]
+  },
+  {
+   "text": "You weren't paying for the gym. You paid for FUTURE you.",
+   "sec": "cd",
+   "start": 32.16,
+   "end": 35.59,
+   "words": [
+    {
+     "w": "You",
+     "start": 32.16,
+     "end": 32.395
+    },
+    {
+     "w": "weren't",
+     "start": 32.41,
+     "end": 32.879
+    },
+    {
+     "w": "paying",
+     "start": 32.909,
+     "end": 33.189
+    },
+    {
+     "w": "for",
+     "start": 33.207,
+     "end": 33.441
+    },
+    {
+     "w": "the",
+     "start": 33.456,
+     "end": 33.691
+    },
+    {
+     "w": "gym.",
+     "start": 33.706,
+     "end": 33.941
+    },
+    {
+     "w": "You",
+     "start": 34.076,
+     "end": 34.311
+    },
+    {
+     "w": "paid",
+     "start": 34.326,
+     "end": 34.576
+    },
+    {
+     "w": "for",
+     "start": 34.592,
+     "end": 34.826
+    },
+    {
+     "w": "FUTURE",
+     "start": 34.841,
+     "end": 35.31
+    },
+    {
+     "w": "you.",
+     "start": 35.34,
+     "end": 35.575
+    }
+   ]
+  },
+  {
+   "text": "Monthly or per visit? Send this to the friend with an unused gym CARD.",
+   "sec": "cd",
+   "start": 35.91,
+   "end": 40.72,
+   "words": [
+    {
+     "w": "Monthly",
+     "start": 35.91,
+     "end": 36.413
+    },
+    {
+     "w": "or",
+     "start": 36.445,
+     "end": 36.673
+    },
+    {
+     "w": "per",
+     "start": 36.688,
+     "end": 36.932
+    },
+    {
+     "w": "visit?",
+     "start": 36.947,
+     "end": 37.419
+    },
+    {
+     "w": "Send",
+     "start": 37.575,
+     "end": 37.834
+    },
+    {
+     "w": "this",
+     "start": 37.851,
+     "end": 38.11
+    },
+    {
+     "w": "to",
+     "start": 38.127,
+     "end": 38.355
+    },
+    {
+     "w": "the",
+     "start": 38.369,
+     "end": 38.613
+    },
+    {
+     "w": "friend",
+     "start": 38.629,
+     "end": 38.92
+    },
+    {
+     "w": "with",
+     "start": 38.938,
+     "end": 39.198
+    },
+    {
+     "w": "an",
+     "start": 39.214,
+     "end": 39.442
+    },
+    {
+     "w": "unused",
+     "start": 39.457,
+     "end": 40.141
+    },
+    {
+     "w": "gym",
+     "start": 40.185,
+     "end": 40.428
+    },
+    {
+     "w": "CARD.",
+     "start": 40.444,
+     "end": 40.703
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,468 @@
+{
+ "lines": [
+  {
+   "text": "One holiday song. It's been looping in your head since BREAKFAST.",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 4.32,
+   "words": [
+    {
+     "w": "One",
+     "start": 0.15,
+     "end": 0.573
+    },
+    {
+     "w": "holiday",
+     "start": 0.6,
+     "end": 1.272
+    },
+    {
+     "w": "song.",
+     "start": 1.315,
+     "end": 1.564
+    },
+    {
+     "w": "It's",
+     "start": 1.701,
+     "end": 1.935
+    },
+    {
+     "w": "been",
+     "start": 1.95,
+     "end": 2.199
+    },
+    {
+     "w": "looping",
+     "start": 2.215,
+     "end": 2.698
+    },
+    {
+     "w": "in",
+     "start": 2.729,
+     "end": 2.948
+    },
+    {
+     "w": "your",
+     "start": 2.962,
+     "end": 3.211
+    },
+    {
+     "w": "head",
+     "start": 3.227,
+     "end": 3.477
+    },
+    {
+     "w": "since",
+     "start": 3.492,
+     "end": 3.757
+    },
+    {
+     "w": "BREAKFAST.",
+     "start": 3.774,
+     "end": 4.287
+    }
+   ]
+  },
+  {
+   "text": "You try not to think of it. It plays LOUDER.",
+   "sec": "cd",
+   "start": 4.64,
+   "end": 7.44,
+   "words": [
+    {
+     "w": "You",
+     "start": 4.64,
+     "end": 4.869
+    },
+    {
+     "w": "try",
+     "start": 4.884,
+     "end": 5.113
+    },
+    {
+     "w": "not",
+     "start": 5.128,
+     "end": 5.357
+    },
+    {
+     "w": "to",
+     "start": 5.371,
+     "end": 5.586
+    },
+    {
+     "w": "think",
+     "start": 5.6,
+     "end": 5.858
+    },
+    {
+     "w": "of",
+     "start": 5.875,
+     "end": 6.089
+    },
+    {
+     "w": "it.",
+     "start": 6.103,
+     "end": 6.317
+    },
+    {
+     "w": "It",
+     "start": 6.449,
+     "end": 6.663
+    },
+    {
+     "w": "plays",
+     "start": 6.677,
+     "end": 6.936
+    },
+    {
+     "w": "LOUDER.",
+     "start": 6.952,
+     "end": 7.411
+    }
+   ]
+  },
+  {
+   "text": "Fighting it won't work. Your JAW might.",
+   "sec": "cd",
+   "start": 7.76,
+   "end": 10.37,
+   "words": [
+    {
+     "w": "Fighting",
+     "start": 7.76,
+     "end": 8.349
+    },
+    {
+     "w": "it",
+     "start": 8.386,
+     "end": 8.645
+    },
+    {
+     "w": "won't",
+     "start": 8.662,
+     "end": 8.956
+    },
+    {
+     "w": "work.",
+     "start": 8.975,
+     "end": 9.269
+    },
+    {
+     "w": "Your",
+     "start": 9.43,
+     "end": 9.725
+    },
+    {
+     "w": "JAW",
+     "start": 9.744,
+     "end": 10.02
+    },
+    {
+     "w": "might.",
+     "start": 10.038,
+     "end": 10.35
+    }
+   ]
+  },
+  {
+   "text": "In 2015, 98 people heard two catchy pop SONGS.",
+   "sec": "cd",
+   "start": 10.69,
+   "end": 15.91,
+   "words": [
+    {
+     "w": "In",
+     "start": 10.69,
+     "end": 11.097
+    },
+    {
+     "w": "2015,",
+     "start": 11.122,
+     "end": 11.473
+    },
+    {
+     "w": "98",
+     "start": 11.719,
+     "end": 12.07
+    },
+    {
+     "w": "people",
+     "start": 12.092,
+     "end": 12.961
+    },
+    {
+     "w": "heard",
+     "start": 13.017,
+     "end": 13.507
+    },
+    {
+     "w": "two",
+     "start": 13.539,
+     "end": 13.973
+    },
+    {
+     "w": "catchy",
+     "start": 14.001,
+     "end": 14.87
+    },
+    {
+     "w": "pop",
+     "start": 14.926,
+     "end": 15.36
+    },
+    {
+     "w": "SONGS.",
+     "start": 15.388,
+     "end": 15.879
+    }
+   ]
+  },
+  {
+   "text": "Some chewed gum. They heard the song a THIRD less.",
+   "sec": "cd",
+   "start": 16.23,
+   "end": 19.57,
+   "words": [
+    {
+     "w": "Some",
+     "start": 16.23,
+     "end": 16.511
+    },
+    {
+     "w": "chewed",
+     "start": 16.529,
+     "end": 17.058
+    },
+    {
+     "w": "gum.",
+     "start": 17.092,
+     "end": 17.357
+    },
+    {
+     "w": "They",
+     "start": 17.51,
+     "end": 17.791
+    },
+    {
+     "w": "heard",
+     "start": 17.809,
+     "end": 18.108
+    },
+    {
+     "w": "the",
+     "start": 18.127,
+     "end": 18.391
+    },
+    {
+     "w": "song",
+     "start": 18.408,
+     "end": 18.69
+    },
+    {
+     "w": "a",
+     "start": 18.708,
+     "end": 18.938
+    },
+    {
+     "w": "THIRD",
+     "start": 18.953,
+     "end": 19.251
+    },
+    {
+     "w": "less.",
+     "start": 19.27,
+     "end": 19.552
+    }
+   ]
+  },
+  {
+   "text": "Chewing jams your inner VOICE: the singer in your head.",
+   "sec": "cd",
+   "start": 19.89,
+   "end": 23.7,
+   "words": [
+    {
+     "w": "Chewing",
+     "start": 19.89,
+     "end": 20.425
+    },
+    {
+     "w": "jams",
+     "start": 20.46,
+     "end": 20.736
+    },
+    {
+     "w": "your",
+     "start": 20.753,
+     "end": 21.03
+    },
+    {
+     "w": "inner",
+     "start": 21.047,
+     "end": 21.549
+    },
+    {
+     "w": "VOICE:",
+     "start": 21.581,
+     "end": 21.874
+    },
+    {
+     "w": "the",
+     "start": 22.026,
+     "end": 22.286
+    },
+    {
+     "w": "singer",
+     "start": 22.302,
+     "end": 22.821
+    },
+    {
+     "w": "in",
+     "start": 22.854,
+     "end": 23.097
+    },
+    {
+     "w": "your",
+     "start": 23.112,
+     "end": 23.389
+    },
+    {
+     "w": "head.",
+     "start": 23.406,
+     "end": 23.682
+    }
+   ]
+  },
+  {
+   "text": "Finn grabs gum. Ivy's still humming. Now SHE'S stuck.",
+   "sec": "cd",
+   "start": 24.02,
+   "end": 28.31,
+   "words": [
+    {
+     "w": "Finn",
+     "start": 24.02,
+     "end": 24.366
+    },
+    {
+     "w": "grabs",
+     "start": 24.388,
+     "end": 24.754
+    },
+    {
+     "w": "gum.",
+     "start": 24.778,
+     "end": 25.102
+    },
+    {
+     "w": "Ivy's",
+     "start": 25.29,
+     "end": 25.898
+    },
+    {
+     "w": "still",
+     "start": 25.937,
+     "end": 26.303
+    },
+    {
+     "w": "humming.",
+     "start": 26.327,
+     "end": 26.997
+    },
+    {
+     "w": "Now",
+     "start": 27.207,
+     "end": 27.532
+    },
+    {
+     "w": "SHE'S",
+     "start": 27.552,
+     "end": 27.898
+    },
+    {
+     "w": "stuck.",
+     "start": 27.92,
+     "end": 28.287
+    }
+   ]
+  },
+  {
+   "text": "What's stuck in your head? Send this to the friend who hums ALL day.",
+   "sec": "cd",
+   "start": 28.63,
+   "end": 32.71,
+   "words": [
+    {
+     "w": "What's",
+     "start": 28.63,
+     "end": 28.916
+    },
+    {
+     "w": "stuck",
+     "start": 28.934,
+     "end": 29.221
+    },
+    {
+     "w": "in",
+     "start": 29.239,
+     "end": 29.476
+    },
+    {
+     "w": "your",
+     "start": 29.491,
+     "end": 29.761
+    },
+    {
+     "w": "head?",
+     "start": 29.778,
+     "end": 30.048
+    },
+    {
+     "w": "Send",
+     "start": 30.196,
+     "end": 30.466
+    },
+    {
+     "w": "this",
+     "start": 30.483,
+     "end": 30.753
+    },
+    {
+     "w": "to",
+     "start": 30.77,
+     "end": 31.007
+    },
+    {
+     "w": "the",
+     "start": 31.022,
+     "end": 31.276
+    },
+    {
+     "w": "friend",
+     "start": 31.292,
+     "end": 31.595
+    },
+    {
+     "w": "who",
+     "start": 31.614,
+     "end": 31.867
+    },
+    {
+     "w": "hums",
+     "start": 31.884,
+     "end": 32.153
+    },
+    {
+     "w": "ALL",
+     "start": 32.171,
+     "end": 32.424
+    },
+    {
+     "w": "day.",
+     "start": 32.44,
+     "end": 32.694
+    }
+   ]
+  }
+ ]
+}

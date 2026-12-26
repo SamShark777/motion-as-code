@@ -1,0 +1,481 @@
+{
+ "lines": [
+  {
+   "text": "Milo got a candle he'll never use. REGIFT it?",
+   "sec": "cd",
+   "start": 0.15,
+   "end": 2.98,
+   "words": [
+    {
+     "w": "Milo",
+     "start": 0.15,
+     "end": 0.506
+    },
+    {
+     "w": "got",
+     "start": 0.529,
+     "end": 0.72
+    },
+    {
+     "w": "a",
+     "start": 0.732,
+     "end": 0.898
+    },
+    {
+     "w": "candle",
+     "start": 0.908,
+     "end": 1.289
+    },
+    {
+     "w": "he'll",
+     "start": 1.313,
+     "end": 1.516
+    },
+    {
+     "w": "never",
+     "start": 1.529,
+     "end": 1.898
+    },
+    {
+     "w": "use.",
+     "start": 1.921,
+     "end": 2.265
+    },
+    {
+     "w": "REGIFT",
+     "start": 2.385,
+     "end": 2.766
+    },
+    {
+     "w": "it?",
+     "start": 2.79,
+     "end": 2.969
+    }
+   ]
+  },
+  {
+   "text": "You'd worry too: what if the giver FINDS out?",
+   "sec": "cd",
+   "start": 3.3,
+   "end": 5.55,
+   "words": [
+    {
+     "w": "You'd",
+     "start": 3.3,
+     "end": 3.495
+    },
+    {
+     "w": "worry",
+     "start": 3.507,
+     "end": 3.862
+    },
+    {
+     "w": "too:",
+     "start": 3.884,
+     "end": 4.068
+    },
+    {
+     "w": "what",
+     "start": 4.174,
+     "end": 4.369
+    },
+    {
+     "w": "if",
+     "start": 4.381,
+     "end": 4.552
+    },
+    {
+     "w": "the",
+     "start": 4.563,
+     "end": 4.746
+    },
+    {
+     "w": "giver",
+     "start": 4.758,
+     "end": 5.113
+    },
+    {
+     "w": "FINDS",
+     "start": 5.135,
+     "end": 5.342
+    },
+    {
+     "w": "out?",
+     "start": 5.355,
+     "end": 5.538
+    }
+   ]
+  },
+  {
+   "text": "Here's the twist: they'd mind way LESS than you think.",
+   "sec": "cd",
+   "start": 5.87,
+   "end": 8.42,
+   "words": [
+    {
+     "w": "Here's",
+     "start": 5.87,
+     "end": 6.257
+    },
+    {
+     "w": "the",
+     "start": 6.281,
+     "end": 6.481
+    },
+    {
+     "w": "twist:",
+     "start": 6.494,
+     "end": 6.719
+    },
+    {
+     "w": "they'd",
+     "start": 6.837,
+     "end": 7.062
+    },
+    {
+     "w": "mind",
+     "start": 7.076,
+     "end": 7.289
+    },
+    {
+     "w": "way",
+     "start": 7.303,
+     "end": 7.502
+    },
+    {
+     "w": "LESS",
+     "start": 7.515,
+     "end": 7.728
+    },
+    {
+     "w": "than",
+     "start": 7.741,
+     "end": 7.954
+    },
+    {
+     "w": "you",
+     "start": 7.968,
+     "end": 8.167
+    },
+    {
+     "w": "think.",
+     "start": 8.18,
+     "end": 8.406
+    }
+   ]
+  },
+  {
+   "text": "In 2012, five studies tested REGIFTING.",
+   "sec": "cd",
+   "start": 8.74,
+   "end": 11.6,
+   "words": [
+    {
+     "w": "In",
+     "start": 8.74,
+     "end": 8.983
+    },
+    {
+     "w": "2012,",
+     "start": 8.998,
+     "end": 9.208
+    },
+    {
+     "w": "five",
+     "start": 9.355,
+     "end": 9.631
+    },
+    {
+     "w": "studies",
+     "start": 9.649,
+     "end": 10.185
+    },
+    {
+     "w": "tested",
+     "start": 10.219,
+     "end": 10.738
+    },
+    {
+     "w": "REGIFTING.",
+     "start": 10.771,
+     "end": 11.55
+    }
+   ]
+  },
+  {
+   "text": "Regifters thought it hurt like throwing the gift AWAY.",
+   "sec": "cd",
+   "start": 11.92,
+   "end": 14.54,
+   "words": [
+    {
+     "w": "Regifters",
+     "start": 11.92,
+     "end": 12.472
+    },
+    {
+     "w": "thought",
+     "start": 12.507,
+     "end": 12.739
+    },
+    {
+     "w": "it",
+     "start": 12.753,
+     "end": 12.925
+    },
+    {
+     "w": "hurt",
+     "start": 12.936,
+     "end": 13.132
+    },
+    {
+     "w": "like",
+     "start": 13.145,
+     "end": 13.341
+    },
+    {
+     "w": "throwing",
+     "start": 13.353,
+     "end": 13.745
+    },
+    {
+     "w": "the",
+     "start": 13.77,
+     "end": 13.954
+    },
+    {
+     "w": "gift",
+     "start": 13.965,
+     "end": 14.161
+    },
+    {
+     "w": "AWAY.",
+     "start": 14.174,
+     "end": 14.518
+    }
+   ]
+  },
+  {
+   "text": "The givers? Far less OFFENDED than expected.",
+   "sec": "cd",
+   "start": 14.86,
+   "end": 17.2,
+   "words": [
+    {
+     "w": "The",
+     "start": 14.86,
+     "end": 15.036
+    },
+    {
+     "w": "givers?",
+     "start": 15.047,
+     "end": 15.4
+    },
+    {
+     "w": "Far",
+     "start": 15.513,
+     "end": 15.689
+    },
+    {
+     "w": "less",
+     "start": 15.7,
+     "end": 15.888
+    },
+    {
+     "w": "OFFENDED",
+     "start": 15.9,
+     "end": 16.417
+    },
+    {
+     "w": "than",
+     "start": 16.45,
+     "end": 16.638
+    },
+    {
+     "w": "expected.",
+     "start": 16.65,
+     "end": 17.167
+    }
+   ]
+  },
+  {
+   "text": "It's the regifting TABOO, mostly in your head.",
+   "sec": "cd",
+   "start": 17.52,
+   "end": 19.85,
+   "words": [
+    {
+     "w": "It's",
+     "start": 17.52,
+     "end": 17.695
+    },
+    {
+     "w": "the",
+     "start": 17.707,
+     "end": 17.882
+    },
+    {
+     "w": "regifting",
+     "start": 17.893,
+     "end": 18.42
+    },
+    {
+     "w": "TABOO,",
+     "start": 18.453,
+     "end": 18.793
+    },
+    {
+     "w": "mostly",
+     "start": 18.905,
+     "end": 19.256
+    },
+    {
+     "w": "in",
+     "start": 19.278,
+     "end": 19.442
+    },
+    {
+     "w": "your",
+     "start": 19.453,
+     "end": 19.639
+    },
+    {
+     "w": "head.",
+     "start": 19.651,
+     "end": 19.838
+    }
+   ]
+  },
+  {
+   "text": "Milo passes the candle to Nia. She actually LIGHTS it.",
+   "sec": "cd",
+   "start": 20.17,
+   "end": 23.31,
+   "words": [
+    {
+     "w": "Milo",
+     "start": 20.17,
+     "end": 20.53
+    },
+    {
+     "w": "passes",
+     "start": 20.553,
+     "end": 20.937
+    },
+    {
+     "w": "the",
+     "start": 20.962,
+     "end": 21.154
+    },
+    {
+     "w": "candle",
+     "start": 21.166,
+     "end": 21.551
+    },
+    {
+     "w": "to",
+     "start": 21.575,
+     "end": 21.755
+    },
+    {
+     "w": "Nia.",
+     "start": 21.766,
+     "end": 21.959
+    },
+    {
+     "w": "She",
+     "start": 22.07,
+     "end": 22.262
+    },
+    {
+     "w": "actually",
+     "start": 22.274,
+     "end": 22.839
+    },
+    {
+     "w": "LIGHTS",
+     "start": 22.875,
+     "end": 23.104
+    },
+    {
+     "w": "it.",
+     "start": 23.119,
+     "end": 23.298
+    }
+   ]
+  },
+  {
+   "text": "Would you? Send this to the friend with a drawer of unused GIFTS.",
+   "sec": "cd",
+   "start": 23.63,
+   "end": 27.06,
+   "words": [
+    {
+     "w": "Would",
+     "start": 23.63,
+     "end": 23.848
+    },
+    {
+     "w": "you?",
+     "start": 23.862,
+     "end": 24.055
+    },
+    {
+     "w": "Send",
+     "start": 24.167,
+     "end": 24.373
+    },
+    {
+     "w": "this",
+     "start": 24.386,
+     "end": 24.592
+    },
+    {
+     "w": "to",
+     "start": 24.605,
+     "end": 24.786
+    },
+    {
+     "w": "the",
+     "start": 24.798,
+     "end": 24.991
+    },
+    {
+     "w": "friend",
+     "start": 25.003,
+     "end": 25.234
+    },
+    {
+     "w": "with",
+     "start": 25.249,
+     "end": 25.455
+    },
+    {
+     "w": "a",
+     "start": 25.468,
+     "end": 25.636
+    },
+    {
+     "w": "drawer",
+     "start": 25.647,
+     "end": 26.033
+    },
+    {
+     "w": "of",
+     "start": 26.058,
+     "end": 26.239
+    },
+    {
+     "w": "unused",
+     "start": 26.251,
+     "end": 26.793
+    },
+    {
+     "w": "GIFTS.",
+     "start": 26.828,
+     "end": 27.046
+    }
+   ]
+  }
+ ]
+}
