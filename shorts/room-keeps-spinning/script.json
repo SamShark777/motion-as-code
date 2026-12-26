@@ -1,0 +1,49 @@
+{
+ "slug": "room-keeps-spinning",
+ "no": 325,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "When did a room last spin on you?",
+ "music": "Merry Go Slower",
+ "lines": [
+  "You spin in a chair, then stop, so the room stops too, right?",
+  "Nope, it spins the other way.",
+  "Each ear hides three loops of fluid.",
+  "Start spinning, and the fluid lags, bending a flap of hair cells.",
+  "In about four seconds, the fluid catches up.",
+  "Stop, and the fluid keeps sloshing, bending the flap backwards.",
+  "Your brain believes the flap, not your eyes, and the room spins.",
+  "Robert Barany won a Nobel Prize for this in nineteen fourteen.",
+  "When did a room last spin on you?"
+ ],
+ "hook": {
+  "context": "You spin in a chair, then stop, so the room stops too, right?",
+  "lean": "prediction",
+  "snapback": "Nope, it spins the other way."
+ },
+ "length_s": 34.6,
+ "note": "Toon3D explainer No. 10 (a cartoon person spins on a red office chair and stops; the camera swings the other way with dizzy stars; push into the ear -> an inner-ear model on a pedestal where 3 blue canal loops pop in, with vestibule and cochlea; a big sliced-open canal ring on an axle with hatched bone walls, a blue fluid channel full of particles and an ampulla with a yellow gel flap (cupula) and red hair cells on a pink crista; the ring starts spinning and the fluid lags, bending the flap; a stopwatch counts 0.0 -> 4 SECONDS while the flap straightens; the ring stops dead and the fluid sloshes on, bending the flap backwards; a brain on a stand gets 'STILL' from the eyes and 'SPINNING!' from a mini canal and believes the flap; a Nobel 1914 medal swings on its ribbon). Facts: three semicircular canals per inner ear, filled with endolymph; at the start of a rotation the endolymph lags behind by inertia and deflects the cupula, bending the hair cells; during constant rotation the endolymph catches up and the cupula returns to rest (Wikipedia 'Ampullary cupula'; Live Science 'Why does spinning make you dizzy?'); the canal/cupula time constant is about 4 s (Goldberg & Fernandez 1971; Dai et al. 1999 4.2 s; cited in Crane 2012 Exp Brain Res, PMC3472151, and Coniglio & Crane 2014 JARO, PMC3946141) while the brain's velocity storage stretches the felt rotation to roughly 10-30 s (Young & Oman 1969; Cohen et al. 1981) - 'in about four seconds the fluid catches up' is the canal time constant, simplified; after stopping the endolymph keeps moving by inertia and deflects the cupula the other way, 'a feeling of spinning in a direction opposite to the initial rotation' (Laurens & Angelaki 2011, Exp Brain Res, PMC3653597). Robert Barany won the 1914 Nobel Prize in Physiology or Medicine for his work on the physiology and pathology of the vestibular apparatus; the Nobel press release says he explained the vestibular phenomena occurring after rotation (nobelprize.org/prizes/medicine/1914/press-release). The canal is drawn as a flat ring on an axle and the fluid particles are a cartoon of fluid motion. Spoken words: 87. Music: Merry Go Slower.",
+ "post": {
+  "title": "Why the Room Keeps Spinning After You Stop #shorts",
+  "description": "When did a room last spin on you? Comment below.\n\nSpin in a chair, stop, and the room seems to turn the other way. Each inner ear has three fluid-filled loops called semicircular canals. When you start spinning, the fluid lags behind and bends a gel flap (the cupula) full of hair cells. Keep spinning and within about four seconds the fluid catches up, so the flap straightens and the spinning feeling fades. When you stop, the fluid keeps moving and bends the flap the other way, so your brain feels a spin in the opposite direction, even though your eyes say you are still. Robert Bárány won the 1914 Nobel Prize for his work on this part of the inner ear.\n\nSource: Robert Bárány, Nobel Prize 1914; Laurens & Angelaki, 2011 (Experimental Brain Research).\nMusic: \"Merry Go Slower\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #perception #neuroscience #innerear #shorts",
+  "tags": [
+   "dizzy after spinning",
+   "why the room spins",
+   "semicircular canals",
+   "inner ear",
+   "vestibular system",
+   "cupula",
+   "Robert Barany",
+   "perception",
+   "psychology",
+   "neuroscience"
+  ]
+ }
+}
