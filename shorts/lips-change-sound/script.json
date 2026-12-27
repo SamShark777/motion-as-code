@@ -1,0 +1,49 @@
+{
+ "slug": "lips-change-sound",
+ "no": 326,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Would your brain fall for it?",
+ "music": "Goblin Tinker Soldier Spy",
+ "lines": [
+  "You hear a voice say bah, so you hear bah, right?",
+  "Not if the lips say gah.",
+  "Then your brain hears dah, a sound nobody made.",
+  "Sound hits your ear and races to your hearing cortex.",
+  "Your eyes read the lips and send their own report.",
+  "Where they meet, your brain splits the difference.",
+  "In McGurk and MacDonald's nineteen seventy-six study, ninety-eight percent of adults heard dah.",
+  "Close your eyes, and bah comes right back, even when you know the trick.",
+  "Would your brain fall for it?"
+ ],
+ "hook": {
+  "context": "You hear a voice say bah, so you hear bah, right?",
+  "lean": "prediction",
+  "snapback": "Not if the lips say gah. Then your brain hears dah, a sound nobody made."
+ },
+ "length_s": 34.2,
+ "note": "Toon3D explainer No. 11 (a brass gramophone plays a voice saying 'ba' - blue sound rings and BA cubes fly to a head on a stand; an orange retro TV on a pedestal shows a cartoon face whose red lips keep saying 'ga'; the head hears 'DAH' - bubbles BA / GA / DA with 'NOBODY SAID IT'; the head is sliced open: hatched skull, pink brain, a sliced eyeball; blue sound balls and a BA cube run from the ear to a blue hearing cortex, green balls and a GA cube run from the eye to a green visual cortex at the back, both roads meet at a yellow meeting point where an orange DA cube pops out, with a BA-DA-GA slider landing in the middle; 50 adults on bleachers raise orange 'heard DA' cards while 0 -> 98% counts up, one keeps a blue 'still BA' card; eyes shut -> BAH is back; eyes open -> still DAH). Facts: McGurk & MacDonald (1976), 'Hearing lips and seeing voices', Nature 264:746-748 (doi 10.1038/264746a0): auditory 'ba' dubbed onto lips saying 'ga' is heard as 'da'; 98% of adults reported the fused 'da' (Basu Mallick, Magnotti & Beauchamp 2015, Psychon Bull Rev, PMC4580505: 'In the initial description of the effect (McGurk & MacDonald, 1976), 98 % of adult participants reported an illusory da percept'; also Skhiri, KTH report: '98% of all adults and 64 to 81% of all children reported the fused response'); a 1978 follow-up found 64% for the same pairing, and the effect varies between people (Basu Mallick et al. 2015). Closing your eyes restores 'ba', and the illusion persists even when people know about it (Simply Psychology 'McGurk effect'; Wikipedia 'McGurk effect': 'knowledge about it seems to have little effect on one's perception of it'). 'Hearing cortex', 'visual cortex' and a 'meeting point' are a simplified cartoon of audiovisual integration (the merging area drawn is generic, no specific region is named on screen). Spoken words: 87. Music: Goblin Tinker Soldier Spy.",
+ "post": {
+  "title": "Your Eyes Can Change What You Hear #shorts",
+  "description": "Would your brain fall for it? Comment below.\n\nPlay a voice saying \"ba\" over a video of lips saying \"ga\" and most people hear \"da\", a sound nobody made. This is the McGurk effect. Your ears send \"ba\", your eyes read \"ga\" from the lips, and your brain blends the two into the sound in between. In McGurk and MacDonald's original 1976 study, 98% of adults heard the blended \"da\" (a later follow-up found lower rates, and people differ in how strongly they get it). Close your eyes and you hear \"ba\" again, yet the illusion comes back as soon as you watch, even when you know the trick.\n\nSource: Harry McGurk & John MacDonald, 1976 (Nature, \"Hearing lips and seeing voices\").\nMusic: \"Goblin Tinker Soldier Spy\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #perception #mcgurkeffect #illusion #shorts",
+  "tags": [
+   "McGurk effect",
+   "ba ga da",
+   "hearing lips",
+   "seeing voices",
+   "audiovisual illusion",
+   "speech perception",
+   "perception",
+   "brain",
+   "psychology",
+   "neuroscience"
+  ]
+ }
+}
