@@ -1,0 +1,17 @@
+{
+ "no": 327,
+ "slug": "brain-night-rinse",
+ "date": "2026-12-28",
+ "slot": "09:00",
+ "due": "2026-12-28T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-28/brain-night-rinse.mp4",
+ "buffer": {
+  "youtube": "6b326f3bbef58d560bc74a0c",
+  "instagram": "6b326f3c6546465ae18fb804",
+  "tiktok": "6b326f3dc365997e430731ea"
+ },
+ "errors": {},
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 36.1
+}
