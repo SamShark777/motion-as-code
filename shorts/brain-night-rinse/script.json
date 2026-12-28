@@ -1,0 +1,50 @@
+{
+ "slug": "brain-night-rinse",
+ "no": 327,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "What time did your wash start last night?",
+ "music": "Vibing Over Venus",
+ "lines": [
+  "You fall asleep, and your brain switches off for the night, right?",
+  "Nope. It starts a deep clean.",
+  "Your brain cells shrink, and the gaps between them open up.",
+  "In a twenty thirteen mouse study, those gaps grew sixty percent.",
+  "Then brain fluid rushes in and rinses out the day's waste.",
+  "In twenty nineteen, Laura Lewis's team saw it in sleeping people.",
+  "Brain waves slow, blood drains, and fluid floods in.",
+  "So while you sleep, your brain is doing the dishes.",
+  "What time did your wash start last night?"
+ ],
+ "hook": {
+  "context": "You fall asleep, and your brain switches off for the night, right?",
+  "lean": "prediction",
+  "snapback": "Nope. It starts a deep clean."
+ },
+ "length_s": 36.1,
+ "note": "Toon3D explainer No. 12 (a cartoon sleeper lies in bed under a blue blanket; the wall switch flips OFF; 'BRAIN OFF?'; NOPE - the face half of the head lifts off to show a sliced head: hatched skull, pink brain, cerebellum, brainstem and spinal cord, a blue fluid pocket and a red vein road; DEEP CLEAN sparkles; zoom into a sliced slab of brain tissue full of pink cells with nuclei and olive waste specks; the cells shrink and the gaps open; a sleeping mouse on a cushion (MOUSE STUDY 2013, XIE & NEDERGAARD); +0 -> +60% MORE SPACE counts up while the gaps open, AWAKE -> ASLEEP chip; blue fluid pours out of a pipe and streams through the gaps, rinsing the waste into a bin; an MRI scanner with a sleeper in an EEG cap sliding in (LAURA LEWIS 2019, EEG + MRI, 13 SLEEPERS SCANNED); back in the head a brain-wave monitor goes from fast small waves to big slow waves, red blood particles drain down the neck, then blue fluid floods up into the fluid pocket; the head closes and soap bubbles rise - YOUR BRAIN DOES THE DISHES; an alarm clock's hands spin - WHAT TIME DID YOUR WASH START?). Facts: Xie, Kang, Xu ... Nedergaard (2013), 'Sleep drives metabolite clearance from the adult brain', Science 342:373-377 (PubMed 24136970): in mice, natural sleep or anesthesia is associated with a 60% increase in the interstitial space, boosting exchange of cerebrospinal fluid with interstitial fluid, and beta-amyloid is cleared faster during sleep; the URMC release (Oct 17 2013, 'To sleep, perchance to clean') says brain cells shrink during sleep, creating more space between cells so CSF washes more freely, and names the glymphatic system (Nedergaard lead). Fultz, Bonmassar, Setsompop, Stickgold, Rosen, Polimeni & Lewis (2019), 'Coupled electrophysiological, hemodynamic, and cerebrospinal fluid oscillations in human sleep', Science 366(6465):628-631 (doi 10.1126/science.aax5440): 13 volunteers aged 23-33 in EEG + fast fMRI; in NREM sleep slow neural waves are followed by blood leaving the brain and then a large wave of CSF flowing in (Lewis: the neural change happens first, followed by a flow of blood out of the head, then a wave of CSF into the head - BU College of Engineering, 1 Nov 2019; NIBIB 'Sleep triggers brain fluid refresh', 6 Jan 2020). Simplified on screen: the tissue slab, pipe, bin and fluid pocket are cartoons of the glymphatic idea; 'those gaps grew sixty percent' = the 60% increase in interstitial space measured in mice; 'brain fluid' = cerebrospinal fluid. Spoken words: 89. Music: Vibing Over Venus.",
+ "post": {
+  "title": "Your Brain Washes Itself While You Sleep #shorts",
+  "description": "What time did your wash start last night? Comment below.\n\nYour brain does not switch off when you sleep. In a 2013 study in mice, Lulu Xie, Maiken Nedergaard and colleagues found that during sleep the space between brain cells grew by about 60%, letting cerebrospinal fluid flow through the brain and wash out waste (including beta-amyloid) faster than when awake. They called it the glymphatic system. In 2019, Laura Lewis's team scanned 13 sleeping volunteers with EEG and MRI and saw a matching rhythm in people: slow brain waves came first, then blood flowed out of the head, then a wave of fluid flowed in.\n\nSource: Xie & Nedergaard et al., 2013 (Science, \"Sleep drives metabolite clearance from the adult brain\"); Fultz, Lewis et al., 2019 (Science).\nMusic: \"Vibing Over Venus\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #brain #sleep #neuroscience #glymphatic #shorts",
+  "tags": [
+   "glymphatic system",
+   "sleep",
+   "brain cleaning",
+   "cerebrospinal fluid",
+   "brain waste",
+   "deep sleep",
+   "Nedergaard",
+   "Laura Lewis",
+   "brain",
+   "psychology",
+   "neuroscience"
+  ]
+ }
+}
