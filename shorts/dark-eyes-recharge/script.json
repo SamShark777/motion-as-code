@@ -1,0 +1,50 @@
+{
+ "slug": "dark-eyes-recharge",
+ "no": 328,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "How long do you wait before finding your seat?",
+ "music": "Fantastic Dim Bar",
+ "lines": [
+  "You step into a dark cinema and see nothing, so your eyes must be failing, right?",
+  "Nope, the light bleached them.",
+  "Your rods are full of a purple pigment called rhodopsin.",
+  "Bright light snaps it apart.",
+  "In the dark, your eye rebuilds it, piece by piece.",
+  "Cones recover first, then rods take over after about eight minutes.",
+  "Selig Hecht's lab mapped it in nineteen thirty-seven: full night vision takes about thirty minutes.",
+  "So you're not blind, you're recharging.",
+  "How long do you wait before finding your seat?"
+ ],
+ "hook": {
+  "context": "You step into a dark cinema and see nothing, so your eyes must be failing, right?",
+  "lean": "prediction",
+  "snapback": "Nope, the light bleached them."
+ },
+ "length_s": 36.5,
+ "note": "Toon3D explainer No. 13 (a cartoon viewer with a popcorn bucket walks into a cinema - MOVIE TIME; the lights go out - SEE NOTHING; close on his eyes, pupils widening - FAILING?; RIGHT?; NOPE - a giant eyeball on a stand, its front half lifts off to show the sliced eye: hatched sclera, lens, iris, orange retina, yellow optic nerve; light beads stream through the pupil and the retina flashes pale - BLEACHED; ring on the RETINA; zoom into a retina slab: half-cut rod tubes stacked with purple discs, orange cones in front - RODS, RHODOPSIN / PURPLE PIGMENT; BRIGHT LIGHT rains down and the discs turn pale and tumble - SNAP!; the room dims - IN THE DARK; discs turn purple again from the bottom up - REBUILD, PIECE BY PIECE; the cones glow first while a chip counts 0 -> 5 MIN - CONES FIRST; then the rods glow blue and refill - RODS TAKE OVER, count to 8 MIN; Hecht's lab corner: wall clock, desk, lamp, model eye - SELIG HECHT 1937, chip HECHT, HAIG & CHASE; the clock hands spin while 0 -> 30 MIN counts up and a dark-adaptation curve card draws CONES rising fast then RODS taking over at the break - FULL NIGHT VISION; back in the dim cinema, big pupils - NOT BLIND, a battery fills over his head - RECHARGING; along the seat row a stopwatch and a ? on a seat - HOW LONG BEFORE YOUR SEAT?). Facts: Hecht, Haig & Chase (1937), 'The influence of light adaptation on subsequent dark adaptation of the eye', J Gen Physiol 20(6):831-850 (doi 10.1085/jgp.20.6.831): after bright pre-adaptation the eye first shows cone adaptation and then rod adaptation (the delayed rod phase appeared after 12-13 min after the brightest light); they tied the rod phases to re-forming visual purple (rhodopsin) after bleaching. National Eye Institute investigator Rafael Caruso (Scientific American, 'Experts: eyes adjust to darkness'): dark adaptation typically takes 20 to 30 minutes to reach its maximum; cones adapt faster, rods take over after the initial cone period; adaptation regenerates cone opsins and rhodopsin. Sensation & Perception open textbooks (Univ. of Minnesota; CUNY): light bleaches rhodopsin (photobleaching) and the retina must replenish it; after 5-10 minutes the cones reach their best sensitivity (rod-cone break) and after 7-8 minutes rods become the most sensitive cells; after 30 minutes nearly all rhodopsin is replenished. Webvision (NCBI NBK11525): the time course of dark adaptation matches rhodopsin regeneration; threshold bottoms out after about 30-40 minutes. Simplified on screen: the eye, retina slab, discs and the curve card are cartoons; 'about eight minutes' = the textbook rod-cone break (5-10 min, 7-8 min); 'about thirty minutes' = 20-30 min to near-maximum. Spoken words: 87. Music: Fantastic Dim Bar.",
+ "post": {
+  "title": "Why You Go Blind in a Dark Cinema #shorts",
+  "description": "How long do you wait before finding your seat? Comment below.\n\nWalking into a dark cinema and seeing nothing is not your eyes failing. Bright light bleaches rhodopsin, the purple pigment in your rod cells, and in the dark your eye has to rebuild it. Your cones recover first, within the first 5-10 minutes; then the rods take over (the \"rod-cone break\", around 7-8 minutes). In 1937 Selig Hecht, Charles Haig and Aurin Chase mapped this two-step dark-adaptation curve and linked the rod phase to visual purple re-forming after bleaching. Full night vision takes about 20-30 minutes.\n\nSource: Hecht, Haig & Chase, 1937 (Journal of General Physiology, \"The influence of light adaptation on subsequent dark adaptation of the eye\"); Rafael Caruso, National Eye Institute (Scientific American).\nMusic: \"Fantastic Dim Bar\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #vision #brain #perception #neuroscience #shorts",
+  "tags": [
+   "dark adaptation",
+   "rhodopsin",
+   "night vision",
+   "rods and cones",
+   "eyes",
+   "vision",
+   "Selig Hecht",
+   "perception",
+   "brain",
+   "psychology",
+   "neuroscience"
+  ]
+ }
+}

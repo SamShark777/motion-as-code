@@ -1,0 +1,9 @@
+[[0.1, "ui_blip_1", 0.3], [0.6, "pen_tick_1", 0.3], [1.35, "projector_click_1", 0.5], [2.5, "ui_tick_1", 0.3], [2.7, "reverse_suck_1", 0.3], [3.6, "pen_tick_1", 0.3], [3.75, "marker_strike_1", 0.35],
+ [4.62, "impact_small_1", 0.5], [4.75, "marker_strike_1", 0.35], [5.3, "snip_1", 0.45], [5.5, "spark_zip_1", 0.3], [5.9, "impact_small_2", 0.4],
+ [6.65, "ui_blip_2", 0.3], [7.9, "projector_click_1", 0.4], [8.1, "pen_tick_1", 0.3], [9.1, "confirm_chime_1", 0.35],
+ [10.45, "spark_sizzle_1", 0.3], [11.5, "impact_slam_1", 0.4], [11.6, "falling_pieces_1", 0.35],
+ [12.85, "projector_click_1", 0.4], [14.1, "ui_tick_1", 0.25], [14.4, "pen_tick_1", 0.35], [14.7, "ui_tick_1", 0.25], [15.2, "ui_blip_1", 0.3], [15.4, "pen_line_1", 0.3],
+ [16.6, "spark_ignite_1", 0.3], [16.8, "ui_tick_1", 0.25], [17.1, "ui_tick_1", 0.25], [17.4, "ui_tick_1", 0.25], [17.7, "ui_tick_1", 0.25], [17.95, "scan_sweep_1", 0.3], [18.3, "spark_zip_1", 0.3], [19.2, "stamp_1", 0.45], [19.5, "confirm_chime_1", 0.3],
+ [20.65, "typewriter_1", 0.3], [21.0, "ui_blip_2", 0.3], [22.2, "paper_slide_1", 0.35], [22.6, "ui_tick_1", 0.25], [23.2, "ui_tick_1", 0.25], [23.8, "ui_tick_1", 0.25], [24.4, "ui_tick_1", 0.25], [25.0, "stamp_1", 0.45],
+ [25.85, "projector_click_1", 0.4], [26.2, "confirm_chime_1", 0.35], [27.2, "spark_zip_1", 0.3], [27.5, "ui_tick_1", 0.25], [27.8, "ui_tick_1", 0.25], [28.1, "ui_blip_2", 0.3],
+ [28.65, "pen_tick_1", 0.3], [30.1, "ui_blip_1", 0.3], [30.5, "marker_strike_1", 0.35]]
