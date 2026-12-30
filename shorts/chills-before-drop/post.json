@@ -1,0 +1,18 @@
+{
+ "no": 329,
+ "slug": "chills-before-drop",
+ "date": "2026-12-30",
+ "slot": "09:00",
+ "due": "2026-12-30T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2026-12-30/chills-before-drop.mp4",
+ "buffer": {
+  "instagram": "6b350c581ce30ac4b7eb2794",
+  "tiktok": "6b350c596fcef7f14cfcfc3a"
+ },
+ "errors": {
+  "youtube": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 37.0
+}
