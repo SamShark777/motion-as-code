@@ -1,0 +1,51 @@
+{
+ "slug": "chills-before-drop",
+ "no": 329,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Which song gives you chills every time?",
+ "music": "Electro Cabello",
+ "lines": [
+  "You're waiting for the drop, sure the chills will hit the second it lands.",
+  "Slice your brain open and look.",
+  "The reward has already started.",
+  "Up to fifteen seconds early, your caudate releases dopamine, betting on what's coming.",
+  "Then the drop hits, and your nucleus accumbens fires a second wave.",
+  "Your heart speeds up and goosebumps race down your arm.",
+  "Salimpoor's team caught both waves on brain scans in twenty eleven.",
+  "So the chills are your brain paying you for seeing it coming.",
+  "Which song gives you chills every time?"
+ ],
+ "hook": {
+  "context": "You're waiting for the drop, sure the chills will hit the second it lands.",
+  "lean": "prediction",
+  "snapback": "The reward has already started."
+ },
+ "length_s": 37.0,
+ "note": "Toon3D explainer No. 14 (a listener bust with red headphones next to a speaker - YOUR SONG, music notes; close on the woofer with a song-timeline card filling toward a red DROP line - BUILD-UP; eyes closed WAITING...; CHILLS ON THE DROP? with a ? at the drop line; SLICE - the face half lifts off showing a sagittal brain section; LOOK INSIDE ring; the orange C-shaped caudate flashes with a burst - REWARD, ALREADY STARTED, chip NO DROP YET; 0 -> 15 SEC BEFORE THE DROP counts up with a stopwatch; CAUDATE arrow; yellow dopamine beads stream out - DOPAMINE, chip BETTING ON THE DROP; the speaker slams with a burst - DROP!; the red accumbens bean pulses - NUCLEUS ACCUMBENS ring; orange beads - WAVE 2, chip WAVE 1: CAUDATE; a cut-open cartoon heart pumps faster with a PULSE gauge - HEART RATE UP; a cut-through forearm (skin/fat/muscle) where goosebumps rise and hairs stand up in a wave from elbow to hand - GOOSEBUMPS; brain scanner, listener with headphones slides in - SALIMPOOR 2011, chip McGILL UNIVERSITY, BRAIN SCANS / PET + fMRI; result card draws the caudate bump before the drop and the accumbens bump at it - BOTH WAVES; coins rain over the glowing brain - PAYING YOU, the head closes, check - FOR SEEING IT COMING; speaker + listener wide - WHICH SONG GIVES YOU CHILLS?, chip COMMENT IT). Facts: Salimpoor, Benovoy, Larcher, Dagher & Zatorre (2011), 'Anatomically distinct dopamine release during anticipation and experience of peak emotion to music', Nature Neuroscience 14(2):257-262, doi 10.1038/nn.2726 (McGill, Zatorre lab). Listeners chose their own highly pleasurable music and were screened for reliable, measurable chills. PET (raclopride) showed dopamine release in the striatum during pleasurable music; fMRI timing showed the caudate was more involved during the anticipation phase (anticipation epochs defined as the 15 s before peak chills) and the nucleus accumbens during the peak experience itself. Chills came with increases in heart rate, electrodermal response and other autonomic measures (P<0.05). Simplified on screen: 'up to fifteen seconds early' = the paper's 15 s anticipation window; 'drop' = the peak moment of the listener's own song; goosebumps = the chills/shivers that mark the peak; 'paying you for seeing it coming' = dopamine release during anticipation of the peak. The brain section, caudate arc, accumbens bean, dopamine beads, speaker, heart and arm are cartoons. Spoken words: 90. Music: Electro Cabello.",
+ "post": {
+  "title": "Why Music Gives You Chills Before the Drop #shorts",
+  "description": "Which song gives you chills every time? Comment below.\n\nMusic chills don't start at the drop. In a 2011 study, Valorie Salimpoor, Robert Zatorre and colleagues at McGill scanned people listening to the songs that reliably give them chills. Their brains released dopamine in two places at two moments: the caudate was most active during the build-up (the 15 seconds before the peak), and the nucleus accumbens at the peak itself. At the chills, heart rate and skin conductance went up too. So part of the pleasure is your brain rewarding you for anticipating the moment before it arrives.\n\nSource: Salimpoor et al., 2011 (Nature Neuroscience, \"Anatomically distinct dopamine release during anticipation and experience of peak emotion to music\").\nMusic: \"Electro Cabello\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #music #dopamine #brain #neuroscience #shorts",
+  "tags": [
+   "music chills",
+   "frisson",
+   "dopamine",
+   "caudate",
+   "nucleus accumbens",
+   "anticipation",
+   "goosebumps",
+   "Salimpoor",
+   "Zatorre",
+   "brain",
+   "psychology",
+   "neuroscience"
+  ]
+ }
+}
