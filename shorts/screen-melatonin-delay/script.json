@@ -1,0 +1,52 @@
+{
+ "slug": "screen-melatonin-delay",
+ "no": 330,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Book or phone, what's in your hand tonight?",
+ "music": "Thief in the Night",
+ "lines": [
+  "You scroll in bed, sure you'll get sleepy the second the phone goes down.",
+  "Slice your head open.",
+  "Your sleep signal is already off.",
+  "Screen light hits special cells in your eye, tuned to blue.",
+  "They ping your brain's clock, and your pineal gland stops making melatonin.",
+  "In twenty fifteen, Chang's Harvard team swapped bedtime books for iPads.",
+  "Melatonin fell fifty-five percent and rose ninety minutes late.",
+  "You're not wired. Your screen just pushed your night back.",
+  "Book or phone, what's in your hand tonight?"
+ ],
+ "hook": {
+  "context": "You scroll in bed, sure you'll get sleepy the second the phone goes down.",
+  "lean": "prediction",
+  "snapback": "Your sleep signal is already off."
+ },
+ "length_s": 36.5,
+ "note": "Toon3D explainer No. 15 (a cel-shaded bust sitting up in bed scrolling a phone - BEDTIME, moon; close on the scrolling feed - SCROLL...; blue rays from screen to eye - WIDE AWAKE; phone goes down on the blanket - PHONE DOWN = INSTANT SLEEP?, Zzz + ?; SLICE - the face half lifts off showing a sagittal head section with a sliced eye, a yellow nerve to a tiny clock (SCN) and on to a pinecone (pineal gland); LOOK INSIDE ring; purple melatonin beads drift from the pinecone and stop - MELATONIN / THE SLEEP SIGNAL, ALREADY OFF + red X, chip PHONE STILL ON; a giant sliced eye with a phone shining a blue beam through the lens onto the retina - SCREEN LIGHT, RETINA ring, SPECIAL CELLS; the blue cells flash and signals race down the optic nerve - TUNED TO BLUE, chip ONLY 1-2% OF THEM; nerve cable into a red alarm clock that rings - SIGNAL / PING!, chip BRAIN'S MASTER CLOCK; cable on to a cut-open pinecone dripping melatonin into a jar - PINEAL GLAND, drip stops - STOPS MELATONIN + red X; reading table with lamp and open book - CHANG 2015, chip HARVARD MEDICAL SCHOOL; the book slides away, an iPad slides in - BOOK -> iPAD; 4 HOURS A NIGHT, 5 NIGHTS + stopwatch; jar level drops with a count 0 -> -55% MELATONIN; clock hands sweep with a count 0 -> +90 MIN LATE and a timeline card where the melatonin moon slides from 9 PM to 10:30 PM; head closes - NOT WIRED + check; bed wide, NIGHT PUSHED BACK with the timeline; a book pops onto the blanket - BOOK OR PHONE?; wide - WHAT'S IN YOUR HAND?, chip COMMENT IT). Facts: Chang AM, Aeschbach D, Duffy JF, Czeisler CA (2015), 'Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness', PNAS 112(4):1232-1237, doi 10.1073/pnas.1418490112 (Brigham and Women's Hospital / Harvard Medical School; online Dec 22 2014, issue Jan 2015). 12 healthy young adults, 14-day inpatient randomized crossover; read an iPad (max brightness) or a printed book for ~4 h before bedtime on five consecutive evenings. iPad reading suppressed evening melatonin by 55.12% (print: no suppression) and delayed dim-light melatonin onset by >1.5 h (22:31 vs 21:01); sleep latency ~10 min longer (25.7 vs 15.8 min), less REM, less sleepy in the evening and sleepier next morning. The iPad light was short-wavelength-enriched (peak 452 nm). Mechanism: melanopsin-containing intrinsically photosensitive retinal ganglion cells (~1-2% of retinal ganglion cells; cell-level action spectrum peaks ~480 nm, blue; Berson et al. 2002; review Brown & Robinson 2004, Chronobiol Int 21:189-204) project via the retinohypothalamic tract to the suprachiasmatic nucleus (the master circadian clock), which governs melatonin release from the pineal gland; light at night suppresses pineal melatonin. Simplified on screen: 'stops making melatonin' = holds back/suppresses release; 'fell fifty-five percent' = evening melatonin suppressed 55% vs print; 'rose ninety minutes late' = melatonin onset >1.5 h later (timeline shows 9:00 PM -> 10:30 PM, the study's group means rounded); the authors note the effect may come from brightness as well as the blue spectrum. The eye, clock, pinecone and jar are cartoons. Spoken words: 85. Music: Thief in the Night.",
+ "post": {
+  "title": "Why Your Phone Keeps You Awake in Bed #shorts",
+  "description": "Book or phone, what's in your hand tonight? Comment below.\n\nThat wide-awake feeling after scrolling in bed isn't just you. Bright screen light hits special light-sensing cells in your eye (melanopsin cells, most sensitive to blue light). They signal your brain's master clock, which tells the pineal gland to hold back melatonin, your body's 'it's night' signal. In a 2015 Harvard study, Anne-Marie Chang, Charles Czeisler and colleagues had 12 adults read on an iPad or a printed book for about 4 hours before bed, five nights in a row. After the iPad, evening melatonin was 55% lower, its rise came more than 90 minutes later, people took about 10 minutes longer to fall asleep, and they were sleepier the next morning.\n\nSource: Chang, Aeschbach, Duffy & Czeisler, 2015 (PNAS, \"Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness\").\nMusic: \"Thief in the Night\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #sleep #melatonin #brain #neuroscience #shorts",
+  "tags": [
+   "phone before bed",
+   "screen time",
+   "blue light",
+   "melatonin",
+   "circadian rhythm",
+   "pineal gland",
+   "melanopsin",
+   "sleep",
+   "Chang 2015",
+   "Czeisler",
+   "brain",
+   "psychology",
+   "neuroscience"
+  ]
+ }
+}
