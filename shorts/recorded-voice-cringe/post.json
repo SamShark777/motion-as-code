@@ -1,0 +1,18 @@
+{
+ "no": 331,
+ "slug": "recorded-voice-cringe",
+ "date": "2027-01-01",
+ "slot": "09:00",
+ "due": "2027-01-01T17:00:00.000Z",
+ "url": "https://raw.githubusercontent.com/SamShark777/motion-as-code/media/2027-01-01/recorded-voice-cringe.mp4",
+ "buffer": {
+  "instagram": "6b37afea4ded4d9c91f69586",
+  "tiktok": "6b37afeb57624d7ef7c367b6"
+ },
+ "errors": {
+  "youtube": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+ },
+ "engine": "kokoro",
+ "voice_name": null,
+ "duration": 36.7
+}
