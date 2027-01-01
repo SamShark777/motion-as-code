@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Why Your Recorded Voice Sounds Wrong — 3D Explainer</title>
+<meta name="claude:search" content="A vertical 9:16 cartoon 3D explainer: when you talk, your vocal cords shake your skull and that bone route adds deep, low tones; a recording keeps only the air route, the voice everyone else hears (Hughes &amp; Harrison 2013, Perception: people unknowingly rated their own recorded voice more attractive). Tap play, drag to orbit when paused, Record renders a 1080x1920 MP4.">
+<style>
+:root{--bg:#1b1916;--panel:#26231f;--ink:#f4ead6;--mute:#a99c86;--accent:#ffcc33;--rec:#ff4a3d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100%;align-items:center}
+#stageWrap{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;padding:10px 10px 0}
+#stage{position:relative;aspect-ratio:9/16;height:100%;max-width:100%;border-radius:14px;overflow:hidden;background:#cdbb97;box-shadow:0 10px 40px #0008;touch-action:none}
+#stage canvas{width:100%;height:100%;display:block}
+#bigPlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:#0000;border:0;cursor:pointer;color:#fff}
+#bigPlay .ring{width:92px;height:92px;border-radius:50%;background:#1b1916d9;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px #0006}
+#bigPlay .ring svg{margin-left:6px}
+#bigPlay .hint{font-weight:700;font-size:14px;background:#1b1916d9;padding:6px 12px;border-radius:99px}
+#bigPlay[hidden]{display:none}
+#bar{width:100%;max-width:640px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px}
+.row{display:flex;align-items:center;gap:8px}
+button.b{appearance:none;border:0;background:var(--panel);color:var(--ink);height:42px;min-width:42px;padding:0 14px;border-radius:12px;font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer}
+button.b:active{transform:scale(.97)}
+button.b.rec{background:var(--rec);color:#fff}
+button.b.on{background:#3a352c;color:var(--accent)}
+#time{font-variant-numeric:tabular-nums;font-size:13px;color:var(--mute);min-width:84px;text-align:right}
+input[type=range]{flex:1;accent-color:var(--accent);height:28px}
+.grow{flex:1}
+#modal{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;z-index:10;padding:18px}
+#modal[hidden]{display:none}
+.card{background:#24211d;border-radius:18px;padding:18px;width:100%;max-width:420px;max-height:90vh;overflow:auto;box-shadow:0 20px 60px #000a}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:6px 0;color:var(--mute);font-size:14px;line-height:1.45}
+.prog{height:10px;background:#3a352c;border-radius:9px;overflow:hidden;margin:14px 0 6px}
+.prog i{display:block;height:100%;width:0;background:var(--rec);transition:width .2s}
+.card video{width:100%;border-radius:12px;margin:10px 0;background:#000;max-height:50vh}
+.card .row{flex-wrap:wrap}
+#script{white-space:pre-wrap;font-size:14px;line-height:1.55;color:var(--ink);background:#1b1916;border-radius:12px;padding:12px;margin:10px 0}
+#script b{color:var(--accent);font-variant-numeric:tabular-nums}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="app">
+  <div id="stageWrap"><div id="stage">
+    <canvas id="out"></canvas>
+    <button id="bigPlay" aria-label="Play"><span class="ring"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="#fff"/></svg></span><span class="hint">Tap to play · drag to rotate when paused</span></button>
+  </div></div>
+  <div id="bar">
+    <div class="row">
+      <button class="b" id="playBtn" aria-label="Play/Pause">▶</button>
+      <input type="range" id="scrub" min="0" max="1000" value="0" step="1" aria-label="Timeline">
+      <span id="time">0:00 / 0:00</span>
+    </div>
+    <div class="row">
+      <button class="b rec" id="recBtn">● Record</button>
+      <button class="b on" id="capBtn">CC</button>
+      <button class="b on" id="lblBtn">Labels</button>
+      <span class="grow"></span>
+      <button class="b" id="scriptBtn">Script</button>
+    </div>
+  </div>
+</div>
+<div id="modal" hidden><div class="card" id="card"></div></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+/* ============================== constants ============================== */
+const W0 = 1080, H0 = 1920, FPS = 30;
+const FLOOR = -14, WALLZ = -4;
+const S = new THREE.Vector3(0, FLOOR, 6);           // intro station on the floor
+const PI = Math.PI;
+const clamp = (x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lerp = (a,b,k)=>a+(b-a)*k;
+const sm = (a,b,x)=>{const k=clamp((x-a)/(b-a));return k*k*(3-2*k);};
+const lin = (a,b,x)=>clamp((x-a)/(b-a));
+const eOut = k=>1-Math.pow(1-k,3);
+const eInOut = k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+const eBack = k=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(k-1,3)+c1*Math.pow(k-1,2);};
+const rnd = (s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;})(12345);
+const V = (x,y,z)=>new THREE.Vector3(x,y,z);
+
+/* ============================== script ============================== */
+const SCENES = [
+ {t0:0,    t1:4.6,  text:"You hit play on a voice memo, sure it'll sound like you."},
+ {t0:4.6,  t1:6.2,  text:"Slice your head open."},
+ {t0:6.2,  t1:9.0,  text:"It won't: you've never heard your real voice."},
+ {t0:9.0,  t1:13.4, text:"Talking shakes your skull, and that bone route adds deep, low tones."},
+ {t0:13.4, t1:17.6, text:"A mic only catches the air route, the voice everyone else hears."},
+ {t0:17.6, t1:22.4, text:"In twenty thirteen, Hughes and Harrison played eighty people voices counting to ten."},
+ {t0:22.4, t1:25.6, text:"Unknowingly, they scored their own recordings above strangers'."},
+ {t0:25.6, t1:29.8, text:"That cringe voice is how everyone hears you, and you secretly like it."},
+ {t0:29.8, t1:32.6, text:"Do you skip your own voice notes?"},
+];
+const DUR = 32.6;
+// word timings
+const WORDS = [];
+for (const s of SCENES){
+  const ws = s.text.split(/\s+/);
+  const weight = ws.map(w=>Math.max(2,w.replace(/[^\w']/g,'').length)+(/[.,:?!]$/.test(w)?4:0));
+  const tot = weight.reduce((a,b)=>a+b,0);
+  let t = s.t0+0.25; const span = (s.t1-s.t0)-0.55;
+  ws.forEach((w,i)=>{const d=weight[i]/tot*span; WORDS.push({w:w.replace(/[.,:!]+$/,'').replace(/\.\.\.$/,''),t0:t,t1:t+d}); t+=d;});
+}
+
+/* ============================== renderer ============================== */
+const out = document.getElementById('out');
+const octx = out.getContext('2d');
+const glc = document.createElement('canvas');
+const renderer = new THREE.WebGLRenderer({canvas:glc, antialias:false, preserveDrawingBuffer:true, powerPreference:'high-performance'});
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.localClippingEnabled = false;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#cdbb97');
+const camera = new THREE.PerspectiveCamera(30, W0/H0, 0.5, 400);
+const camTarget = new THREE.Vector3();
+
+let RW=540, RH=960;
+let rtColor, rtId, depthTex;
+function setRenderSize(w,h){
+  RW=w; RH=h;
+  renderer.setPixelRatio(1); renderer.setSize(w,h,false);
+  out.width=w; out.height=h;
+  rtColor?.dispose(); rtId?.dispose(); depthTex?.dispose();
+  rtColor = new THREE.WebGLRenderTarget(w,h,{samples:4, type:THREE.UnsignedByteType});
+  rtColor.texture.colorSpace = THREE.SRGBColorSpace;
+  depthTex = new THREE.DepthTexture(w,h); depthTex.type = THREE.UnsignedIntType;
+  rtId = new THREE.WebGLRenderTarget(w,h,{depthTexture:depthTex, minFilter:THREE.NearestFilter, magFilter:THREE.NearestFilter});
+  post.uniforms.px.value.set(1/w,1/h);
+  post.uniforms.lw.value = Math.max(2, w/1080*6.5);
+  camera.aspect = w/h; camera.updateProjectionMatrix();
+}
+
+/* lights */
+const hemi = new THREE.HemisphereLight('#fff6e6','#b49d78',1.35); scene.add(hemi);
+const sun = new THREE.DirectionalLight('#fff3dd', 2.3);
+sun.position.set(-14,26,30); sun.target.position.set(2,-6,0); scene.add(sun, sun.target);
+sun.castShadow = true; sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-26,right:26,top:26,bottom:-26,near:5,far:90});
+sun.shadow.bias=-0.0006; sun.shadow.normalBias=0.03; sun.shadow.radius=4;
+
+/* ============================== textures & materials ============================== */
+function canvasTex(w,h,draw,repeat){
+  const c=document.createElement('canvas'); c.width=w; c.height=h; draw(c.getContext('2d'),w,h);
+  const t=new THREE.CanvasTexture(c); t.colorSpace=THREE.SRGBColorSpace; t.anisotropy=8;
+  if(repeat){t.wrapS=t.wrapT=THREE.RepeatWrapping; t.repeat.set(repeat[0],repeat[1]);}
+  return t;
+}
+const grad = new THREE.DataTexture(new Uint8Array([120,190,255]),3,1,THREE.RedFormat);
+grad.minFilter=grad.magFilter=THREE.NearestFilter; grad.needsUpdate=true;
+const hatchTex = canvasTex(64,64,(g)=>{g.fillStyle='#fff';g.fillRect(0,0,64,64);g.strokeStyle='rgba(40,40,60,.16)';g.lineWidth=9;
+  for(const o of[-64,0,64]){g.beginPath();g.moveTo(o,64);g.lineTo(o+64,0);g.stroke();}},[3,3]);
+const MATS=[];
+function toon(color,opts={}){
+  const m=new THREE.MeshToonMaterial({color,gradientMap:grad,map:opts.hatch?hatchTex:(opts.map||null),side:opts.side||THREE.FrontSide});
+  m.userData.base=new THREE.Color(color); MATS.push(m); return m;
+}
+function pair(color,side){ return [toon(color,{hatch:true}), toon(side||new THREE.Color(color).multiplyScalar(.72))]; }
+
+const wallTex = canvasTex(256,256,(g,w,h)=>{
+  g.fillStyle='#d6c4a0';g.fillRect(0,0,w,h);
+  for(let i=0;i<1400;i++){g.fillStyle=`rgba(${120+rnd()*60|0},${100+rnd()*40|0},70,${rnd()*.05})`;g.fillRect(rnd()*w,rnd()*h,2+rnd()*5,2+rnd()*5);}
+  g.fillStyle='#b8a37d';
+  for(let y=0;y<4;y++)for(let x=0;x<4;x++){g.beginPath();g.arc(32+x*64,32+y*64,7,0,7);g.fill();}
+},[30,14]);
+const floorTex = canvasTex(256,256,(g,w,h)=>{
+  g.fillStyle='#cbb68f';g.fillRect(0,0,w,h);
+  for(let i=0;i<1600;i++){g.fillStyle=`rgba(${110+rnd()*70|0},${90+rnd()*50|0},60,${rnd()*.06})`;g.fillRect(rnd()*w,rnd()*h,2+rnd()*7,2+rnd()*7);}
+  g.strokeStyle='#a48c63';g.lineWidth=4;g.strokeRect(0,0,w,h);
+},[24,14]);
+/* ============================== room ============================== */
+const room = new THREE.Group(); scene.add(room);
+const wall = new THREE.Mesh(new THREE.PlaneGeometry(180,84), new THREE.MeshLambertMaterial({map:wallTex}));
+wall.position.set(0,FLOOR+42,WALLZ); wall.receiveShadow=true; room.add(wall);
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(180,100), new THREE.MeshLambertMaterial({map:floorTex}));
+floor.rotation.x=-PI/2; floor.position.set(0,FLOOR,WALLZ+50); floor.receiveShadow=true; room.add(floor);
+const base = new THREE.Mesh(new THREE.BoxGeometry(180,1.1,0.5), new THREE.MeshLambertMaterial({color:'#c2ad86'}));
+base.position.set(0,FLOOR+0.55,WALLZ+0.25); base.receiveShadow=true; room.add(base);
+for(const m of [wall,floor,base]) m.userData.room=true;
+
+/* ============================== geometry helpers ============================== */
+function shapeFrom(pts,holes=[]){
+  const s=new THREE.Shape(pts.map(p=>new THREE.Vector2(p[0],p[1])));
+  for(const h of holes){ s.holes.push(new THREE.Path(h.map(p=>new THREE.Vector2(p[0],p[1])))); }
+  return s;
+}
+function ext(pts,mats,{depth=.5,z=0,holes=[]}={}){
+  const g=new THREE.ExtrudeGeometry(shapeFrom(pts,holes),{depth,bevelEnabled:false,curveSegments:16});
+  g.translate(0,0,z-depth);
+  const m=new THREE.Mesh(g,mats); m.castShadow=true; m.receiveShadow=true; return m;
+}
+function ellipsePts(cx,cy,rx,ry,rot=0,n=24){const a=[];for(let i=0;i<n;i++){const t=i/n*PI*2;const x=Math.cos(t)*rx,y=Math.sin(t)*ry;a.push([cx+x*Math.cos(rot)-y*Math.sin(rot),cy+x*Math.sin(rot)+y*Math.cos(rot)]);}return a;}
+class Helix extends THREE.Curve{constructor(n,R){super();this.n=n;this.R=R;}getPoint(t,o=new THREE.Vector3()){const a=t*PI*2*this.n;return o.set(t,Math.cos(a)*this.R,Math.sin(a)*this.R);}}
+const mesh=(g,m,cast=true)=>{const x=new THREE.Mesh(g,m);x.castShadow=cast;x.receiveShadow=true;return x;};
+
+/* ============================== shared bits ============================== */
+const RED='#e2402f', BLUE='#5ec8ff', ORG='#ff8c1a', YEL='#ffcc33', DBLUE='#3d8fe0';
+function rrect(x,y,w,h,r,n=6){const p=[];const c=[[x+w-r,y+h-r,0],[x+r,y+h-r,PI/2],[x+r,y+r,PI],[x+w-r,y+r,PI*1.5]];for(const[cx,cy,a0]of c)for(let i=0;i<=n;i++){const a=a0+i/n*PI/2;p.push([cx+Math.cos(a)*r,cy+Math.sin(a)*r]);}return p;}
+const ballGeo=new THREE.IcosahedronGeometry(1,2);
+const brainTex = canvasTex(256,256,(g,w,h)=>{ g.fillStyle='#fff';g.fillRect(0,0,w,h); g.strokeStyle='rgba(150,40,70,.5)'; g.lineWidth=8; g.lineCap='round';
+  for(let i=0;i<11;i++){ let x=rnd()*w, y=rnd()*h; g.beginPath(); g.moveTo(x,y); for(let j=0;j<4;j++){ const nx=x+(rnd()-.5)*110, ny=y+(rnd()-.5)*110; g.quadraticCurveTo(x+(rnd()-.5)*80,y+(rnd()-.5)*80,nx,ny); x=nx; y=ny; } g.stroke(); } },[0.45,0.45]);
+
+/* ============================== this Short: why your recorded voice sounds wrong (bone vs air conduction; Hughes & Harrison 2013) ============================== */
+const V2=(x,y)=>new THREE.Vector2(x,y);
+const fract=x=>x-Math.floor(x);
+const LF=s=>`${s}px "Lilita One", Impact, sans-serif`;
+const PINK='#f2a0b4', PINKD='#c9708a', BONE='#f6efe2', BONED='#cfc5b2', AIRC='#5ec8ff', BONEC='#ff8c1a';
+const put=(par,m,x,y,z)=>{ m.position.set(x,y,z); par.add(m); return m; };
+const boxM=(w,h,d,mats)=>mesh(new THREE.BoxGeometry(w,h,d),mats);
+const cutBox=(w,h,d,c,cd)=>{ const [hm,sm2]=pair(c,cd); return boxM(w,h,d,[sm2,sm2,sm2,sm2,hm,sm2]); };
+const circ=(cx,cy,r,n=40)=>ellipsePts(cx,cy,r,r,0,n);
+const _up=new THREE.Vector3(0,1,0);
+function placeRod(m,a,b,baseLen){ m.position.copy(a).add(b).multiplyScalar(0.5); const d=b.clone().sub(a); const L=d.length(); m.quaternion.setFromUnitVectors(_up,d.normalize()); m.scale.set(1,L/baseLen,1); }
+const spiralPts=(cx,cy,r0,turns,n,z)=>{ const a=[]; for(let i=0;i<=n;i++){ const u=i/n; const an=u*turns*PI*2; const r=r0*(1-u*0.78); a.push(V(cx+Math.cos(an)*r,cy+Math.sin(an)*r,z)); } return a; };
+
+/* voice-memo screen */
+const memoTex = canvasTex(128,256,(g,w,h)=>{ g.fillStyle='#fffaf0'; g.fillRect(0,0,w,h);
+  g.fillStyle='#e2402f'; g.beginPath(); g.arc(64,40,16,0,7); g.fill();
+  g.fillStyle='#2b2420'; g.fillRect(20,70,88,8);
+  for(let i=0;i<20;i++){ const hh=8+Math.abs(Math.sin(i*1.7)*Math.cos(i*0.6))*46; g.fillStyle=i<8?'#e2402f':'#93a7c4'; g.fillRect(12+i*5.3,140-hh/2,3.4,hh); }
+  g.fillStyle='#2b2420'; g.beginPath(); g.arc(64,212,24,0,7); g.fill(); g.fillStyle='#fffaf0'; g.beginPath(); g.moveTo(56,199); g.lineTo(56,225); g.lineTo(77,212); g.closePath(); g.fill(); });
+
+/* ---------- the speaker: bust at a desk, sagittal head cutaway ---------- */
+const HD=V(0,FLOOR+13.2,1.0), HR=3.4, HSY=1.1;
+const LAR=[-0.65,-5.0], COCH=[0.95,-1.2];
+const ringPt=a=>{ const r=HR-0.375; return V(Math.cos(a)*r,Math.sin(a)*r*HSY,.36); };
+const boneC=new THREE.CatmullRomCurve3([V(LAR[0],LAR[1],.36),V(-1.1,-3.4,.36),V(-2.3,-2.5,.36),ringPt(PI*1.12),ringPt(PI*0.86),ringPt(PI*0.62),ringPt(PI*0.4),ringPt(PI*0.16),ringPt(-PI*0.1),V(1.9,-1.75,.36),V(COCH[0]+0.35,COCH[1],.36)]);
+const airC=new THREE.CatmullRomCurve3([V(-3.0,-1.65,.5),V(-5.0,-1.2,2.6),V(-3.4,-0.4,4.7),V(-0.6,-0.5,4.7),V(0.8,-0.7,3.6),V(COCH[0],COCH[1],.6)]);
+function makeHead(){
+  const P={}; const g=new THREE.Group(); g.position.copy(HD); P.g=g;
+  const hg=new THREE.Group(); g.add(hg); P.hg=hg;
+  const skin='#f2b98f', skinD='#c98b62', hair='#3b2a20';
+  const back=mesh(new THREE.SphereGeometry(HR,56,36,PI,PI),toon(skin)); back.scale.y=HSY; hg.add(back);
+  const hb=mesh(new THREE.SphereGeometry(HR*1.04,48,16,PI,PI,0,1.1),toon(hair)); hb.scale.y=HSY; hb.rotation.z=-0.45; hg.add(hb);
+  const sec=new THREE.Group(); hg.add(sec); P.sec=sec;
+  const el=(r,n=64)=>ellipsePts(0,0,r,r*HSY,0,n);
+  sec.add(ext(el(HR),pair(skin,skinD),{depth:.02,z:.012,holes:[el(HR-0.25)]}));
+  P.boneM=toon(BONE,{hatch:true}); P.boneBase=new THREE.Color(BONE);
+  sec.add(ext(el(HR-0.25),[P.boneM,toon(BONED)],{depth:.02,z:.014,holes:[el(HR-0.5)]}));
+  sec.add(ext(el(HR-0.5),[toon('#ead9bd'),toon('#cdbb9c')],{depth:.02,z:.006}));
+  sec.add(ext(ellipsePts(0.0,1.2,2.3,1.55,0,56),[toon(PINK,{map:brainTex}),toon(PINKD)],{depth:.02,z:.03}));
+  // mouth + throat, tongue, jaw bone
+  sec.add(ext([[-2.95,-1.25],[-1.2,-1.3],[-0.45,-2.0],[-0.35,-4.6],[-0.4,-6.6],[-0.95,-6.6],[-0.95,-2.7],[-1.5,-2.15],[-2.6,-2.05]],[toon('#8a2f3a'),toon('#5e1f27')],{depth:.02,z:.04}));
+  sec.add(ext(ellipsePts(-1.95,-1.9,0.8,0.28,0.05,28),[toon('#e2707f'),toon('#b04a5a')],{depth:.02,z:.05}));
+  sec.add(ext([[-2.5,-2.3],[-1.45,-2.42],[-1.2,-2.95],[-1.9,-2.9]],[P.boneM,toon(BONED)],{depth:.02,z:.05}));
+  // spine bones behind the throat
+  for(let i=0;i<4;i++) sec.add(ext(rrect(0.05,-3.0-i*0.95,0.9,0.75,0.15),[P.boneM,toon(BONED)],{depth:.02,z:.045}));
+  // vocal cords (vibrate)
+  P.vc=[]; for(const s of[1,-1]){ const vg=new THREE.Group(); vg.position.set(s>0?-0.95:-0.4,LAR[1],.08); sec.add(vg); P.vc.push(vg);
+    vg.add(ext([[0,0.12],[s*0.27,0.0],[0,-0.12]],[toon('#e2402f'),toon('#a82a1f')],{depth:.02,z:.0})); }
+  // inner ear: temporal bone + cochlea spiral
+  sec.add(ext(ellipsePts(COCH[0],COCH[1],0.9,0.78,0,32),[P.boneM,toon(BONED)],{depth:.02,z:.06}));
+  P.cochM=toon('#ff7fa0'); P.cochBase=new THREE.Color('#ff7fa0');
+  P.coch=mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(spiralPts(COCH[0],COCH[1],0.58,2.5,60,.2)),80,.09,8,false),P.cochM); sec.add(P.coch);
+  // vibration beads: bone route (orange, big) and air route (blue, small)
+  P.bb=new THREE.InstancedMesh(ballGeo,toon(BONEC),16); P.ab=new THREE.InstancedMesh(ballGeo,toon(AIRC),12);
+  for(const p of[P.bb,P.ab]){ p.instanceMatrix.setUsage(THREE.DynamicDrawUsage); sec.add(p); }
+  // neck + torso
+  const NY=-HR*HSY-1.2, NH=3.3;
+  const nb=mesh(new THREE.CylinderGeometry(1.15,1.2,NH,24,1,false,PI/2,PI),toon(skin)); nb.position.set(0.2,NY,0); hg.add(nb);
+  sec.add(ext([[-0.95,NY+NH/2+0.4],[1.35,NY+NH/2+0.4],[1.4,NY-NH/2],[-1.0,NY-NH/2]],pair(skin,skinD),{depth:.02,z:.004}));
+  const torso=mesh(new THREE.CapsuleGeometry(2.0,4.6,8,24),toon('#e2402f')); torso.rotation.z=PI/2; torso.scale.z=0.8; torso.position.set(0.3,NY-NH/2-1.6,-0.2); hg.add(torso);
+  const collar=mesh(new THREE.TorusGeometry(1.25,.22,8,28),toon('#ffcc33')); collar.rotation.x=PI/2; collar.position.set(0.2,NY-NH/2+0.15,0); hg.add(collar);
+  // face half (lifts off for the cutaway)
+  const front=new THREE.Group(); hg.add(front); P.front=front;
+  const fh=mesh(new THREE.SphereGeometry(HR,56,36,0,PI),toon(skin)); fh.scale.y=HSY; front.add(fh);
+  const hf=mesh(new THREE.SphereGeometry(HR*1.04,48,16,0,PI,0,1.1),toon(hair)); hf.scale.y=HSY; hf.rotation.z=-0.45; front.add(hf);
+  const nf=mesh(new THREE.CylinderGeometry(1.15,1.2,NH,24,1,false,-PI/2,PI),toon(skin)); nf.position.set(0.2,NY,0); front.add(nf);
+  const ew=mesh(new THREE.SphereGeometry(.62,20,14),toon('#fffaf0')); ew.position.set(-2.5,0.75,2.0); front.add(ew);
+  P.pupil=mesh(new THREE.SphereGeometry(.3,16,10),toon('#2b2420')); P.pupil.position.set(-2.95,0.72,2.25); front.add(P.pupil);
+  const chk=mesh(new THREE.SphereGeometry(.42,16,10),toon('#f28a7a')); chk.scale.set(1,.7,.4); chk.position.set(-2.35,-0.45,2.35); front.add(chk);
+  P.brow=mesh(new THREE.BoxGeometry(.75,.12,.12),toon(hair)); P.brow.position.set(-2.62,1.6,2.05); P.brow.rotation.set(0,-.75,-.12); front.add(P.brow);
+  const mo=new THREE.CatmullRomCurve3([V(-3.05,-1.35,1.3),V(-2.75,-1.5,1.65),V(-2.35,-1.35,1.95)]); P.smile=mesh(new THREE.TubeGeometry(mo,16,.1,6,false),toon('#7a2a1a'),false); front.add(P.smile);
+  const mc=new THREE.CatmullRomCurve3([V(-3.1,-1.45,1.25),V(-2.95,-1.3,1.45),V(-2.75,-1.5,1.65),V(-2.55,-1.3,1.82),V(-2.35,-1.5,1.98)]); P.grim=mesh(new THREE.TubeGeometry(mc,24,.1,6,false),toon('#7a2a1a'),false); front.add(P.grim);
+  const nose=mesh(new THREE.SphereGeometry(.55,20,14),toon(skin)); nose.scale.set(1.35,1.0,1.0); nose.position.set(-HR-0.05,-0.1,0.4); front.add(nose);
+  const ear=mesh(new THREE.SphereGeometry(.6,20,14),toon(skinD)); ear.scale.set(0.75,1.2,0.35); ear.position.set(0.75,-0.55,3.2); front.add(ear);
+  const ear2=mesh(new THREE.SphereGeometry(.3,16,10),toon('#a8664a')); ear2.scale.set(0.8,1.2,0.3); ear2.position.set(0.72,-0.6,3.42); front.add(ear2);
+  // arm (rebuilt every frame)
+  P.hand=mesh(new THREE.SphereGeometry(.75,20,14),toon(skin)); P.hand.scale.set(1,1.1,1.2); g.add(P.hand);
+  P.arm=mesh(new THREE.CapsuleGeometry(.62,4,6,14),toon('#e2402f')); g.add(P.arm);
+  return P;
+}
+const HE=makeHead(); scene.add(HE.g);
+
+/* ---------- desk, phone with a voice memo, microphone, a friend listening ---------- */
+const DESK=new THREE.Group(); scene.add(DESK);
+put(DESK,cutBox(40,3,10,'#e8b43c','#b98724'),-10,FLOOR+1.5,1.5);
+const PHN=new THREE.Group(); PHN.position.set(-6.6,FLOOR+5.4,4.6); PHN.rotation.set(-0.15,0.35,0); scene.add(PHN);
+{ const dk=toon('#2b2420'); PHN.add(boxM(2.3,4.4,0.32,[dk,dk,dk,dk,dk,dk])); PHN.userData.scr=toon('#ffffff',{map:memoTex});
+  PHN.add(put(new THREE.Group(),boxM(2.0,4.0,0.04,[dk,dk,dk,dk,PHN.userData.scr,dk]),0,0,0.17));
+  put(PHN,boxM(1.6,0.5,1.6,toon('#93a7c4')),0,-2.3,-0.9); }
+const MIC=new THREE.Group(); MIC.position.set(-8.2,FLOOR+3,2.0); scene.add(MIC);
+{ const st=toon('#2b2420'); put(MIC,mesh(new THREE.CylinderGeometry(1.4,1.6,0.4,28),st),0,0.2,0);
+  put(MIC,mesh(new THREE.CylinderGeometry(.2,.2,7.6,12),st),0,4.0,0);
+  const head=new THREE.Group(); head.position.set(0,8.6,0); head.rotation.z=-0.6; MIC.add(head);
+  const grille=mesh(new THREE.CapsuleGeometry(1.0,1.5,8,24),toon('#c3cfdc',{hatch:true})); grille.position.y=1.2; head.add(grille);
+  put(head,mesh(new THREE.CylinderGeometry(.75,.55,2.2,24),toon('#93a7c4')),0,-0.9,0);
+  put(head,mesh(new THREE.TorusGeometry(1.02,.12,8,28),toon('#e8b43c')),0,1.2,0).rotation.x=PI/2; }
+const FR=V(-24,FLOOR+13.2,1.0);
+const FRD=new THREE.Group(); FRD.position.copy(FR); scene.add(FRD);
+{ const skin='#c98b62'; const h=mesh(new THREE.SphereGeometry(3.1,40,28),toon(skin)); h.scale.y=1.08; FRD.add(h);
+  const hr=mesh(new THREE.SphereGeometry(3.25,40,16,0,PI*2,0,1.15),toon('#e8b43c')); hr.rotation.z=0.5; FRD.add(hr);
+  const ew=mesh(new THREE.SphereGeometry(.55,18,12),toon('#fffaf0')); ew.position.set(2.35,0.6,1.75); FRD.add(ew);
+  const pu=mesh(new THREE.SphereGeometry(.27,14,10),toon('#2b2420')); pu.position.set(2.75,0.58,1.95); FRD.add(pu);
+  const mo=new THREE.CatmullRomCurve3([V(2.3,-1.35,1.75),V(2.65,-1.55,1.45),V(2.95,-1.35,1.1)]); FRD.add(mesh(new THREE.TubeGeometry(mo,16,.1,6,false),toon('#7a2a1a'),false));
+  const ns=mesh(new THREE.SphereGeometry(.5,16,12),toon(skin)); ns.position.set(3.1,-0.1,0.5); FRD.add(ns);
+  const ear=mesh(new THREE.SphereGeometry(.6,16,12),toon('#a8664a')); ear.scale.set(0.75,1.2,0.35); ear.position.set(-0.4,-0.4,2.95); FRD.add(ear);
+  put(FRD,mesh(new THREE.CylinderGeometry(1.1,1.2,3.0,20),toon(skin)),0,-4.4,0);
+  const to=mesh(new THREE.CapsuleGeometry(1.9,4.4,8,20),toon('#a7c47e')); to.rotation.z=PI/2; to.scale.z=0.8; to.position.set(0,-7.6,-0.2); FRD.add(to); }
+
+/* ---------- the giant sliced ear: two routes into the cochlea ---------- */
+const EA=V(36,FLOOR,1.0);
+function makeEar(){
+  const P={}; const g=new THREE.Group(); g.position.copy(EA); P.g=g;
+  put(g,cutBox(30,4,7,'#93a7c4','#6f819b'),0,2,-0.5);
+  // skull bone: a thick hatched slab with a pillar down to the cochlea
+  P.boneM=toon(BONE,{hatch:true});
+  g.add(ext([[-6,14.5],[13,14.5],[13,17.5],[-6,17.5]],[P.boneM,toon(BONED)],{depth:2.5,z:1.0}));
+  g.add(ext([[6.2,8],[9.8,8],[9.8,14.6],[6.2,14.6]],[P.boneM,toon(BONED)],{depth:2.5,z:1.0}));
+  g.add(ext([[-5,4],[13,4],[13,5.2],[-5,5.2]],[P.boneM,toon(BONED)],{depth:2.5,z:1.0}));
+  // ear canal walls (skin) + outer ear
+  for(const y of[10.6,5.6]) g.add(ext([[-13,y],[-3.2,y],[-3.2,y+0.8],[-13,y+0.8]],pair('#f2b98f','#c98b62'),{depth:2.2,z:1.0}));
+  g.add(ext([[-13.2,12],[-12.2,12.6],[-11.6,14.5],[-12.6,16.2],[-14.4,15.6],[-15,13],[-14.6,11.4]],pair('#f2b98f','#c98b62'),{depth:1.2,z:0.6}));
+  g.add(ext([[-14.6,4.8],[-12.2,5.2],[-12.6,3.6],[-14.2,3.2]],pair('#f2b98f','#c98b62'),{depth:1.2,z:0.6}));
+  // eardrum + three ossicles
+  P.drum=mesh(new THREE.CylinderGeometry(2.2,2.2,0.25,32),toon('#ffd9b0')); P.drum.rotation.z=PI/2; P.drum.position.set(-3.0,8.5,0); g.add(P.drum);
+  P.oss=[]; [[-1.8,9.0,0.75],[0.0,8.2,0.65],[1.7,8.6,0.55]].forEach(([x,y,r])=>{ const o=mesh(new THREE.SphereGeometry(r,18,12),toon(BONE,{hatch:true})); o.scale.set(1.3,0.9,0.9); o.position.set(x,y,0.3); g.add(o); P.oss.push(o); });
+  // cochlea spiral
+  P.cochM=toon('#ff7fa0'); P.cochBase=new THREE.Color('#ff7fa0');
+  g.add(mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(spiralPts(5.6,8.6,3.0,2.6,120,0.6)),200,.42,12,false),P.cochM));
+  g.add(ext(circ(5.6,8.6,3.6,48),[toon('#f7d8c4'),toon('#d8b49c')],{depth:.3,z:0.1}));
+  // bead streams
+  P.air=new THREE.InstancedMesh(ballGeo,toon(AIRC),20); P.bone=new THREE.InstancedMesh(ballGeo,toon(BONEC),12);
+  for(const p of[P.air,P.bone]){ p.instanceMatrix.setUsage(THREE.DynamicDrawUsage); g.add(p); }
+  P.airC=new THREE.CatmullRomCurve3([V(-17,9,1.2),V(-8,9,1.2),V(-3.3,9,1.2),V(-1.8,9.3,1.6),V(0,8.5,1.6),V(1.7,8.8,1.6),V(3.2,8.6,1.6),V(5.6,8.6,1.6)]);
+  P.boneC=new THREE.CatmullRomCurve3([V(-4,16,1.6),V(3,16,1.6),V(8,15.6,1.6),V(8,11,1.6),V(6.6,9.2,1.6),V(5.6,8.6,1.6)]);
+  return P;
+}
+const EAR=makeEar(); scene.add(EAR.g);
+
+/* ---------- the 2013 study: 80 listeners on risers, a speaker, two score bars ---------- */
+const SD=V(-58,FLOOR,1.0);
+function makeStudy(){
+  const P={}; const g=new THREE.Group(); g.position.copy(SD); P.g=g;
+  put(g,cutBox(34,2.5,12,'#e8b43c','#b98724'),0,1.25,0);
+  for(let r=0;r<4;r++) put(g,cutBox(17,1+r*1.0,2.4,'#c3cfdc','#93a7c4'),-4,2.5+(1+r)*0.5,3.6-r*2.4);
+  const cols=['#e2402f','#3d8fe0','#a7c47e','#ff8c1a','#9b7be0','#5ec8ff','#ffcc33'];
+  P.body=new THREE.InstancedMesh(new THREE.CapsuleGeometry(.36,.55,4,10),toon('#ffffff'),80);
+  P.head=new THREE.InstancedMesh(new THREE.SphereGeometry(.4,14,10),toon('#ffffff'),80);
+  P.pp=[]; for(let i=0;i<80;i++){ const r=Math.floor(i/20), k=i%20; const row=r, x=-4+(k%10-4.5)*1.55+(Math.floor(k/10)?0.0:0), zz=3.6-row*2.4+(Math.floor(k/10)?-0.6:0.55);
+    const y=2.5+(1+row)*1.0; P.pp.push({x:x+(Math.floor(k/10)?0.75:0),y,z:zz,order:i,c:cols[(i*3)%7],sk:['#f2b98f','#c98b62','#8a5a3c','#f6d3b3'][i%4]});
+    P.body.setColorAt(i,new THREE.Color(P.pp[i].c)); P.head.setColorAt(i,new THREE.Color(P.pp[i].sk)); }
+  for(const p of[P.body,P.head]){ p.instanceMatrix.setUsage(THREE.DynamicDrawUsage); g.add(p); }
+  // speaker cabinet
+  const sp=new THREE.Group(); sp.position.set(-17,2.5,3.5); g.add(sp); P.spk=sp;
+  sp.add(put(new THREE.Group(),cutBox(4,7,3.2,'#2b2420','#1d1916'),0,3.5,0));
+  P.cones=[]; for(const [y,r] of[[5.0,1.3],[2.0,1.0]]){ const c=mesh(new THREE.CylinderGeometry(r,r*0.4,0.5,28),toon('#93a7c4')); c.rotation.x=PI/2; c.position.set(0,y,1.7); sp.add(c); P.cones.push(c);
+    const d=mesh(new THREE.SphereGeometry(r*0.3,14,10),toon('#e8b43c')); d.position.set(0,y,1.9); sp.add(d); }
+  // score bars
+  P.b1=cutBox(3,1,3,'#93a7c4','#6f819b'); put(g,P.b1,9,3,1.5);
+  P.b2=cutBox(3,1,3,'#ffcc33','#c99a1f'); put(g,P.b2,14,3,1.5);
+  return P;
+}
+const STD=makeStudy(); scene.add(STD.g);
+const _m0=new THREE.Matrix4();
+
+/* ============================== ID / edge post ============================== */
+const idMat=new THREE.ShaderMaterial({uniforms:{uId:{value:new THREE.Vector4()}},
+  vertexShader:`#include <common>\nvoid main(){\n#include <begin_vertex>\n#include <project_vertex>\n}`,
+  fragmentShader:`uniform vec4 uId; void main(){ gl_FragColor=uId; }`});
+let idPass=false, idCounter=1;
+const roomIdPass=new THREE.Vector4();
+scene.traverse(o=>{ if(o.isMesh){ const id=idCounter++; o.userData.idv=new THREE.Vector4((id&255)/255,((id>>8)&255)/255,0.5,o.userData.room?0:1);
+  o.onBeforeRender=(r,s,c,g,mat)=>{ if(idPass){ idMat.uniforms.uId.value.copy(o.userData.idv); idMat.uniformsNeedUpdate=true; } }; }});
+const post=new THREE.ShaderMaterial({uniforms:{tColor:{value:null},tId:{value:null},tDepth:{value:null},px:{value:new THREE.Vector2()},lw:{value:2},near:{value:.5},far:{value:400},lineCol:{value:new THREE.Color('#231f24').convertSRGBToLinear()},dbg:{value:0}},
+  vertexShader:`varying vec2 vUv; void main(){vUv=uv; gl_Position=vec4(position.xy,0.,1.);}`,
+  fragmentShader:`varying vec2 vUv; uniform sampler2D tColor,tId,tDepth; uniform vec2 px; uniform float lw,near,far; uniform vec3 lineCol; uniform float dbg;
+  float L(vec2 uv){float d=texture2D(tDepth,uv).r; float z=d*2.-1.; return 2.*near*far/(far+near-z*(far-near));}
+  void main(){ vec4 c=texture2D(tColor,vUv); vec4 i0=texture2D(tId,vUv); float d0=L(vUv); float e=0.;
+    for(int k=0;k<16;k++){ float a=float(k)*0.785398+(k>7?0.3927:0.); vec2 o=vec2(cos(a),sin(a))*px*lw*(k>7?0.55:1.); vec4 i1=texture2D(tId,vUv+o); float d1=L(vUv+o);
+      if(distance(i1.rgb,i0.rgb)>0.002){ if(d0<=d1+0.0005) e+=1.; }
+      else if(i0.a>0.5 && d1-d0>0.035+0.006*d0) e+=1.; }
+    e=clamp(e/3.,0.,1.); vec3 lc=mix(c.rgb,lineCol,e); if(dbg>0.5){lc=i0.rgb*vec3(20.,20.,1.);} if(dbg>1.5){lc=vec3(fract(d0*0.1));} if(dbg>2.5){lc=vec3(e);} if(dbg>3.5){lc=abs(texture2D(tId,vUv+vec2(px.x*lw,0.)).rgb-i0.rgb)*50.;} vec3 sr=mix(lc*12.92,1.055*pow(lc,vec3(1./2.4))-0.055,step(0.0031308,lc)); gl_FragColor=vec4(sr,1.); }`, depthTest:false, depthWrite:false});
+const postScene=new THREE.Scene(); const postCam=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
+postScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),post));
+post.toneMapped=false;
+
+function render3D(){
+  renderer.setRenderTarget(rtColor); renderer.render(scene,camera);
+  idPass=true; scene.overrideMaterial=idMat; const bg=scene.background; scene.background=new THREE.Color(0,0,0);
+  renderer.shadowMap.autoUpdate=false;
+  renderer.setRenderTarget(rtId); renderer.render(scene,camera);
+  renderer.shadowMap.autoUpdate=true;
+  scene.overrideMaterial=null; idPass=false; scene.background=bg;
+  post.uniforms.tColor.value=rtColor.texture; post.uniforms.tId.value=rtId.texture; post.uniforms.tDepth.value=depthTex;
+  post.uniforms.near.value=camera.near; post.uniforms.far.value=camera.far;
+  renderer.setRenderTarget(null); renderer.render(postScene,postCam);
+}
+
+
+/* ============================== state application ============================== */
+const _m=new THREE.Matrix4(), _q=new THREE.Quaternion(), _e=new THREE.Euler(), _v=new THREE.Vector3(), _s=new THREE.Vector3();
+const _c=new THREE.Color(), _z=new THREE.Vector3(0,0,1), _d=new THREE.Vector3();
+const st = {};
+function resetState(){
+  Object.assign(st,{ cut:0, tap:0, cringe:0, bone:0, air:0, vib:0, cords:0, coch:0, mic:0, friend:0, airW:0, boneOff:0, eair:0, ebone:0, ecoch:0, ppl:0, spk:0, b1:0, b2:0, phn:1 });
+}
+const C_HOT=new THREE.Color('#fff3a0'), C_BONE=new THREE.Color('#ffb060'), C_GREY=new THREE.Color('#9a968e');
+const hW=(x,y,z=.4)=>{ HE.g.updateMatrixWorld(true); return HE.hg.localToWorld(V(x,y,z)); };
+const phW=(x=0,y=0,z=0.2)=>{ PHN.updateMatrixWorld(true); return PHN.localToWorld(V(x,y,z)); };
+const eaW=(x,y,z=1.2)=>{ EAR.g.updateMatrixWorld(true); return EAR.g.localToWorld(V(x,y,z)); };
+const sdW=(x,y,z=0.6)=>{ STD.g.updateMatrixWorld(true); return STD.g.localToWorld(V(x,y,z)); };
+const MOUTHW=()=>HD.clone().add(V(-3.9,-1.6,0.6));
+const MICW=V(-7.0,FLOOR+12.0,2.0);
+const FEARW=FR.clone().add(V(-0.4,-0.4,3.0));
+const airMic=new THREE.CatmullRomCurve3([V(-3.9,FLOOR+11.6,1.4),V(-5.2,FLOOR+12.2,2.2),MICW.clone()]);
+const airFr=new THREE.CatmullRomCurve3([V(-3.9,FLOOR+11.6,1.6),V(-9,FLOOR+15.5,5),V(-17,FLOOR+15,5.5),FEARW.clone()]);
+const AIRW=new THREE.InstancedMesh(ballGeo,toon(AIRC),22); AIRW.instanceMatrix.setUsage(THREE.DynamicDrawUsage); AIRW.castShadow=false; scene.add(AIRW);
+const REST=V(-4.4,-9.5,2.9);
+function applyState(t){
+  // head: breathing, skull shake, cutaway
+  const vb=st.vib*(1-st.boneOff);
+  HE.hg.position.set(0.05*vb*Math.sin(t*61), 0.06*Math.sin(t*2.2)+0.05*vb*Math.sin(t*47), 0);
+  const k=st.cut; HE.front.visible=k<0.985; HE.front.position.set(-k*3.0,k*9.5,k*2.5); HE.front.rotation.set(0,k*0.3,k*0.35);
+  HE.smile.visible=st.cringe<0.5; HE.grim.visible=st.cringe>=0.5;
+  HE.brow.rotation.z=-.12-0.45*st.cringe; HE.brow.position.y=1.6+0.2*st.cringe;
+  HE.pupil.scale.setScalar(1-0.35*st.cringe);
+  // arm: rests on the desk, reaches to tap the phone
+  const tp=eInOut(clamp(st.tap)); PHN.updateMatrixWorld(true);
+  const tapL=phW(0,-0.9,0.5).sub(HD); const hand=REST.clone().lerp(tapL,tp); HE.hand.position.copy(hand);
+  placeRod(HE.arm,V(-1.0,-6.6,1.3),hand.clone(),5.24);
+  // bone: glows + vibrates; greys out when the mic ignores it
+  HE.boneM.color.copy(HE.boneBase).lerp(C_BONE,vb*(0.45+0.3*Math.sin(t*30))).lerp(C_GREY,st.boneOff*0.6);
+  HE.vc.forEach((v,i)=>{ v.scale.x=1+st.cords*0.45*Math.sin(t*44+i*PI); });
+  HE.cochM.color.copy(HE.cochBase).lerp(C_HOT,st.coch*(0.5+0.4*Math.sin(t*12)));
+  HE.bb.visible=st.bone>0.001;
+  for(let i=0;i<16;i++){ const u=fract(t*0.42+i/16); const p=boneC.getPoint(u); const s=0.19*clamp(st.bone)*(1-st.boneOff*0.85)*Math.min(1,u*10,(1-u)*10)*(1+0.25*Math.sin(t*20+i)); _m.compose(p,_q.identity(),_s.set(s,s,s)); HE.bb.setMatrixAt(i,_m); }
+  HE.bb.instanceMatrix.needsUpdate=true;
+  HE.ab.visible=st.air>0.001;
+  for(let i=0;i<12;i++){ const u=fract(t*0.8+i/12); const p=airC.getPoint(u); const s=0.13*clamp(st.air)*Math.min(1,u*10,(1-u)*10); _m.compose(p,_q.identity(),_s.set(s,s,s)); HE.ab.setMatrixAt(i,_m); }
+  HE.ab.instanceMatrix.needsUpdate=true;
+  // phone pops, mic + friend pop in
+  PHN.scale.setScalar(Math.max(0.001,st.phn)); PHN.visible=st.phn>0.001;
+  MIC.visible=st.mic>0.001; MIC.scale.setScalar(Math.max(0.001,eBack(clamp(st.mic))));
+  FRD.visible=st.friend>0.001; FRD.scale.setScalar(Math.max(0.001,eBack(clamp(st.friend)))); FRD.rotation.z=0.03*Math.sin(t*2.4);
+  AIRW.visible=st.airW>0.001;
+  for(let i=0;i<22;i++){ const fr=i>=8; const u=fract(t*(fr?0.5:0.9)+(fr?(i-8)/14:i/8)); const p=(fr?airFr:airMic).getPoint(u); const s=0.22*clamp(st.airW)*(fr?clamp(st.friend):clamp(st.mic))*Math.min(1,u*8,(1-u)*8); _m.compose(p,_q.identity(),_s.set(s,s,s)); AIRW.setMatrixAt(i,_m); }
+  AIRW.instanceMatrix.needsUpdate=true;
+  // giant ear
+  EAR.drum.position.x=-3.0+0.12*st.eair*Math.sin(t*50);
+  EAR.oss.forEach((o,i)=>{ o.position.y=[9.0,8.2,8.6][i]+0.1*st.eair*Math.sin(t*40+i*1.3); });
+  EAR.boneM.color.set(BONE).lerp(C_BONE,st.ebone*(0.4+0.3*Math.sin(t*9)));
+  EAR.cochM.color.copy(EAR.cochBase).lerp(C_HOT,st.ecoch*(0.45+0.35*Math.sin(t*10)));
+  EAR.air.visible=st.eair>0.001;
+  for(let i=0;i<20;i++){ const u=fract(t*0.7+i/20); const p=EAR.airC.getPoint(u); const s=0.32*clamp(st.eair)*Math.min(1,u*10,(1-u)*10); _m.compose(p,_q.identity(),_s.set(s,s,s)); EAR.air.setMatrixAt(i,_m); }
+  EAR.air.instanceMatrix.needsUpdate=true;
+  EAR.bone.visible=st.ebone>0.001;
+  for(let i=0;i<12;i++){ const u=fract(t*0.3+i/12); const p=EAR.boneC.getPoint(u); const s=0.62*clamp(st.ebone)*Math.min(1,u*8,(1-u)*8)*(1+0.2*Math.sin(t*6+i)); _m.compose(p,_q.identity(),_s.set(s,s,s)); EAR.bone.setMatrixAt(i,_m); }
+  EAR.bone.instanceMatrix.needsUpdate=true;
+  // study: listeners pop in, speaker pulses, bars grow
+  for(let i=0;i<80;i++){ const P=STD.pp[i]; const kk=clamp(st.ppl-i); const s=Math.max(0.001,eBack(kk)); const bob=0.08*st.spk*Math.sin(t*8+i);
+    _m.compose(_v.set(P.x,P.y+0.63*s+bob,P.z),_q.identity(),_s.set(s,s,s)); STD.body.setMatrixAt(i,_m);
+    _m.compose(_v.set(P.x,P.y+1.45*s+bob,P.z),_q.identity(),_s.set(s,s,s)); STD.head.setMatrixAt(i,_m); }
+  STD.body.instanceMatrix.needsUpdate=true; STD.head.instanceMatrix.needsUpdate=true;
+  STD.cones.forEach((c,i)=>{ const s=1+0.12*st.spk*Math.abs(Math.sin(t*16+i)); c.scale.set(s,1,s); });
+  const h1=Math.max(0.02,5*eOut(clamp(st.b1))), h2=Math.max(0.02,8*eOut(clamp(st.b2)));
+  STD.b1.scale.y=h1; STD.b1.position.y=2.5+h1/2; STD.b2.scale.y=h2; STD.b2.position.y=2.5+h2/2;
+}
+/* ============================== camera helpers ============================== */
+function syncCam(){camera.lookAt(camTarget);camera.updateMatrixWorld(true);}
+function cam(p,tg){camera.position.copy(p);camTarget.copy(tg);syncCam();}
+function camL(p0,t0,p1,t1,k){k=eInOut(clamp(k));camera.position.lerpVectors(p0,p1,k);camTarget.lerpVectors(t0,t1,k);syncCam();}
+const orbitCam=(tg,dist,yaw,pitch)=>V(tg.x+Math.sin(yaw)*Math.cos(pitch)*dist, tg.y+Math.sin(pitch)*dist, tg.z+Math.cos(yaw)*Math.cos(pitch)*dist);
+function proj(v){ _v.copy(v).project(camera); return {x:(_v.x*.5+.5)*W0, y:(-_v.y*.5+.5)*H0}; }
+/* ============================== 2D overlay drawing ============================== */
+const OV=[]; // overlay draw calls collected each frame: functions(ctx)
+const INK='#2b2420';
+function txt(g,s,x,y,size,fill,{font='Lilita One',stroke=INK,sw=.2,align='center',alpha=1,scale=1,rot=0}={}){
+  g.save(); g.globalAlpha*=alpha; g.translate(x,y); g.rotate(rot); g.scale(scale,scale);
+  g.font=`${size}px "${font}", Impact, sans-serif`; g.textAlign=align; g.textBaseline='middle'; g.lineJoin='round';
+  g.fillStyle=stroke; g.strokeStyle=stroke; g.lineWidth=size*sw*2;
+  g.strokeText(s,0,size*.07); g.fillText(s,0,size*.07);
+  g.strokeText(s,0,0); g.fillStyle=fill; g.fillText(s,0,0); g.restore();
+}
+// kinetic label: typed letters pop in
+function label(s,x,y,size,fill,lt,dur,{type=true,sub=null,subSize=0,subFill='#fff',rot=0}={}){
+  if(!SHOW_LABELS) return; if(lt<0||lt>dur) return; x=clamp(x,size*s.length*0.27+30,W0-size*s.length*0.27-30);
+  OV.push(g=>{
+    const outK = 1-sm(dur-0.25,dur,lt);
+    g.save(); g.translate(x,y); g.rotate(rot); g.scale(outK,outK);
+    g.font=`${size}px "Lilita One", Impact, sans-serif`; const wTot=g.measureText(s).width;
+    if(type){ const items=[]; let cx=-wTot/2; for(let i=0;i<s.length;i++){ const ch=s[i]; const cw=g.measureText(ch).width; const k=clamp((lt-i*0.045)/0.22); if(k>0) items.push([ch,cx+cw/2,eBack(k)]); cx+=cw; }
+      for(const pass of[0,1]) for(const [ch,x,sc] of items){ g.save(); g.translate(x,0); g.scale(sc,sc); g.font=`${size}px "Lilita One", Impact, sans-serif`; g.textAlign='center'; g.textBaseline='middle'; g.lineJoin='round';
+        if(pass===0){ g.fillStyle=INK; g.strokeStyle=INK; g.lineWidth=size*.4; g.strokeText(ch,0,size*.07); g.fillText(ch,0,size*.07); g.strokeText(ch,0,0); } else { g.fillStyle=fill; g.fillText(ch,0,0); } g.restore(); } }
+    else { txt(g,s,0,0,size,fill,{scale:eBack(clamp(lt/0.3))}); }
+    if(sub){ const k=clamp((lt-0.25)/0.25); if(k>0) txt(g,sub,0,size*.78,subSize,subFill,{scale:eBack(k)}); }
+    g.restore();
+  });
+}
+function arrow(x,y,ang,len,col,k=1,bob=0){ if(!SHOW_LABELS||k<=0) return; OV.push(g=>{ g.save(); g.translate(x+Math.cos(ang)*bob,y+Math.sin(ang)*bob); g.rotate(ang); g.scale(eBack(clamp(k)),eBack(clamp(k)));
+  const L=len,h=len*.42,sh=len*.2; g.beginPath(); g.moveTo(-L/2,-sh/2); g.lineTo(L/2-h*.9,-sh/2); g.lineTo(L/2-h*.9,-h/2); g.lineTo(L/2,0); g.lineTo(L/2-h*.9,h/2); g.lineTo(L/2-h*.9,sh/2); g.lineTo(-L/2,sh/2); g.closePath();
+  g.lineJoin='round'; g.lineWidth=12; g.strokeStyle=INK; g.stroke(); g.fillStyle=col; g.fill(); g.restore(); }); }
+function gauge(x,y,r,v,k=1,pipeTo=null,label2='PSI'){ if(k<=0) return; OV.push(g=>{ g.save();
+  if(pipeTo){ g.lineCap='butt'; g.strokeStyle=INK; g.lineWidth=r*.42; g.beginPath(); g.moveTo(x,y); g.lineTo(pipeTo.x,pipeTo.y); g.stroke(); g.strokeStyle='#8a99ad'; g.lineWidth=r*.3; g.stroke();
+    g.fillStyle=INK; g.fillRect(x-r*.38,y+r*.95,r*.76,r*.32); g.fillStyle='#8a99ad'; g.fillRect(x-r*.32,y+r*1.0,r*.64,r*.22); }
+  g.translate(x,y); const s=eBack(clamp(k)); g.scale(s,s);
+  g.fillStyle=INK; g.beginPath(); g.arc(0,0,r*1.08,0,7); g.fill(); g.fillStyle='#7d8c9e'; g.beginPath(); g.arc(0,0,r,0,7); g.fill();
+  g.fillStyle='#f6eedb'; g.beginPath(); g.arc(0,0,r*.86,0,7); g.fill();
+  const A0=PI*.75, A1=PI*2.25, band=(a,b,c)=>{g.strokeStyle=c;g.lineWidth=r*.16;g.beginPath();g.arc(0,0,r*.7,lerp(A0,A1,a),lerp(A0,A1,b));g.stroke();};
+  band(0,.45,'#4caf50'); band(.45,.72,'#f2c230'); band(.72,1,'#e2402f');
+  g.strokeStyle=INK; g.lineWidth=r*.04; for(let i=0;i<=10;i++){const a=lerp(A0,A1,i/10);g.beginPath();g.moveTo(Math.cos(a)*r*.52,Math.sin(a)*r*.52);g.lineTo(Math.cos(a)*r*.6,Math.sin(a)*r*.6);g.stroke();}
+  g.font=`700 ${r*.17}px Poppins, sans-serif`; g.fillStyle=INK; g.textAlign='center'; g.fillText(label2,0,r*.42);
+  const a=lerp(A0,A1,clamp(v)); g.strokeStyle='#d8352a'; g.lineCap='round'; g.lineWidth=r*.07; g.beginPath(); g.moveTo(-Math.cos(a)*r*.12,-Math.sin(a)*r*.12); g.lineTo(Math.cos(a)*r*.66,Math.sin(a)*r*.66); g.stroke();
+  g.fillStyle=INK; g.beginPath(); g.arc(0,0,r*.1,0,7); g.fill(); g.restore(); }); }
+function burst(x,y,R,k,seed=1,cols=['#e2402f','#ff8c1a','#ffd23f']){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=eBack(clamp(k)); g.scale(s,s);
+  cols.forEach((c,li)=>{ const rr=R*(1-li*0.27); g.beginPath(); const n=13; for(let i=0;i<n*2;i++){ const a=i/(n*2)*PI*2+seed+li*.3; const q=i%2?rr*.58:rr*(0.9+0.15*Math.sin(i*7.1+seed)); g.lineTo(Math.cos(a)*q,Math.sin(a)*q);} g.closePath();
+    g.lineJoin='round'; g.lineWidth=10; g.strokeStyle=INK; g.stroke(); g.fillStyle=c; g.fill(); }); g.restore(); }); }
+function redX(x,y,sz,k){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=eBack(clamp(k)); g.scale(s,s); g.lineCap='round';
+  for(const a of[PI/4,-PI/4]){ g.save(); g.rotate(a); g.strokeStyle=INK; g.lineWidth=sz*.3; g.beginPath(); g.moveTo(-sz,0); g.lineTo(sz,0); g.stroke(); g.strokeStyle='#e2402f'; g.lineWidth=sz*.2; g.stroke(); g.restore(); } g.restore(); }); }
+function sparks(x,y,R,k){ if(k<=0||k>=1) return; OV.push(g=>{ g.save(); g.translate(x,y); for(let i=0;i<12;i++){ const a=i/12*PI*2+.2; const r0=R*(.3+k*.7), r1=r0+R*.45*(1-k);
+  g.fillStyle=i%2?'#ffd23f':'#ff9f1c'; g.strokeStyle=INK; g.lineWidth=5; g.beginPath(); g.moveTo(Math.cos(a)*r1,Math.sin(a)*r1); g.lineTo(Math.cos(a+.09)*r0,Math.sin(a+.09)*r0); g.lineTo(Math.cos(a-.09)*r0,Math.sin(a-.09)*r0); g.closePath(); g.stroke(); g.fill(); } g.restore(); }); }
+function flameTrail(x0,x1,y,f,t){ OV.push(g=>{ g.save(); const n=60; for(let i=0;i<n;i++){ const x=lerp(x0,x1,i/n)+Math.sin(i*12.9)*5; const yy=y+Math.sin(i*7.3)*7; const burnt=(i/n)<f-0.04;
+    if(!burnt){ g.fillStyle='#2a2626'; g.beginPath(); g.arc(x,yy,7+Math.sin(i*3.3)*2,0,7); g.fill(); }
+    else { const age=(f-i/n); if(age<0.35){ g.globalAlpha=clamp(1-age/0.35)*.8; g.fillStyle='#8d8a86'; g.beginPath(); g.arc(x,yy-age*260,14+age*60,0,7); g.fill(); g.globalAlpha=1; } } }
+    const fx=lerp(x0,x1,f); for(let j=0;j<3;j++){ const fl=1+0.12*Math.sin(t*30+j*2); const hgt=(150-j*40)*fl, wd=(70-j*18);
+      g.beginPath(); g.moveTo(fx-wd,y+10); g.quadraticCurveTo(fx-wd*1.1,y-hgt*.5,fx+Math.sin(t*20)*8,y-hgt); g.quadraticCurveTo(fx+wd*1.1,y-hgt*.5,fx+wd,y+10); g.closePath();
+      g.lineWidth=10; g.strokeStyle=INK; if(j==0) g.stroke(); g.fillStyle=['#e2402f','#ff8c1a','#ffd23f'][j]; g.fill(); }
+    g.restore(); }); }
+function football(x,y,sc,ang,laceShift,k=1){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); g.rotate(ang); const s=sc*eBack(clamp(k)); g.scale(s,s);
+  g.beginPath(); g.ellipse(0,0,110,66,0,0,7); g.lineWidth=12; g.strokeStyle=INK; g.stroke(); g.fillStyle='#8a4a2b'; g.fill();
+  g.save(); g.clip(); g.fillStyle='#6f3920'; g.beginPath(); g.ellipse(0,26,110,40,0,0,PI); g.fill(); g.restore();
+  g.strokeStyle='#f2ead8'; g.lineWidth=9; for(const xs of[-78,78]){ g.beginPath(); g.moveTo(xs,-40); g.lineTo(xs,40); g.stroke(); }
+  const ls=Math.sin(laceShift)*30; g.lineWidth=8; g.beginPath(); g.moveTo(-40,ls*.2-2); g.lineTo(40,ls*.2-2); g.stroke(); for(let i=-3;i<=3;i++){ g.beginPath(); g.moveTo(i*11,ls*.2-14); g.lineTo(i*11,ls*.2+10); g.stroke(); }
+  g.restore(); }); }
+function eyes(x,y,sc,blink,look,k){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=sc*eBack(clamp(k)); g.scale(s,s);
+  for(const ex of[-120,120]){ g.save(); g.translate(ex,0); g.beginPath(); g.arc(0,0,105,0,7); g.lineWidth=12; g.strokeStyle=INK; g.stroke(); g.fillStyle='#e6b08a'; g.fill();
+    g.beginPath(); g.arc(0,0,88,0,7); g.fillStyle='#fffaf0'; g.fill(); g.save(); g.clip();
+    g.fillStyle='#2f7fd6'; g.beginPath(); g.arc(look*30,6,40,0,7); g.fill(); g.lineWidth=6; g.stroke(); g.fillStyle='#141414'; g.beginPath(); g.arc(look*30,6,20,0,7); g.fill(); g.fillStyle='#fff'; g.beginPath(); g.arc(look*30+12,-6,8,0,7); g.fill();
+    const lid=-88+blink*176; g.fillStyle='#e6b08a'; g.fillRect(-100,-100,200,100+lid); g.restore();
+    g.strokeStyle=INK; g.lineWidth=7; g.beginPath(); g.moveTo(-80,lid); g.lineTo(80,lid); if(blink>0.02) g.stroke();
+    g.fillStyle='#8a4a2b'; g.beginPath(); g.ellipse(0,-140,72,16,0,0,7); g.fill(); g.lineWidth=7; g.stroke(); g.restore(); }
+  g.restore(); }); }
+function stopwatch(x,y,r,k,tt){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=eBack(clamp(k)); g.scale(s,s); g.lineWidth=10; g.strokeStyle=INK;
+  g.fillStyle='#f2c230'; g.fillRect(-r*.22,-r*1.35,r*.44,r*.28); g.strokeRect(-r*.22,-r*1.35,r*.44,r*.28);
+  g.beginPath(); g.arc(0,0,r,0,7); g.fillStyle='#f2c230'; g.fill(); g.stroke(); g.beginPath(); g.arc(0,0,r*.78,0,7); g.fillStyle='#fffaf0'; g.fill(); g.stroke();
+  g.rotate(tt*9); g.strokeStyle='#e2402f'; g.lineCap='round'; g.beginPath(); g.moveTo(0,0); g.lineTo(0,-r*.62); g.stroke(); g.restore(); }); }
+function bottle(x,y,sc,k,t,pop){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=sc*eBack(clamp(k)); g.scale(s,s); g.lineJoin='round';
+  g.beginPath(); g.moveTo(-70,140); g.lineTo(-70,-20); g.quadraticCurveTo(-70,-70,-26,-90); g.lineTo(-26,-150); g.lineTo(26,-150); g.lineTo(26,-90); g.quadraticCurveTo(70,-70,70,-20); g.lineTo(70,140); g.closePath();
+  g.lineWidth=12; g.strokeStyle=INK; g.stroke(); g.fillStyle='#3e9b5a'; g.fill(); g.save(); g.clip();
+  for(let i=0;i<14;i++){ const bx=Math.sin(i*5.3)*45, by=110-((t*70+i*37)%230); g.fillStyle=i%2?'#ffb627':'#ff8c1a'; g.beginPath(); g.arc(bx,by,8+i%3*3,0,7); g.fill(); }
+  g.fillStyle='rgba(255,255,255,.25)'; g.fillRect(-52,-30,16,150); g.restore();
+  g.save(); g.translate(0,-160-pop); g.fillStyle='#c98a4f'; g.beginPath(); g.moveTo(-30,-36); g.lineTo(30,-36); g.lineTo(24,30); g.lineTo(-24,30); g.closePath(); g.lineWidth=10; g.stroke(); g.fill(); g.restore();
+  g.restore(); }); }
+function caliper(a,b,k,val){ if(k<=0) return; OV.push(g=>{ // a,b: screen points (left/right edges), jaws come from above
+  g.save(); g.globalAlpha=clamp(k*2); const yTop=a.y-230; const open=lerp(120,0,eOut(clamp(k)));
+  const lx=a.x-open, rx=b.x+open; g.lineJoin='round'; g.lineWidth=9; g.strokeStyle=INK;
+  g.fillStyle='#b8c3cf'; g.beginPath(); g.rect(lx-150,yTop-34,(rx-lx)+360,52); g.fill(); g.stroke();
+  g.fillStyle='#2b2420'; for(let i=0;i<22;i++){ g.fillRect(lx-130+i*18,yTop-30,3,i%5?12:20); }
+  const jaw=(x,dir)=>{ g.beginPath(); g.moveTo(x-dir*70,yTop+18); g.lineTo(x,yTop+18); g.lineTo(x,a.y-10); g.lineTo(x-dir*26,a.y-40); g.lineTo(x-dir*70,yTop+60); g.closePath(); g.fillStyle='#c8d2dd'; g.fill(); g.stroke(); };
+  jaw(lx,1); jaw(rx,-1);
+  g.fillStyle='#f2c230'; g.beginPath(); g.rect(rx+20,yTop-60,170,104); g.fill(); g.stroke(); g.fillStyle='#1d1d1d'; g.fillRect(rx+40,yTop-42,130,44);
+  g.fillStyle='#9fffa0'; g.font='700 34px Poppins, sans-serif'; g.textAlign='center'; g.textBaseline='middle'; g.fillText(val,rx+105,yTop-18);
+  g.restore(); }); }
+function ruler(a,b,k){ if(k<=0) return; OV.push(g=>{ g.save(); g.globalAlpha=clamp(k*2); const x=a.x-lerp(200,0,eOut(clamp(k))); const w=70;
+  g.lineWidth=9; g.strokeStyle=INK; g.fillStyle='#f2c230'; g.beginPath(); g.rect(x-w,b.y-40,w,(a.y-b.y)+80); g.fill(); g.stroke();
+  g.lineWidth=4; const L=a.y-b.y; for(let i=0;i<=19;i++){ const y=a.y-L*i/19; g.beginPath(); g.moveTo(x,y); g.lineTo(x-(i%5?18:34),y); g.stroke(); }
+  g.restore(); }); }
+function qmark(x,y,sz,k,t){ if(k<=0) return; OV.push(g=>txt(g,'?',x,y,sz,'#e2402f',{scale:eBack(clamp(k)),rot:Math.sin(t*5)*.12})); }
+
+function check(x,y,sz,k){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=eBack(clamp(k)); g.scale(s,s); g.lineCap='round'; g.lineJoin='round';
+  g.beginPath(); g.moveTo(-sz*.55,0); g.lineTo(-sz*.15,sz*.4); g.lineTo(sz*.6,-sz*.45); g.strokeStyle=INK; g.lineWidth=sz*.34; g.stroke(); g.strokeStyle='#7ed957'; g.lineWidth=sz*.2; g.stroke(); g.restore(); }); }
+function ring(x,y,r,k,col='#e2402f',dash=false){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=eBack(clamp(k)); g.scale(s,s);
+  if(dash) g.setLineDash([22,16]); g.strokeStyle=INK; g.lineWidth=20; g.beginPath(); g.arc(0,0,r,0,7); g.stroke(); g.strokeStyle=col; g.lineWidth=11; g.stroke(); g.restore(); }); }
+function crosshair(x,y,sz,k){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=eBack(clamp(k)); g.scale(s,s); g.lineCap='round';
+  for(const [w,c] of [[16,INK],[8,'#ffcc33']]){ g.strokeStyle=c; g.lineWidth=w; g.beginPath(); g.arc(0,0,sz,0,7); g.moveTo(-sz*1.5,0); g.lineTo(-sz*.5,0); g.moveTo(sz*.5,0); g.lineTo(sz*1.5,0); g.moveTo(0,-sz*1.5); g.lineTo(0,-sz*.5); g.moveTo(0,sz*.5); g.lineTo(0,sz*1.5); g.stroke(); }
+  g.restore(); }); }
+function angleArc(c,a0,a1,r,k){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(c.x,c.y); g.lineCap='round';
+  const e=lerp(a0,a1,eOut(clamp(k))); g.strokeStyle=INK; g.lineWidth=16; g.beginPath(); g.arc(0,0,r,a0,e,a1<a0); g.stroke(); g.strokeStyle='#ffcc33'; g.lineWidth=8; g.stroke(); g.restore(); }); }
+
+function bubble(x,y,s,size,k,fill='#fffaf0',col=INK,tail=null){ if(!SHOW_LABELS||k<=0) return; OV.push(g=>{ g.save();
+  g.font=`${size}px "Lilita One", Impact, sans-serif`; const w=g.measureText(s).width+size*1.0, h=size*1.55;
+  if(tail){ g.beginPath(); g.moveTo(x-w*.12,y+h*.3); g.lineTo(tail.x,tail.y); g.lineTo(x+w*.12,y+h*.3); g.closePath(); g.lineJoin='round'; g.lineWidth=12; g.strokeStyle=INK; g.stroke(); g.fillStyle=fill; g.fill(); }
+  g.translate(x,y); const sc=eBack(clamp(k)); g.scale(sc,sc);
+  g.beginPath(); g.roundRect(-w/2,-h/2,w,h,h/2); g.lineWidth=12; g.strokeStyle=INK; g.stroke(); g.fillStyle=fill; g.fill();
+  g.textAlign='center'; g.textBaseline='middle'; g.fillStyle=col; g.fillText(s,0,size*.06); g.restore(); }); }
+/* extra overlay props for this Short */
+function bigCount(s,x,y,size,fill,k,sub=null){ if(!SHOW_LABELS||k<=0) return; OV.push(g=>{ txt(g,s,x,y,size,fill,{scale:eBack(clamp(k))}); if(sub) txt(g,sub,x,y+size*.78,size*.42,'#ffffff',{scale:eBack(clamp(k))}); }); }
+function chip(s,x,y,size,fill,k,col=INK){ if(!SHOW_LABELS||k<=0) return; bubble(x,y,s,size,k,fill,col); }
+/* extra overlay props for this Short */
+function soundArcs(x,y,ang,k,t,col='#5ec8ff',n=3,R=60){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); g.rotate(ang); g.lineCap='round';
+  for(let i=0;i<n;i++){ const u=fract(t*1.6+i/n); const r=R*(0.6+u*1.8); g.globalAlpha=clamp(k)*Math.sin(u*PI);
+    for(const [w,c] of[[18,INK],[9,col]]){ g.strokeStyle=c; g.lineWidth=w; g.beginPath(); g.arc(0,0,r,-0.6,0.6); g.stroke(); } } g.restore(); }); }
+function wave(a,b,k,t,amp,cyc,col,lw=10,speed=6){ if(k<=0) return; OV.push(g=>{ g.save(); g.lineCap='round'; g.lineJoin='round';
+  const dx=b.x-a.x, dy=b.y-a.y, L=Math.hypot(dx,dy)||1, nx=-dy/L, ny=dx/L; const kk=eOut(clamp(k));
+  const path=()=>{ g.beginPath(); for(let i=0;i<=120*kk;i++){ const u=i/120; const o=Math.sin(u*cyc*PI*2-t*speed)*amp*Math.min(1,u*6,(1-u)*6); const px=a.x+dx*u+nx*o, py=a.y+dy*u+ny*o; i?g.lineTo(px,py):g.moveTo(px,py); } };
+  path(); g.strokeStyle=INK; g.lineWidth=lw+9; g.stroke(); path(); g.strokeStyle=col; g.lineWidth=lw; g.stroke(); g.restore(); }); }
+function heart(x,y,sz,k,t=0){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=eBack(clamp(k))*(1+0.06*Math.sin(t*8)); g.scale(s,s);
+  g.beginPath(); g.moveTo(0,sz*0.35); g.bezierCurveTo(-sz*1.1,-sz*0.3,-sz*0.5,-sz*1.05,0,-sz*0.45); g.bezierCurveTo(sz*0.5,-sz*1.05,sz*1.1,-sz*0.3,0,sz*0.35); g.closePath();
+  g.lineJoin='round'; g.lineWidth=12; g.strokeStyle=INK; g.stroke(); g.fillStyle='#e2402f'; g.fill(); g.restore(); }); }
+function playIcon(x,y,r,k,t=0,skip=false){ if(k<=0) return; OV.push(g=>{ g.save(); g.translate(x,y); const s=eBack(clamp(k))*(1+0.05*Math.sin(t*7)); g.scale(s,s);
+  g.beginPath(); g.arc(0,0,r,0,7); g.lineWidth=12; g.strokeStyle=INK; g.stroke(); g.fillStyle=skip?'#ffcc33':'#e2402f'; g.fill();
+  g.fillStyle='#fffaf0'; g.strokeStyle=INK; g.lineWidth=6; g.lineJoin='round';
+  const tri=(ox)=>{ g.beginPath(); g.moveTo(ox-r*0.28,-r*0.42); g.lineTo(ox-r*0.28,r*0.42); g.lineTo(ox+r*0.42,0); g.closePath(); g.stroke(); g.fill(); };
+  if(skip){ tri(-r*0.22); tri(r*0.2); g.fillRect(r*0.5,-r*0.42,r*0.12,r*0.84); } else tri(0); g.restore(); }); }
+function qmarks(pts,k,t){ pts.forEach((p,i)=>qmark(p.x,p.y,130,k-i*0.6,t+i)); }
+
+/* ============================== timeline ============================== */
+let SHOW_LABELS=true, SHOW_CAPS=true;
+const HEADC=()=>hW(-0.6,0.2,0);
+const FACEW=()=>hW(-2.6,0.2,2.0);
+const CORDW=()=>hW(LAR[0]+0.15,LAR[1],.4);
+const COCHW=()=>hW(COCH[0],COCH[1],.4);
+const DESKC=V(-5,FLOOR+8.5,1.5);
+function sceneAt(t){
+  resetState(); OV.length=0; camera.up.set(0,1,0); applyState(t);
+  /* 1: you hit play on a voice memo, sure it'll sound like you (0-4.6) */
+  if(t<4.6){
+    const lt=t; st.tap=sm(1.3,1.7,t)*(1-sm(2.2,2.7,t)); st.cringe=sm(3.55,3.65,t);
+    if(lt<1.2){ const k=lt/1.2; cam(orbitCam(DESKC,lerp(50,42,eOut(k)),lerp(0.42,0.22,k),0.14),DESKC); }
+    else if(lt<2.4){ const k=(lt-1.2)/1.2; const tg=phW(0,0.3,0); cam(orbitCam(tg,lerp(15,12,k),lerp(0.05,0.3,k),0.1),tg); }
+    else if(lt<3.5){ const k=(lt-2.4)/1.1; const tg=FACEW().add(V(-0.5,-0.3,0)); cam(orbitCam(tg,lerp(19,16,k),lerp(-0.55,-0.35,k),0.06),tg); }
+    else { const k=(lt-3.5)/1.1; const tg=FACEW().add(V(-0.3,0,0)); cam(orbitCam(tg,lerp(13,10.5,eOut(k)),lerp(-0.1,-0.25,k),0.05),tg); }
+    applyState(t);
+    if(lt<1.2){ label('VOICE MEMO',540,250,150,'#ffffff',lt-0.05,1.15); const p=proj(phW(0,0,0.3)); arrow(p.x,p.y-260,PI/2,140,'#e2402f',(lt-0.3)/0.3,Math.sin(t*9)*12); }
+    else if(lt<2.4){ label('PLAY',540,250,190,'#e2402f',lt-1.25,1.15); const p=proj(phW(0,-0.9,0.3)); playIcon(p.x+230,p.y-330,80,(lt-1.5)/0.3,t); soundArcs(p.x+80,p.y-120,-0.7,(lt-1.75)/0.2,t,'#5ec8ff',3,70); }
+    else if(lt<3.5){ label('SOUNDS',540,210,150,'#ffffff',lt-2.45,1.05); label('LIKE ME?',540,340,150,'#ffcc33',lt-2.6,0.9); const p=proj(phW(0,0,0.3)); soundArcs(p.x+40,p.y-60,-0.9,1,t,'#5ec8ff',3,70); }
+    else { label('WAIT...',540,250,170,'#e2402f',lt-3.55,1.05); const f=proj(FACEW()); qmark(f.x+260,f.y-300,170,(lt-3.7)/0.25,t); burst(f.x-250,f.y-330,90,(lt-3.75)/0.2,2.2,['#ffffff','#e2402f','#ffcc33']); }
+  }
+  /* 2: slice your head open (4.6-6.2) */
+  else if(t<6.2){
+    const lt=t-4.6; st.cringe=1; st.cut=sm(4.85,5.4,t);
+    if(lt<0.75){ const k=lt/0.75; const tg=HEADC().add(V(0,0.6,0)); cam(orbitCam(tg,lerp(25,22,eOut(k)),lerp(0.7,0.5,k),0.3),tg); }
+    else { const k=(lt-0.75)/0.85; const tg=HEADC().add(V(0,-0.8,0)); cam(orbitCam(tg,lerp(24,17,eOut(k)),lerp(0.3,0.06,k),0.06),tg); }
+    applyState(t);
+    if(lt<0.75){ label('SLICE',540,250,190,'#e2402f',lt-0.02,0.73); }
+    else { label('LOOK INSIDE',540,250,140,'#ffffff',lt-0.8,0.8); const b=proj(HEADC()); ring(b.x,b.y,300,(lt-0.9)/0.3,'#ffcc33',true); }
+  }
+  /* 3: it won't: you've never heard your real voice (6.2-9.0) */
+  else if(t<9.0){
+    const lt=t-6.2; st.cut=1; st.cords=1; st.air=sm(6.3,6.7,t);
+    if(lt<1.4){ const k=lt/1.4; const tg=HEADC().add(V(0,-1.2,0)); cam(orbitCam(tg,lerp(19,17,k),lerp(-0.3,-0.1,k),0.05),tg); }
+    else { const k=(lt-1.4)/1.4; const tg=COCHW(); cam(orbitCam(tg,lerp(11,9,k),lerp(0.25,0.4,k),0.08),tg); }
+    applyState(t);
+    if(lt<1.4){ label("IT WON'T",540,250,170,'#e2402f',lt-0.05,1.35); const m=proj(hW(-3.6,-1.6,.5)); soundArcs(m.x-20,m.y,PI,(lt-0.3)/0.3,t,'#5ec8ff',3,55); chip('YOUR VOICE?',540,1600,62,'#fffaf0',(lt-0.4)/0.3); }
+    else { label('NEVER',540,210,160,'#ffffff',lt-1.45,1.3); label('HEARD IT',540,340,150,'#ffcc33',lt-1.6,1.15); const c=proj(COCHW()); ring(c.x,c.y,140,(lt-1.55)/0.3,'#5ec8ff',true); chip('NOT YOUR REAL ONE',540,1600,62,'#ffd8a8',(lt-1.8)/0.3); }
+  }
+  /* 4: talking shakes your skull, and that bone route adds deep, low tones (9.0-13.4) */
+  else if(t<13.4){
+    const lt=t-9.0; st.cut=1; st.cords=1; st.air=1;
+    if(lt<1.2){ const k=lt/1.2; const tg=CORDW(); cam(orbitCam(tg,lerp(10,8,k),lerp(-0.35,-0.15,k),0.04),tg); }
+    else if(lt<2.4){ st.vib=sm(10.2,10.4,t); st.bone=sm(10.3,10.7,t); st.coch=st.bone*0.6; const k=(lt-1.2)/1.2; const tg=HEADC().add(V(0,-0.8,0)); cam(orbitCam(tg,lerp(21,18,k),lerp(0.35,0.15,k),0.06),tg); }
+    else if(lt<3.4){ st.ebone=1; st.ecoch=0.5; const k=(lt-2.4)/1.0; const tg=eaW(2,11,0); cam(orbitCam(tg,lerp(46,40,k),lerp(-0.2,0.0,k),0.08),tg); }
+    else { st.ebone=1; st.ecoch=1; const k=(lt-3.4)/1.0; const tg=eaW(3.5,8.5,0); cam(orbitCam(tg,lerp(40,35,k),lerp(0.2,0.05,k),0.06),tg); }
+    applyState(t);
+    if(lt<1.2){ label('VOCAL CORDS',540,250,140,'#e2402f',lt-0.05,1.15); const c=proj(CORDW()); arrow(c.x+260,c.y-40,PI,150,'#ffcc33',(lt-0.2)/0.3,Math.sin(t*9)*12); }
+    else if(lt<2.4){ label('SKULL',540,210,170,'#ff8c1a',lt-1.25,1.1); label('SHAKES',540,340,160,'#ffffff',lt-1.4,0.95); const h=proj(HEADC().add(V(0,1.5,0))); soundArcs(h.x-330,h.y,PI,(lt-1.3)/0.2,t*1.6,'#ff8c1a',3,60); soundArcs(h.x+330,h.y,0,(lt-1.3)/0.2,t*1.6,'#ff8c1a',3,60); }
+    else if(lt<3.4){ label('BONE ROUTE',540,250,150,'#ff8c1a',lt-2.45,0.95); const p=proj(eaW(8,13,1.6)); arrow(p.x+250,p.y,PI,150,'#ff8c1a',(lt-2.55)/0.3,Math.sin(t*9)*12); chip('SKULL → INNER EAR',540,1600,60,'#ffd8a8',(lt-2.7)/0.3); }
+    else { label('DEEP, LOW',540,210,150,'#ff8c1a',lt-3.45,0.95); label('TONES',540,340,160,'#ffffff',lt-3.6,0.8); wave({x:90,y:1580},{x:990,y:1580},(lt-3.5)/0.4,t,70,2,'#ff8c1a',14,5); }
+  }
+  /* 5: a mic only catches the air route, the voice everyone else hears (13.4-17.6) */
+  else if(t<17.6){
+    const lt=t-13.4; st.cut=1;
+    if(lt<1.4){ st.mic=sm(13.4,13.7,t); st.airW=1; st.bone=1; st.boneOff=sm(14.2,14.5,t); st.cords=1; st.air=1; st.vib=1; const k=lt/1.4; const tg=V(-4.6,FLOOR+11.2,1.5); cam(orbitCam(tg,lerp(27,23,k),lerp(0.15,-0.05,k),0.06),tg); }
+    else if(lt<2.6){ st.eair=1; st.ecoch=0.6; const k=(lt-1.4)/1.2; const tg=eaW(-4,9,0); cam(orbitCam(tg,lerp(34,30,k),lerp(0.3,0.1,k),0.05),tg); }
+    else { st.mic=1; st.friend=sm(16.05,16.4,t); st.airW=1; st.bone=1; st.boneOff=1; st.cords=1; const k=(lt-2.6)/1.6; const tg=V(lerp(-6,-15,eInOut(k)),FLOOR+11,1.5); cam(orbitCam(tg,lerp(34,44,k),lerp(0.2,0.08,k),0.1),tg); }
+    applyState(t);
+    if(lt<1.4){ label('MIC',540,250,190,'#ffffff',lt-0.05,1.35); const m=proj(MICW); arrow(m.x-220,m.y-200,PI/4,140,'#ffcc33',(lt-0.3)/0.3,Math.sin(t*9)*12); const b=proj(HEADC().add(V(0,2.6,0))); redX(b.x,b.y,70,(lt-0.85)/0.25); chip('NO BONE ROUTE',540,1600,62,'#ffd8a8',(lt-0.9)/0.3); }
+    else if(lt<2.6){ label('AIR ROUTE',540,210,150,'#5ec8ff',lt-1.45,1.1); label('ONLY',540,340,150,'#ffffff',lt-1.6,0.95); wave({x:90,y:1580},{x:990,y:1580},(lt-1.5)/0.4,t,30,7,'#5ec8ff',9,12); }
+    else { label('EVERYONE',540,210,150,'#ffcc33',lt-2.65,1.5); label('ELSE HEARS',540,340,140,'#ffffff',lt-2.8,1.35); const e=proj(FEARW); soundArcs(e.x,e.y,-PI/2,(lt-3.0)/0.3,t,'#5ec8ff',3,50); chip('= THE RECORDING',540,1600,64,'#9fd8f0',(lt-3.1)/0.3); }
+  }
+  /* 6: in 2013 Hughes and Harrison played 80 people voices counting to ten (17.6-22.4) */
+  else if(t<22.4){
+    const lt=t-17.6; st.phn=0;
+    if(lt<1.3){ st.ppl=0; const k=lt/1.3; const tg=sdW(-6,8.5,0); cam(orbitCam(tg,lerp(40,35,k),lerp(0.35,0.18,k),0.12),tg); }
+    else if(lt<3.0){ st.ppl=80*sm(18.9,20.4,t); const k=(lt-1.3)/1.7; const tg=sdW(lerp(-10,2,eInOut(k)),6.5,0); cam(orbitCam(tg,lerp(30,27,k),lerp(-0.15,0.15,k),0.2),tg); }
+    else { st.ppl=80; st.spk=1; const k=(lt-3.0)/1.8; const tg=sdW(-12,7,1); cam(orbitCam(tg,lerp(30,26,k),lerp(-0.45,-0.25,k),0.1),tg); }
+    applyState(t);
+    if(lt<1.3){ label('HUGHES &',540,210,140,'#ffffff',lt-0.05,1.25); label('HARRISON',540,340,140,'#ffcc33',lt-0.2,1.1,{sub:'2013',subSize:90,subFill:'#ffffff'}); chip('JOURNAL: PERCEPTION',540,1600,56,'#fffaf0',(lt-0.5)/0.3); }
+    else if(lt<3.0){ const n=Math.round(80*lin(18.9,20.4,t)); bigCount(`${n}`,540,240,200,'#ffcc33',(lt-1.35)/0.25,'PEOPLE'); }
+    else { label('COUNTING',540,220,150,'#ffffff',lt-3.05,1.75); const n=1+Math.floor(9*lin(20.7,22.0,t)+0.0001); const sp=proj(sdW(-17,9.5,3.5)); bubble(sp.x+240,sp.y-260,`${n}!`,110,(lt-3.1)/0.25,'#fffaf0',INK,{x:sp.x+80,y:sp.y-120}); soundArcs(sp.x+110,sp.y+40,-0.2,1,t,'#5ec8ff',3,60); chip('1 TO 10',540,1600,66,'#ffcc33',(lt-3.3)/0.3); }
+  }
+  /* 7: unknowingly, they scored their own recordings above strangers' (22.4-25.6) */
+  else if(t<25.6){
+    const lt=t-22.4; st.ppl=80; st.phn=0;
+    if(lt<1.4){ st.spk=1; const k=lt/1.4; const tg=sdW(-3,7.5,0); cam(orbitCam(tg,lerp(22,19,k),lerp(0.3,0.1,k),0.08),tg); }
+    else { st.b1=sm(23.9,24.4,t); st.b2=sm(24.4,25.0,t); const k=(lt-1.4)/1.8; const tg=sdW(11.5,5.0,1.5); cam(orbitCam(tg,lerp(34,31,k),lerp(-0.35,-0.15,k),0.08),tg); }
+    applyState(t);
+    if(lt<1.4){ label('UNKNOWINGLY',540,250,130,'#ffffff',lt-0.05,1.35); qmarks([{x:230,y:560},{x:540,y:500},{x:850,y:560}],(lt-0.3)/0.25,t); chip("MOST DIDN'T SPOT THEIR OWN",540,1600,52,'#fffaf0',(lt-0.35)/0.3); }
+    else { label('OWN VOICE',540,210,150,'#ffcc33',lt-1.45,1.75); label('RATED HIGHER',540,340,120,'#ffffff',lt-1.6,1.6);
+      const a=proj(sdW(9,2.5+2.5*eOut(clamp(st.b1)),3)), b=proj(sdW(14,2.5+4*eOut(clamp(st.b2)),3));
+      if(st.b1>0.1) bubble(a.x,a.y,'OTHERS',50,(lt-1.6)/0.25,'#c3cfdc'); if(st.b2>0.1) bubble(b.x,b.y,'YOURS',56,(lt-2.1)/0.25,'#ffcc33'); }
+  }
+  /* 8: that cringe voice is how everyone hears you, and you secretly like it (25.6-29.8) */
+  else if(t<29.8){
+    const lt=t-25.6;
+    if(lt<1.4){ st.cut=1-sm(25.7,26.2,t); st.cringe=1; const k=lt/1.4; const tg=FACEW(); cam(orbitCam(tg,lerp(17,14,k),lerp(-0.5,-0.3,k),0.06),tg); }
+    else if(lt<2.8){ st.mic=1; st.friend=1; st.airW=1; st.cringe=1; const k=(lt-1.4)/1.4; const tg=V(-12,FLOOR+10,1.5); cam(orbitCam(tg,lerp(46,42,k),lerp(-0.12,0.05,k),0.12),tg); }
+    else { st.mic=1; st.friend=1; st.airW=1; st.cringe=0; const k=(lt-2.8)/1.4; const tg=FACEW().add(V(-0.5,-0.5,0)); cam(orbitCam(tg,lerp(20,17,k),lerp(-0.25,-0.45,k),0.08),tg); }
+    applyState(t);
+    if(lt<1.4){ label('CRINGE',540,210,170,'#e2402f',lt-0.05,1.35); label('VOICE?',540,340,140,'#ffffff',lt-0.2,1.2); }
+    else if(lt<2.8){ label('HOW EVERYONE',540,210,120,'#ffffff',lt-1.45,1.3); label('HEARS YOU',540,330,140,'#5ec8ff',lt-1.6,1.15); const e=proj(FEARW); soundArcs(e.x,e.y,-PI/2,1,t,'#5ec8ff',3,45); }
+    else { label('SECRETLY',540,210,150,'#ffcc33',lt-2.85,1.35); label('YOU LIKE IT',540,340,140,'#ffffff',lt-3.0,1.2); const f=proj(FACEW()); heart(f.x-220,f.y-290,90,(lt-3.05)/0.3,t); check(f.x+240,f.y-260,80,(lt-3.2)/0.3); }
+  }
+  /* 9: do you skip your own voice notes? (29.8-32.6) */
+  else {
+    const lt=t-29.8; st.mic=1;
+    if(lt<1.3){ const k=lt/1.3; const tg=phW(0,0.2,0); cam(orbitCam(tg,lerp(14,11.5,k),lerp(0.4,0.15,k),0.12),tg); }
+    else { const k=(lt-1.3)/1.5; cam(orbitCam(DESKC,lerp(40,46,k),lerp(-0.1,0.12,k),0.14),DESKC); }
+    applyState(t);
+    if(lt<1.3){ label('SKIP',330,250,170,'#ffcc33',lt-0.05,1.25); label('OR PLAY?',700,380,130,'#e2402f',lt-0.3,1.0); const p=proj(phW(0,-0.9,0.3)); playIcon(p.x-260,p.y-360,70,(lt-0.2)/0.3,t,true); playIcon(p.x+260,p.y-360,70,(lt-0.4)/0.3,t,false); }
+    else { label('YOUR VOICE',540,210,140,'#ffffff',lt-1.35,1.4); label('NOTES?',540,340,160,'#ffcc33',lt-1.5,1.25); chip('COMMENT IT',540,1600,66,'#ffcc33',(lt-1.7)/0.3); }
+  }
+  applyState(t);
+  camera.lookAt(camTarget); camera.updateMatrixWorld(true);
+  sun.target.position.copy(camTarget); sun.position.copy(camTarget).add(V(-16,32,30)); sun.target.updateMatrixWorld();
+}
+
+function txt2(s,x,y,k){ if(!SHOW_LABELS||k<=0) return; OV.push(g=>txt(g,s,x,y,110,'#ffffff',{scale:eBack(clamp(k))})); }
+
+
+/* captions */
+function drawCaption(g,t){
+  if(!SHOW_CAPS) return;
+  const list=window.__cap||WORDS, tc=window.__cap?window.__capT:t;
+  const w=list.find(x=>tc>=x.t0&&tc<x.t1); if(!w) return; t=tc;
+  const k=clamp((t-w.t0)/0.08);
+  txt(g,w.w,540,1360,82,'#ffffff',{font:'Poppins',sw:.14,scale:0.9+0.1*eOut(k)});
+}
+
+/* ============================== frame render ============================== */
+let T=0;
+function renderFrame(t){
+  T=t; sceneAt(t);
+  if(controlsActive){ camera.position.copy(userCam.pos); camera.quaternion.copy(userCam.q); }
+  render3D();
+  octx.setTransform(1,0,0,1,0,0);
+  octx.drawImage(glc,0,0,out.width,out.height);
+  octx.setTransform(out.width/W0,0,0,out.height/H0,0,0);
+  for(const f of OV) f(octx);
+  drawCaption(octx,t);
+}
+
+/* ============================== UI / playback ============================== */
+const stage=document.getElementById('stage');
+const playBtn=document.getElementById('playBtn'), bigPlay=document.getElementById('bigPlay'), scrub=document.getElementById('scrub'), timeEl=document.getElementById('time');
+let playing=false, last=0, busy=false;
+const fmt=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+function sizePreview(){ const r=stage.getBoundingClientRect(); const dpr=Math.min(2,devicePixelRatio||1); let w=Math.round(Math.min(1080,r.width*dpr)/2)*2; w=Math.max(360,w); setRenderSize(w,Math.round(w*16/9/2)*2); renderFrame(T); }
+const controls=new OrbitControls(camera,stage); controls.enabled=false; controls.enableDamping=false; controls.enablePan=false;
+let controlsActive=false; const userCam={pos:new THREE.Vector3(),q:new THREE.Quaternion()};
+controls.addEventListener('start',()=>{ if(playing) return; controls.target.copy(camTarget); });
+controls.addEventListener('change',()=>{ if(playing) return; controlsActive=true; userCam.pos.copy(camera.position); userCam.q.copy(camera.quaternion); renderFrame(T); });
+function setPlaying(p){ playing=p; playBtn.textContent=p?'❚❚':'▶'; bigPlay.hidden=p||T>0.01; controls.enabled=!p; if(p){controlsActive=false; if(T>=DUR-0.05) T=0; last=performance.now();} }
+playBtn.onclick=()=>setPlaying(!playing);
+bigPlay.onclick=()=>setPlaying(true);
+let downXY=null; stage.addEventListener('pointerdown',e=>downXY=[e.clientX,e.clientY]);
+stage.addEventListener('pointerup',e=>{ if(!downXY||e.target===bigPlay||bigPlay.contains(e.target)) return; const m=Math.hypot(e.clientX-downXY[0],e.clientY-downXY[1]); if(m<6&&playing) setPlaying(false); downXY=null; });
+scrub.oninput=()=>{ T=scrub.value/1000*DUR; controlsActive=false; bigPlay.hidden=true; renderFrame(T); updTime(); };
+function updTime(){ timeEl.textContent=`${fmt(T)} / ${fmt(DUR)}`; scrub.value=Math.round(T/DUR*1000); }
+function loop(now){ requestAnimationFrame(loop); if(busy) return; if(playing){ T+=Math.min(0.1,(now-last)/1000); last=now; if(T>=DUR){T=DUR;setPlaying(false);} renderFrame(T); updTime(); } }
+document.getElementById('capBtn').onclick=e=>{SHOW_CAPS=!SHOW_CAPS;e.currentTarget.classList.toggle('on',SHOW_CAPS);renderFrame(T);};
+document.getElementById('lblBtn').onclick=e=>{SHOW_LABELS=!SHOW_LABELS;e.currentTarget.classList.toggle('on',SHOW_LABELS);renderFrame(T);};
+const modal=document.getElementById('modal'), card=document.getElementById('card');
+modal.onclick=e=>{ if(e.target===modal && !busy) modal.hidden=true; };
+document.getElementById('scriptBtn').onclick=()=>{
+  const full=SCENES.map(s=>`<b>${fmt(s.t0)}</b>  ${s.text}`).join('\n\n');
+  card.innerHTML=`<h3>Voiceover script</h3><p>Read each line at its timestamp. Captions in the video follow this pacing.</p><div id="script">${full}</div><div class="row"><button class="b" id="cpy">Copy text</button><span class="grow"></span><button class="b" id="cls">Close</button></div>`;
+  modal.hidden=false; card.querySelector('#cls').onclick=()=>modal.hidden=true;
+  card.querySelector('#cpy').onclick=async e=>{ try{ await navigator.clipboard.writeText(SCENES.map(s=>`[${fmt(s.t0)}] ${s.text}`).join('\n')); e.target.textContent='Copied'; }catch{ e.target.textContent='Copy blocked'; } };
+};
+
+/* ============================== recording ============================== */
+let cancelRec=false;
+document.getElementById('recBtn').onclick=()=>startRecord();
+async function startRecord(){
+  if(busy) return; setPlaying(false); busy=true; cancelRec=false; controlsActive=false;
+  card.innerHTML=`<h3>Recording video</h3><p id="rmsg">Rendering every frame at 1080×1920, 30 fps. Keep this screen open.</p><div class="prog"><i id="rbar"></i></div><p id="rpct">0%</p><div class="row"><span class="grow"></span><button class="b" id="rcan">Cancel</button></div>`;
+  modal.hidden=false; card.querySelector('#rcan').onclick=()=>cancelRec=true;
+  const bar=card.querySelector('#rbar'), pct=card.querySelector('#rpct');
+  const prog=k=>{bar.style.width=(k*100).toFixed(1)+'%'; pct.textContent=Math.round(k*100)+'%';};
+  await document.fonts.ready;
+  let blob=null, ext='mp4';
+  try{
+    setRenderSize(1080,1920);
+    if('VideoEncoder' in window){ blob=await recordOffline(prog); }
+    else { const r=await recordRealtime(prog); blob=r.blob; ext=r.ext; }
+  }catch(err){ console.error(err); try{ setRenderSize(1080,1920); const r=await recordRealtime(prog); blob=r.blob; ext=r.ext; }catch(e2){ console.error(e2); } }
+  busy=false; sizePreview();
+  if(cancelRec||!blob){ card.innerHTML=`<h3>${cancelRec?'Recording cancelled':'Recording failed'}</h3><p>${cancelRec?'':'This browser could not encode video. Try Chrome or Safari.'}</p><div class="row"><span class="grow"></span><button class="b" id="cls">Close</button></div>`; card.querySelector('#cls').onclick=()=>modal.hidden=true; return; }
+  showResult(blob,ext);
+}
+async function recordOffline(prog){
+  const {Muxer,ArrayBufferTarget}=await import('https://cdn.jsdelivr.net/npm/mp4-muxer@5.2.2/build/mp4-muxer.mjs');
+  const W=1080,H=1920;
+  const cands=[['avc1.640028','avc'],['avc1.4d0028','avc'],['avc1.42e028','avc'],['vp09.00.40.08','vp9'],['av01.0.08M.08','av1']];
+  let pick=null;
+  for(const [codec,mux] of cands){ try{ const s=await VideoEncoder.isConfigSupported({codec,width:W,height:H,bitrate:14e6,framerate:FPS}); if(s.supported){pick=[codec,mux];break;} }catch{} }
+  if(!pick) throw new Error('no codec');
+  const muxer=new Muxer({target:new ArrayBufferTarget(),video:{codec:pick[1],width:W,height:H,frameRate:FPS},fastStart:'in-memory'});
+  let encErr=null;
+  const enc=new VideoEncoder({output:(c,m)=>muxer.addVideoChunk(c,m),error:e=>encErr=e});
+  const cfg={codec:pick[0],width:W,height:H,bitrate:14e6,framerate:FPS}; if(pick[1]==='avc') cfg.avc={format:'avc'};
+  enc.configure(cfg);
+  const N=window.__recFrames||Math.round(DUR*FPS);
+  for(let i=0;i<N;i++){
+    if(cancelRec||encErr){ try{enc.close();}catch{} if(encErr) throw encErr; return null; }
+    renderFrame(i/FPS);
+    const vf=new VideoFrame(out,{timestamp:Math.round(i*1e6/FPS),duration:Math.round(1e6/FPS)});
+    enc.encode(vf,{keyFrame:i%(FPS*2)===0}); vf.close();
+    while(enc.encodeQueueSize>6) await new Promise(r=>setTimeout(r,2));
+    if(i%6===0){ prog(i/N); await new Promise(r=>setTimeout(r,0)); }
+  }
+  await enc.flush(); muxer.finalize(); prog(1);
+  return new Blob([muxer.target.buffer],{type:'video/mp4'});
+}
+async function recordRealtime(prog){
+  const types=['video/mp4;codecs=avc1','video/mp4','video/webm;codecs=vp9','video/webm'];
+  const mime=types.find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t)); if(!mime) throw new Error('no recorder');
+  const stream=out.captureStream(FPS); const rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:12e6}); const chunks=[];
+  rec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
+  card.querySelector('#rmsg').textContent='Recording in real time — this takes the full length of the video.';
+  const done=new Promise(r=>rec.onstop=r); rec.start(500);
+  const t0=performance.now();
+  await new Promise(res=>{ const step=()=>{ const t=(performance.now()-t0)/1000; if(cancelRec||t>=DUR){ renderFrame(Math.min(t,DUR)); res(); return; } renderFrame(t); prog(t/DUR); requestAnimationFrame(step); }; step(); });
+  rec.stop(); await done; prog(1);
+  if(cancelRec) return {blob:null};
+  return {blob:new Blob(chunks,{type:mime.split(';')[0]}),ext:mime.includes('mp4')?'mp4':'webm'};
+}
+function showResult(blob,ext){
+  const url=URL.createObjectURL(blob); const name=`recorded-voice-cringe.${ext}`;
+  card.innerHTML=`<h3>Your video is ready</h3><p>${(blob.size/1048576).toFixed(1)} MB · 1080×1920 · ${fmt(DUR)}</p><video src="${url}" controls playsinline></video><p id="dmsg"></p><div class="row"><button class="b rec" id="dl">⬇ Save video</button><span class="grow"></span><button class="b" id="cls">Close</button></div>`;
+  card.querySelector('#cls').onclick=()=>modal.hidden=true;
+  const msg=card.querySelector('#dmsg');
+  card.querySelector('#dl').onclick=async()=>{
+    let dl=null; try{ dl=window.claude?.use ? await Promise.race([window.claude.use('downloads'),new Promise(r=>setTimeout(()=>r(null),4000))]) : null; }catch{}
+    if(dl){ try{ await dl.save({filename:name,data:blob}); msg.textContent='Saved.'; }catch(e){ msg.textContent = e?.code==='declined'?'Save cancelled.': e?.code==='host_unavailable'?'This app can\'t save files — open the page in a browser or on a computer.':'Could not save here ('+(e?.code||'error')+').'; } return; }
+    const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove(); msg.textContent='If nothing downloaded, long-press the video above to save it.';
+  };
+}
+
+/* ============================== boot ============================== */
+async function loadFonts(){
+  const F=[['Lilita One','https://cdn.jsdelivr.net/npm/@fontsource/lilita-one@5/files/lilita-one-latin-400-normal.woff2',{}],
+           ['Poppins','https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-700-normal.woff2',{weight:'700'}]];
+  await Promise.all(F.map(async([n,u,d])=>{ try{ const f=new FontFace(n,`url(${u})`,d); await f.load(); document.fonts.add(f);}catch(e){} }));
+}
+window.__renderAt=(t)=>{ renderFrame(t); };
+window.__renderMapped=(ts,to)=>{ window.__capT=to; renderFrame(ts); };
+window.__setSize=(w,h)=>setRenderSize(w,h);
+window.__ready=false; window.recordOffline=recordOffline; window.__rec=async(n)=>{window.__recFrames=n; const b=await recordOffline(()=>{}); return b?b.size:-1;}; window.__dbg=v=>post.uniforms.dbg.value=v;
+(async()=>{
+  await loadFonts();
+  sizePreview(); updTime();
+  addEventListener('resize',()=>{ if(!busy) sizePreview(); });
+  if(!window.__noLoop) requestAnimationFrame(loop);
+  window.__ready=true;
+})();
+</script>
+</body>
+</html>

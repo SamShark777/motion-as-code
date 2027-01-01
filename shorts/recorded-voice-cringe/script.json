@@ -1,0 +1,52 @@
+{
+ "slug": "recorded-voice-cringe",
+ "no": 331,
+ "format": "prebuilt",
+ "look": "toon3d",
+ "cover": false,
+ "pattern": "toon3d-explainer",
+ "voice": {
+  "engine": "kokoro",
+  "kokoro_voice": "af_heart",
+  "name": "Kokoro Heart"
+ },
+ "question": "Do you skip your own voice notes?",
+ "music": "Chipper Doodle v2",
+ "lines": [
+  "You hit play on a voice memo, sure it'll sound like you.",
+  "Slice your head open.",
+  "It won't: you've never heard your real voice.",
+  "Talking shakes your skull, and that bone route adds deep, low tones.",
+  "A mic only catches the air route, the voice everyone else hears.",
+  "In twenty thirteen, Hughes and Harrison played eighty people voices counting to ten.",
+  "Unknowingly, they scored their own recordings above strangers'.",
+  "That cringe voice is how everyone hears you, and you secretly like it.",
+  "Do you skip your own voice notes?"
+ ],
+ "hook": {
+  "context": "You hit play on a voice memo, sure it'll sound like you.",
+  "lean": "prediction",
+  "snapback": "It won't: you've never heard your real voice."
+ },
+ "length_s": 36.7,
+ "note": "Toon3D explainer No. 16 (a cel-shaded bust at a desk taps PLAY on a voice-memo phone - VOICE MEMO, PLAY, SOUNDS LIKE ME?, face turns to a cringe - WAIT...; SLICE - the face half lifts off showing a sagittal head section: hatched skull ring, brain, mouth + throat with vibrating vocal cords, spine, and a pink cochlea spiral in the temporal bone; IT WON'T / NEVER HEARD IT with a ring on the inner ear; VOCAL CORDS close-up; SKULL SHAKES - the skull glows orange and jitters while orange beads travel through the bone to the cochlea; cut to a giant sliced ear: BONE ROUTE - big slow orange beads through a skull slab into the cochlea, DEEP, LOW TONES with a slow wave; MIC pops in, blue air beads from mouth to mic, red X on the skull - NO BONE ROUTE; AIR ROUTE ONLY - small fast blue beads through the ear canal, eardrum and ossicles; a friend pops in - EVERYONE ELSE HEARS = THE RECORDING; study stage: HUGHES & HARRISON 2013, JOURNAL: PERCEPTION; 80 listeners pop onto risers with a count 0 -> 80 PEOPLE; speaker pulses, bubble counts 1 -> 10; UNKNOWINGLY + ?s, MOST DIDN'T SPOT THEIR OWN; two bars grow - OTHERS vs YOURS, OWN VOICE RATED HIGHER; head closes - CRINGE VOICE?; HOW EVERYONE HEARS YOU with the friend; SECRETLY YOU LIKE IT + heart + check; phone close SKIP OR PLAY?; wide YOUR VOICE NOTES? + COMMENT IT). Facts: Hughes SM & Harrison MA (2013), 'I like my voice better: self-enhancement bias in perceptions of voice attractiveness', Perception (Albright College / Penn State Harrisburg). 80 men and women rated the attractiveness of an array of voice recordings of people counting from one to ten; three samples were their own voice. Most participants did not recognize their own voice, yet rated their own recordings as more attractive than others rated them and more favorably than the other voices (unconscious self-enhancement; mere exposure suggested). Mechanism (Timothy E. Hullar, otolaryngologist, Washington University School of Medicine, Scientific American 'Why does my voice sound different?'): when you speak, sound reaches your cochlea by air (ear canal, eardrum, middle ear) and by bone conduction directly through the tissues of the head; the head's mechanical properties enhance the deeper, lower-frequency vibrations; a recording eliminates the bone-conducted part so you hear only the air-conducted component, which is what others hear. Background: 'voice confrontation' discomfort described by Holzman & Rousey 1966. Simplified on screen: 'shakes your skull' = bone conduction through the head; 'scored their own recordings above strangers'' = rated own voice more favourably than other voices; the bar heights are illustrative, not data. Ear, beads and bars are cartoons. Spoken words: 89. Music: Chipper Doodle v2.",
+ "post": {
+  "title": "Why Your Voice Sounds Weird on Recordings #shorts",
+  "description": "Do you skip your own voice notes? Comment below.\n\nThat cringe when you hear your own recording has a physical cause. When you talk, your voice reaches your inner ear two ways: through the air, and through the bones of your skull. The bone route boosts the deeper, lower tones, so the voice in your head sounds richer. A microphone only catches the air route, the same voice everyone else hears. And in a 2013 study, Susan Hughes and Marissa Harrison played 80 people recordings of voices counting from one to ten. Most didn't realise three of the clips were their own, yet they rated their own voice more attractive than the others did.\n\nSource: Hughes & Harrison, 2013 (Perception, \"I Like My Voice Better: Self-Enhancement Bias in Perceptions of Voice Attractiveness\"); bone vs air conduction explained by Timothy Hullar (Washington University School of Medicine, Scientific American).\nMusic: \"Chipper Doodle v2\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#psychology #voice #brain #hearing #science #shorts",
+  "tags": [
+   "recorded voice",
+   "why does my voice sound weird",
+   "own voice",
+   "voice recording",
+   "bone conduction",
+   "voice confrontation",
+   "Hughes Harrison 2013",
+   "hearing",
+   "cochlea",
+   "psychology",
+   "self-perception",
+   "brain",
+   "science"
+  ]
+ }
+}
